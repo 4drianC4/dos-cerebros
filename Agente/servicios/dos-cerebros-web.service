@@ -1,0 +1,10 @@
+[Unit]
+Description=Web privada de apuntes (Dos cerebros) en 127.0.0.1:8484
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 __VAULT__/Agente/scripts/web/servir_web.py %h/.local/share/docsmd-web/quartz/public 8484
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

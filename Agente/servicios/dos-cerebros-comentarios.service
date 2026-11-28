@@ -1,0 +1,12 @@
+[Unit]
+Description=Aplica automáticamente los comentarios de Humano/Comentarios (Dos cerebros)
+
+[Service]
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=__VAULT__
+ExecStart=/usr/bin/python3 __VAULT__/Agente/scripts/dos_cerebros.py --vault __VAULT__ vigilar --motor auto --intervalo 20
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target
