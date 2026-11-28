@@ -22,7 +22,7 @@ Tú aportas los materiales, el agente los procesa, tú practicas y comentas lo q
 
 - **Linux o macOS** con `bash`.
 - **Python 3.10 o superior**. El controlador no usa dependencias externas de Python.
-- **Un motor de IA con sesión iniciada:** Claude Code CLI (`claude`) o Codex CLI (`codex`). Con `--motor auto`, se usa Codex si está instalado y, si no, Claude. No hace falta ninguna clave API: se usa la sesión del CLI.
+- **Un motor de IA:** Claude Code CLI (`claude`), Codex CLI (`codex`) u **opencode con sus modelos gratuitos** (`opencode`, ver sección 3b). Con `auto` se usa el primero instalado, en ese orden: Codex, Claude, opencode. No hace falta ninguna clave API: se usa la sesión del CLI.
 - **Obsidian** para leer y comentar las notas.
 - **Opcional:**
   - `pdftotext` (paquete `poppler-utils`) para extraer el texto de los PDF.
@@ -82,6 +82,49 @@ Todos los comandos de este manual se ejecutan desde la raíz del repo.
    ./estudiar.sh revisar
    ```
 
+### 3b. Usar modelos gratuitos de opencode
+
+Con [opencode](https://opencode.ai) puedes generar y corregir sin pagar suscripción, usando los modelos gratuitos de OpenCode Zen (los que terminan en `-free`).
+
+1. Instala opencode:
+
+   ```bash
+   curl -fsSL https://opencode.ai/install | bash
+   ```
+
+2. Comprueba qué modelos gratuitos tienes:
+
+   ```bash
+   opencode models | grep -- -free
+   ```
+
+3. Usa `opencode` como motor en cualquier comando que lo acepte:
+
+   ```bash
+   ./estudiar.sh generar robotica opencode
+   ```
+
+   ```bash
+   ./estudiar.sh comentarios opencode
+   ```
+
+**Cómo funciona.** El controlador prueba los modelos gratuitos uno por uno. Si un modelo llegó a su límite de uso, no está disponible o no devuelve un JSON válido, pasa al siguiente. En `Agente/ejecuciones/<ID>/tarea.json` queda anotado qué modelo respondió (`"modelo"`). El modelo corre sin herramientas, en una carpeta vacía, y solo recibe el paquete de la materia.
+
+**Elegir los modelos.** Por defecto se usan todos los `-free`, empezando por `deepseek-v4.1-flash-free`. Para fijar tu propia lista, en orden de preferencia:
+
+```bash
+export DOS_CEREBROS_OPENCODE_MODELOS="opencode/deepseek-v4.1-flash-free,opencode/mimo-v2.6-flash-free"
+```
+
+También puedes poner esa lista en `Agente/config.json`, bajo la clave `"opencode_modelos"`. Si un modelo tarda demasiado, se corta a los 30 minutos; puedes cambiar ese tiempo con `DOS_CEREBROS_OPENCODE_TIMEOUT` (en segundos).
+
+**Límites de los modelos gratuitos:**
+
+- Tienen un **límite de uso compartido**: cuando se agota, fallan todos a la vez hasta que se libera. Si ves `Free usage limit reached`, espera un rato o usa otro motor.
+- Su ventana de contexto suele ser menor. Si una materia completa no cabe, genera por unidades con `--fuente` (sección 6).
+- No garantizan el formato de salida tan bien como Claude o Codex. Si un modelo devuelve algo inválido, no se publica nada y se prueba el siguiente.
+- Lo que envías pasa por los servidores de OpenCode y del proveedor del modelo. No uses estos modelos con material que no quieras compartir.
+
 ### 4. Comandos de `estudiar.sh`
 
 | Comando | Qué hace |
@@ -91,7 +134,7 @@ Todos los comandos de este manual se ejecutan desde la raíz del repo.
 | `detectar` | Lista las carpetas de materias que todavía no están registradas. |
 | `registrar-todo` | Registra todas las carpetas detectadas. |
 | `actualizar [materia]` | Tras añadir o editar apuntes originales: reinventaría y regenera los mapas y el índice. |
-| `generar <materia\|todas> [motor]` | Genera los temas completos y el simulacro. `motor` puede ser `auto` (por defecto), `claude` o `codex`. Con `todas` se saltan las materias ya completas. |
+| `generar <materia\|todas> [motor]` | Genera los temas completos y el simulacro. `motor` puede ser `auto` (por defecto), `claude`, `codex` u `opencode`. Con `todas` se saltan las materias ya completas. |
 | `preparar <materia>` | Arma el paquete para la IA sin llamarla. Queda en `Agente/ejecuciones/<ID>/prompt.txt`. |
 | `publicar <tarea> <carpeta>` | Publica productos escritos a mano o por otro agente (ver sección 6). |
 | `comentar <nota> "<texto>"` | Crea un comentario de corrección sobre una nota. |

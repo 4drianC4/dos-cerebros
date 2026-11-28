@@ -6,11 +6,13 @@ import argparse
 import fcntl
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import unicodedata
 import uuid
 from urllib.parse import unquote
@@ -28,6 +30,19 @@ LABELS = {"apunte": "Apunte", "observaciones": "Observaciones", "practica": "Pr�
 SUFFIX = {"apunte": "", "observaciones": " - Observaciones", "practica": " - Práctica",
           "soluciones": " - Soluciones", "simulacro": ""}
 SIMULACRO = "Simulacro"
+ENGINES = ("auto", "codex", "claude", "opencode")
+# Modelos gratuitos de OpenCode Zen, en orden de preferencia. Si uno llega al límite de uso o no
+# está disponible, se prueba el siguiente. Se puede cambiar con DOS_CEREBROS_OPENCODE_MODELOS
+# (lista separada por comas) o con "opencode_modelos" en Agente/config.json.
+OPENCODE_PREFERRED = ("opencode/deepseek-v4.1-flash-free", "opencode/mimo-v2.6-flash-free",
+                      "opencode/nemotron-3.5-super-vl-free", "opencode/flint-40b-free")
+# Herramientas integradas de opencode que se desactivan: el modelo solo recibe el paquete.
+OPENCODE_TOOLS = ("bash", "edit", "write", "read", "grep", "glob", "list", "patch", "multiedit",
+                  "webfetch", "websearch", "codesearch", "task", "todowrite", "todoread", "skill", "lsp")
+# Errores que opencode registra pero ante los que no termina: reintenta sin fin.
+OPENCODE_FATAL = re.compile(r"usage limit|rate limit|Model is unavailable|Upstream request failed|"
+                            r"insufficient|quota|ProviderModelNotFound|ModelNotFound|context.{0,20}(length|window)",
+                            re.I)
 
 
 def safe_name(text):
@@ -499,35 +514,162 @@ class System:
     @staticmethod
     def engine(choice="auto"):
         if choice == "auto":
-            choice = "codex" if shutil.which("codex") else ("claude" if shutil.which("claude") else None)
+            choice = next((e for e in ("codex", "claude", "opencode") if shutil.which(e)), None)
             if not choice:
-                raise ValueError("No se encontró Codex CLI ni Claude Code CLI en PATH")
-        if choice not in {"codex", "claude"}:
+                raise ValueError("No se encontró Codex CLI, Claude Code CLI ni opencode en PATH")
+        if choice not in {"codex", "claude", "opencode"}:
             raise ValueError("Motor desconocido: " + str(choice))
         if not shutil.which(choice):
             raise ValueError(choice + " no está instalado o no está en PATH")
         return choice
 
+    def opencode_models(self):
+        env = os.environ.get("DOS_CEREBROS_OPENCODE_MODELOS", "").strip()
+        if env:
+            return [m.strip() for m in env.split(",") if m.strip()]
+        configured = self.config.get("opencode_modelos")
+        if configured:
+            return list(configured)
+        try:
+            out = subprocess.run(["opencode", "models"], capture_output=True, text=True, timeout=120).stdout
+        except (OSError, subprocess.TimeoutExpired):
+            out = ""
+        free = [line.strip() for line in out.splitlines() if line.strip().endswith("-free")]
+        if not free:
+            return list(OPENCODE_PREFERRED)
+        rank = {m: i for i, m in enumerate(OPENCODE_PREFERRED)}
+        return sorted(free, key=lambda m: (rank.get(m, len(rank)), m))
+
+    @staticmethod
+    def opencode_text(stdout):
+        """Une las partes de texto de los eventos JSON de `opencode run --format json`."""
+        parts, errors = [], []
+        for line in stdout.splitlines():
+            try:
+                event = json.loads(line)
+            except ValueError:
+                continue
+            part = event.get("part") or {}
+            if event.get("type") == "text" and part.get("text"):
+                parts.append(part["text"])
+            elif event.get("type") == "error":
+                errors.append(json.dumps(event.get("error", event), ensure_ascii=False))
+        return "".join(parts), errors
+
+    @staticmethod
+    def extract_json(text):
+        fenced = re.findall(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.S)
+        candidates = fenced[::-1] + ([text[text.find("{"):text.rfind("}") + 1]] if "{" in text else [])
+        for candidate in candidates:
+            try:
+                data = json.loads(candidate)
+            except ValueError:
+                continue
+            if isinstance(data, dict) and isinstance(data.get("productos"), list):
+                data.setdefault("resumen", "")
+                return data
+        raise ValueError("La respuesta no contiene un JSON válido con 'resumen' y 'productos'")
+
+    def run_opencode(self, prompt, taskdir, tmp, log):
+        """Prueba los modelos gratuitos en orden hasta obtener un JSON válido."""
+        schema = (taskdir / "schema.json").read_text(encoding="utf-8")
+        instructions = ("Eres un generador de material de estudio. No uses herramientas. Responde ÚNICAMENTE con "
+                        "un objeto JSON válido (sin texto antes ni después, sin bloque de código) que cumpla este "
+                        "esquema JSON:\n" + schema)
+        dump(Path(tmp) / "opencode.json", {
+            "$schema": "https://opencode.ai/config.json", "share": "disabled", "autoupdate": False,
+            "agent": {"dos-cerebros": {"mode": "primary", "description": "Sin herramientas; solo el paquete",
+                                       "prompt": instructions, "tools": {t: False for t in OPENCODE_TOOLS},
+                                       "permission": {"edit": "deny", "bash": "deny", "webfetch": "deny"}}}})
+        timeout = int(os.environ.get("DOS_CEREBROS_OPENCODE_TIMEOUT", "1800"))
+        failures = []
+        for model in self.opencode_models():
+            print(f"  opencode → {model}", flush=True)
+            log.write(f"\n===== {now()} modelo {model} =====\n")
+            log.flush()
+            cmd = ["opencode", "run", "--pure", "--agent", "dos-cerebros", "-m", model, "--format", "json",
+                   "--print-logs", "--log-level", "WARN", "--dir", tmp]
+            proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                                    text=True, cwd=tmp)
+            fatal, out = [], []
+
+            def read_err():
+                for line in proc.stderr:
+                    log.write(line)
+                    if "level=ERROR" in line and OPENCODE_FATAL.search(line):
+                        fatal.append(line.strip())
+                        proc.kill()
+
+            def read_out():
+                out.append(proc.stdout.read())
+
+            def feed():
+                try:
+                    proc.stdin.write(prompt)
+                    proc.stdin.close()
+                except (BrokenPipeError, OSError):
+                    pass
+
+            threads = [threading.Thread(target=f, daemon=True) for f in (read_err, read_out, feed)]
+            for t in threads:
+                t.start()
+            try:
+                proc.wait(timeout=timeout)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+                fatal.append(f"sin respuesta en {timeout} s")
+            for t in threads[:2]:
+                t.join(timeout=10)
+            for pipe in (proc.stdin, proc.stdout, proc.stderr):
+                try:
+                    pipe.close()
+                except OSError:
+                    pass
+            stdout = "".join(out)
+            write(taskdir / "opencode-salida.jsonl", stdout)
+            text, errors = self.opencode_text(stdout)
+            if fatal or errors or proc.returncode:
+                reason = (fatal or errors or [f"código de salida {proc.returncode}"])[0]
+                failures.append(f"{model}: {reason[-200:]}")
+                continue
+            try:
+                result = self.extract_json(text)
+            except ValueError as e:
+                write(taskdir / "opencode-texto.txt", text)
+                failures.append(f"{model}: {e}")
+                continue
+            dump(taskdir / "respuesta.json", result)
+            return model
+        detail = "\n  ".join(failures) or "no hay modelos configurados"
+        raise ValueError("Ningún modelo de opencode dio una respuesta válida. No se publicaron resultados.\n  " + detail)
+
     def run(self, taskdir, motor="auto"):
         motor = self.engine(motor)
         prompt = (taskdir / "prompt.txt").read_text(encoding="utf-8")
         logfile = taskdir / (motor + ".log")
+        model = None
         # Empty workspace plus no tools: only the explicit packet is needed.
         with tempfile.TemporaryDirectory(prefix="dos-cerebros-") as tmp:
-            if motor == "codex":
-                cmd = ["codex", "exec", "--ignore-user-config", "--ephemeral", "--skip-git-repo-check",
-                       "--sandbox", "read-only", "-C", tmp, "--output-schema", str(taskdir / "schema.json"),
-                       "--output-last-message", str(taskdir / "respuesta.json"), "-"]
+            if motor == "opencode":
+                print(f"Ejecutando opencode con modelos gratuitos. Registro: {logfile}", flush=True)
+                with logfile.open("w", encoding="utf-8") as log:
+                    model = self.run_opencode(prompt, taskdir, tmp, log)
             else:
-                schema = (taskdir / "schema.json").read_text(encoding="utf-8")
-                cmd = ["claude", "-p", "--output-format", "json", "--json-schema", schema,
-                       "--tools", "", "--no-session-persistence"]
-            print(f"Ejecutando {motor}; puede tardar varios minutos. Registro: {logfile}", flush=True)
-            with logfile.open("w", encoding="utf-8") as log:
-                r = subprocess.run(cmd, input=prompt, text=True, cwd=tmp,
-                                   stdout=subprocess.PIPE if motor == "claude" else log, stderr=log)
-            if r.returncode:
-                raise ValueError(f"{motor} falló; revisar {logfile.name}. No se publicaron resultados.")
+                if motor == "codex":
+                    cmd = ["codex", "exec", "--ignore-user-config", "--ephemeral", "--skip-git-repo-check",
+                           "--sandbox", "read-only", "-C", tmp, "--output-schema", str(taskdir / "schema.json"),
+                           "--output-last-message", str(taskdir / "respuesta.json"), "-"]
+                else:
+                    schema = (taskdir / "schema.json").read_text(encoding="utf-8")
+                    cmd = ["claude", "-p", "--output-format", "json", "--json-schema", schema,
+                           "--tools", "", "--no-session-persistence"]
+                print(f"Ejecutando {motor}; puede tardar varios minutos. Registro: {logfile}", flush=True)
+                with logfile.open("w", encoding="utf-8") as log:
+                    r = subprocess.run(cmd, input=prompt, text=True, cwd=tmp,
+                                       stdout=subprocess.PIPE if motor == "claude" else log, stderr=log)
+                if r.returncode:
+                    raise ValueError(f"{motor} falló; revisar {logfile.name}. No se publicaron resultados.")
             if motor == "claude":
                 write(taskdir / "claude-salida.json", r.stdout)
                 envelope = json.loads(r.stdout)
@@ -539,6 +681,8 @@ class System:
                 dump(taskdir / "respuesta.json", result)
         task = load(taskdir / "tarea.json")
         task["motor"] = motor
+        if model:
+            task["modelo"] = model
         dump(taskdir / "tarea.json", task)
         return self.apply(taskdir, taskdir / "respuesta.json")
 
@@ -908,7 +1052,7 @@ class System:
             info = load(published)
             text += f"- `{task['id']}` · {task['materia']} · {len(info['archivos'])} productos"
             text += " · corrección por comentario" if task["comentario"] else " · generación"
-            text += " · motor: " + task.get("motor", "codex")
+            text += " · motor: " + task.get("motor", "codex") + (" (" + task["modelo"] + ")" if task.get("modelo") else "")
             text += ": " + info["resumen"].replace("\n", " ") + "\n"
         text += "\n## Pruebas locales\n\n"
         validation = self.agent / "estado/pruebas.json"
@@ -959,10 +1103,10 @@ def main():
         c.add_argument("--materia", required=True)
         c.add_argument("--fuente", help="ID o ruta exacta; por defecto primera fuente con texto")
         c.add_argument("--curso", action="store_true", help="Incluye todo el texto extraído de la materia, sin truncarlo")
-        c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+        c.add_argument("--motor", default="auto", choices=ENGINES)
     c = commands.add_parser("ejecutar")
     c.add_argument("tarea", help="ID previamente preparado")
-    c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+    c.add_argument("--motor", default="auto", choices=ENGINES)
     c = commands.add_parser("aplicar")
     c.add_argument("tarea")
     c.add_argument("respuesta", type=Path)
@@ -976,13 +1120,13 @@ def main():
     c.add_argument("comentario", help="ID C-…")
     c.add_argument("--materia", required=True)
     c.add_argument("--solo-preparar", action="store_true")
-    c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+    c.add_argument("--motor", default="auto", choices=ENGINES)
     c = commands.add_parser("aceptar")
     c.add_argument("comentario")
     c = commands.add_parser("procesar-comentarios", help="Una pasada: borradores a comentarios y corrección de pendientes")
-    c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+    c.add_argument("--motor", default="auto", choices=ENGINES)
     c = commands.add_parser("vigilar", help="Aplica automáticamente los comentarios nuevos (servicio)")
-    c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+    c.add_argument("--motor", default="auto", choices=ENGINES)
     c.add_argument("--intervalo", type=int, default=20)
     commands.add_parser("materias", help="Lista materias, rutas y productos publicados")
     commands.add_parser("indice", help="Regenera mapas e índice global de materias")
@@ -999,7 +1143,7 @@ def main():
     c = commands.add_parser("generar-todo", help="Genera el curso de cada materia (temas completos y simulacro)")
     c.add_argument("--forzar", action="store_true", help="Regenera también materias completas")
     c.add_argument("--solo-preparar", action="store_true")
-    c.add_argument("--motor", default="auto", choices=["auto", "codex", "claude"])
+    c.add_argument("--motor", default="auto", choices=ENGINES)
     commands.add_parser("informe")
     commands.add_parser("pruebas")
     args = p.parse_args()

@@ -15,7 +15,7 @@ Uso: ./estudiar.sh <comando> [argumentos]
   detectar                       Lista carpetas de materias sin registrar
   registrar-todo                 Registra todas las carpetas detectadas
   actualizar [materia]           Reinventaría originales (tras añadir apuntes) y regenera mapas
-  generar <materia|todas> [motor]  Genera temas completos y simulacro (motor: auto|claude|codex)
+  generar <materia|todas> [motor]  Genera temas completos y simulacro (motor: auto|claude|codex|opencode)
   preparar <materia>             Prepara el paquete sin llamar a la IA
   publicar <tarea> <carpeta>     Publica productos en Markdown (apuntes/, observaciones/, practicas/, soluciones/, simulacro.md)
   comentar <nota> "<texto>"      Crea un comentario de corrección
