@@ -1,0 +1,45 @@
+Búsqueda por Amplitud (BFS)
+
+Grafos sin peso
+
+Su estructura es una cola (Queue)
+
+Distancias incrementales
+
+Inicialización al infinito
+
+Algoritmos de Caminos Cortos
+
+Camino en Grafos
+
+Dijkstra
+
+Aristas con peso positivo
+
+Cola de prioridad
+
+Vértices dummies y reloj de alarma
+
+Operación decreasekey
+
+Bellman-Ford
+
+DAG (Grafo Dirigido Aciclico)
+
+Aristas con pesos negativos
+
+Sin ciclos negativos
+
+Reevaluación de aristas previas
+
+Iteraciones |V|-1 veces
+
+Uso de orden topológico
+
+Basado en DFS
+
+Simplificación del camino corto
+
+Distancia
+
+Se busca siempre el camino más corto

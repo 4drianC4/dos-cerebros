@@ -1,0 +1,24 @@
+{
+  "fecha_utc": "2026-11-26T09:49:47.638563+00:00",
+  "resumen": "Apuntes mejorados por tema (7) a partir de las notas de Evaluación y Auditoría, con correcciones y ejemplos resueltos; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 01 Evaluación de sistemas, métricas y calidad.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 02 Defectos y principios de las pruebas.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 03 Ciclo de vida y proceso de pruebas.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 04 Pruebas de caja blanca y complejidad ciclomática.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 05 Pruebas de caja negra.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 07 Auditoría de sistemas de información.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - Observaciones.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - Práctica.md",
+    "Humano/Estudio/auditoria/Simulacros/Auditoría - Simulacro.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/auditoria/Apuntes/curso-integrado.md",
+    "Humano/Estudio/auditoria/Observaciones/curso-integrado.md",
+    "Humano/Estudio/auditoria/Practicas/curso-integrado.md",
+    "Humano/Estudio/auditoria/Simulacros/curso-integrado.md",
+    "Humano/Estudio/auditoria/Soluciones/curso-integrado.md"
+  ]
+}

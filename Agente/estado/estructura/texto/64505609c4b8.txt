@@ -1,0 +1,46 @@
+      Estr. y semántica de lenguajes de programación. Examen 2do parcial. 5 de diciembre del 2022
+
+
+Apellido(s)_________________________________ Nombre(s)______________________________________
+
+1. Completa el siguiente cuadro, con tres lenguajes de programación diferentes de los expuestos en clases (15 puntos).
+
+        Lenguaje de          Paradigma(s) al que                   Características             Utilidad principal
+       Programación              pertenece
+
+
+                                                        -
+
+                                                        -
+
+                                                        -
+
+
+
+                                                        -
+
+                                                        -
+
+                                                        -
+
+
+
+                                                        -
+
+                                                        -
+
+                                                        -
+
+
+
+
+2. Para la función que calcula el máximo común divisor mediante el algoritmo de Euclides
+         mcd x 0 = x
+         mcd x y = mcd y (mod x y)
+
+   a) Escribir mcd en el lenguaje de programación Prolog. (10 puntos)
+   b) Escribir la función mcd en cálculo lambda (10 puntos).
+   c) Probar para función del inciso (b) con mcd 2 3. (15 puntos)
+
+3. En Scheme o ML, escribir un programa que dada una lista de enteros, sume los elementos de la lista. (10 puntos)
+

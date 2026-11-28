@@ -1,0 +1,123 @@
+{
+  "id": "20261126T134048-0b37722f",
+  "materia": "estructura-1-2025",
+  "fecha_utc": "2026-11-26T13:40:48.781268+00:00",
+  "primaria": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "e1ca2125759f",
+      "ruta": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+      "sha256": "5b47dc476f89a45de630382385d7462fdb5d0b24520aae241e67cde22820754f",
+      "bytes": 1410,
+      "estado": "texto_markdown",
+      "caracteres": 1389,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/e1ca2125759f.txt"
+    },
+    {
+      "id": "7a956627ef54",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+      "sha256": "de0bef00921d5a8a19b2dc2d92bae3fccddd051c371e315433fefb736273a5de",
+      "bytes": 9365,
+      "estado": "texto_markdown",
+      "caracteres": 9219,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/7a956627ef54.txt"
+    },
+    {
+      "id": "06e9ea98111b",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+      "sha256": "0a2d479d99eb96db5ff240ab234fa8cefead2a066f89844183fa719a70d8b831",
+      "bytes": 1258,
+      "estado": "texto_markdown",
+      "caracteres": 1255,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/06e9ea98111b.txt"
+    },
+    {
+      "id": "6bfce1d60df9",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP3..md",
+      "sha256": "fbede88f572bfd99352a1a10711a5f928dcd3fede87d0734ae3916c5ab8c5f35",
+      "bytes": 1144,
+      "estado": "texto_markdown",
+      "caracteres": 1135,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/6bfce1d60df9.txt"
+    },
+    {
+      "id": "9c14b19b9e2e",
+      "ruta": "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+      "sha256": "e46be81c47efb6f1f2bdcbec04e67aee0c6cbbcc53a546c6c0e75679b3ccdc82",
+      "bytes": 455,
+      "estado": "texto_markdown",
+      "caracteres": 446,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/9c14b19b9e2e.txt"
+    },
+    {
+      "id": "ae7a1f8f2cd6",
+      "ruta": "Humano/Materias/Estructura y Semantica/Presentación.md",
+      "sha256": "63e1e28f8ab7ebf00c28378091e1523a70c7ad1afe39958bbacaffd0a81e4975",
+      "bytes": 211,
+      "estado": "texto_markdown",
+      "caracteres": 208,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/ae7a1f8f2cd6.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas.md",
+      "sha256": "957b6380e409c55e5a1e920ebe483e0a7e84d3f875da1a0e4eb126e4dcb51c94",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes.md",
+      "sha256": "8c877f6058bda9c99d375256aad44244622ac1aee47cc87a6390187fe51f9348",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 03 Valores y tipos.md",
+      "sha256": "1d472a0e84126fe30e7ef6e7488a28958ea6401ada645b727990209e3fe3a2f4",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones.md",
+      "sha256": "06ccc903e875a11146a48a0339e69debf9f8de028ba00947c66c98d401e91c16",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - Observaciones.md",
+      "sha256": "f01275d8d03148fed4eca55c740eef3d77f9b16f3b0c7b0ea36c2c93b84a01c3",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - Práctica.md",
+      "sha256": "6ca24e0ccd2cf4194b9291a2286453822726c49376b0368640bd56a2d65302da",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/estructura-1-2025/Simulacros/Estructura 1-2025 - Simulacro.md",
+      "sha256": "458f4db9be63a351b571ffd11475c64e45e248efb7a927b7845f167b7996044c",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - Soluciones.md",
+      "sha256": "badb06b004c02167fd0a9d4b48e8a3cf05e842f53d0023a4706dbb669c620a79",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,24 @@
+val pi=3.14159
+and sin = fn (x: real) => ...
+and cos = fn (x: real) => ... ^Rvn2m64i
+
+declaración
+colateral ^GHI7bJm8
+
+funcion ^0XJ1a21T
+
+cuerpos de las
+funciones ^4jYMMNMi
+
+parámetro
+formal ^VID9f02I
+
+si se agregara otro and...
+val pi=3.14159
+and sin = fn (x: real) => ...
+and cos = fn (x: real) => ...
+and tan = fn (x: real) => sin(x)/cos(x) ^F7aBooHD
+
+tendremos
+error por
+el and ^ae815YLc

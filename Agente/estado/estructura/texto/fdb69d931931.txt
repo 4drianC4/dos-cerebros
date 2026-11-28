@@ -1,0 +1,94 @@
+tipo1 funcion(int a){
+    print ("el valor de a al ingresar:");
+    print (a);
+    a = a+1;
+    print ("el valor de a al salir es");
+}
+.
+.
+.
+b = 2; print(b);
+...funcion(b)
+print(b) ^7ciRK9zF
+
+primero imprime: 2
+            luego: el valor de a al ingresar es: 2
+   luego imprime: el valor de a al salir es 3
+y para finalizar se imprime: 2 ^9ESRh7G9
+
+argumento
+parametro actual ^fgV3QfFp
+
+Mecanismo de paso de parámetros por copia
+- paso de parámetro por valor
+- paso de parámetro por resultado ^c4xfayP9
+
+- paso de parámetro por valor ^Vlc7BrUD
+
+a ^VxwxbbEQ
+
+a se crea pero es indeterminado ^TqRz8OlY
+
+? ^QORgy2bK
+
+tipo1 funcion(<res> int a){
+    a = 10;
+    print ("el valor de a al ingresar:");
+    print (a);
+    a = a+1;
+    print ("el valor de a al salir es");
+}
+.
+.
+.
+b = 2; print(b);
+...funcion(b)
+print(b) ^4ODBhBqT
+
+10 ^O3nbvt2d
+
+a ^MPznYmDO
+
+se copia al salir ^Gz9mPgs3
+
+primero imprime: 2
+            luego: el valor de a al ingresar es: 10
+   luego imprime: el valor de a al salir es 11
+y para finalizar se imprime: 11 ^sW2MW33N
+
+se copia al ingresar ^KeUTiTAq
+
+PASO DE PARÁMETRO POR VALOR-RESULTADO ^hXaMVMXH
+
+tipo1 funcion(<v*r> int a){
+    a = a * 10; 
+    print ("el valor de a al ingresar:");
+    print (a); print("b", b);
+    a = a+1;
+    print ("el valor de a al salir es"); print a
+}
+.
+.
+.
+b = 2; print(b);
+...funcion(b)
+print(b) ^P1QgjWA6
+
+primero imprime: 2
+            luego: el valor de a al ingresar es: 20 b 2
+   luego imprime: el valor de a al salir es 21
+y para finalizar se imprime: 21 ^50wkrBwM
+
+b ^8cVY7LPG
+
+a ^cUeoaEWb
+
+2 ^tIA1jBed
+
+2
+20
+21 ^weO4HemG
+
+21 ^hwx2GZbV
+
+parametro formal ^e2lVWqaB

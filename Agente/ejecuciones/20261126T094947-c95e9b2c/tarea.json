@@ -1,0 +1,187 @@
+{
+  "id": "20261126T094947-c95e9b2c",
+  "materia": "auditoria",
+  "fecha_utc": "2026-11-26T09:49:47.574019+00:00",
+  "primaria": "Humano/Materias/Apuntes Evaluación y Auditoría/1. Introducción.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "b880b4a8d6a7",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/1. Introducción.md",
+      "sha256": "e25c36a82eb635e5771edf3b901983bd8197529ad8c626064c600249e709a127",
+      "bytes": 1399,
+      "estado": "texto_markdown",
+      "caracteres": 1369,
+      "extraccion": "Agente/estado/auditoria/texto/b880b4a8d6a7.txt"
+    },
+    {
+      "id": "5fcbcdb44265",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/1.2 Introducción.md",
+      "sha256": "c6646900b6ec4ef96c54ce3df973a2e6d051d2b091a2e906be54647d23f63c0d",
+      "bytes": 4368,
+      "estado": "texto_markdown",
+      "caracteres": 4315,
+      "extraccion": "Agente/estado/auditoria/texto/5fcbcdb44265.txt"
+    },
+    {
+      "id": "e6f454745751",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/2.1 Técnicas de prueba de Software.md",
+      "sha256": "3b527eb894a5d2f73c5998383209185594c07398c13fa4eac1958595d2ab4be5",
+      "bytes": 2823,
+      "estado": "texto_markdown",
+      "caracteres": 2789,
+      "extraccion": "Agente/estado/auditoria/texto/e6f454745751.txt"
+    },
+    {
+      "id": "f38150e8cafc",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/6. Pruebas de usabilidad.md",
+      "sha256": "b67f14b8cbd7c635f6a6509af8c8f49edfce7c43c30bde11d1b25e156be8f635",
+      "bytes": 2088,
+      "estado": "texto_markdown",
+      "caracteres": 2058,
+      "extraccion": "Agente/estado/auditoria/texto/f38150e8cafc.txt"
+    },
+    {
+      "id": "8f38b7afca60",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Auditoria.md",
+      "sha256": "26c82a77e67b2655cb6410e810583238a14c480b43bc600168cfa54d065cae4a",
+      "bytes": 490,
+      "estado": "texto_markdown",
+      "caracteres": 481,
+      "extraccion": "Agente/estado/auditoria/texto/8f38b7afca60.txt"
+    },
+    {
+      "id": "897079406d28",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Causa y Efecto.md",
+      "sha256": "53a3f114cac5a39f08e83e0a534c6b996e678bf5aa14aea73a9e14f6d09051e3",
+      "bytes": 6,
+      "estado": "texto_markdown",
+      "caracteres": 6,
+      "extraccion": "Agente/estado/auditoria/texto/897079406d28.txt"
+    },
+    {
+      "id": "f9965672c495",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Complejidad de McCabe.md",
+      "sha256": "e1fd75090c595ec062fca07e0b9735099446eb2c9dc38bd8774d6ffd5b409b63",
+      "bytes": 330,
+      "estado": "texto_markdown",
+      "caracteres": 325,
+      "extraccion": "Agente/estado/auditoria/texto/f9965672c495.txt"
+    },
+    {
+      "id": "db375004df04",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Diseño de pruebas de caja negra BVA.md",
+      "sha256": "7063dee78562bf41bf067b42dd6cae8c0f96016afd9a921485fef80b4c5da39c",
+      "bytes": 843,
+      "estado": "texto_markdown",
+      "caracteres": 832,
+      "extraccion": "Agente/estado/auditoria/texto/db375004df04.txt"
+    },
+    {
+      "id": "f526cad516f1",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Encuenstas.md",
+      "sha256": "f98f40a84b23d1b9af3f0df5f02e1f6ffe5d7b15878b9a9027c75983f517a9b8",
+      "bytes": 595,
+      "estado": "texto_markdown",
+      "caracteres": 587,
+      "extraccion": "Agente/estado/auditoria/texto/f526cad516f1.txt"
+    },
+    {
+      "id": "56c460c043c9",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Evaluación y Auditoría.md",
+      "sha256": "e07d4f6367cf9d149765da781481de2d1c99a177d095abcddeede7210d6aa5aa",
+      "bytes": 83,
+      "estado": "texto_markdown",
+      "caracteres": 80,
+      "extraccion": "Agente/estado/auditoria/texto/56c460c043c9.txt"
+    },
+    {
+      "id": "cf275425273a",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/PLAN DE PRUEBAS.md",
+      "sha256": "778eb8e127d7a1f0959169d76260d99439e98b64af61ffeb2688bfd1893744d4",
+      "bytes": 6,
+      "estado": "texto_markdown",
+      "caracteres": 6,
+      "extraccion": "Agente/estado/auditoria/texto/cf275425273a.txt"
+    },
+    {
+      "id": "b6fa02ff0f66",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Pruebas de caja blanca.md",
+      "sha256": "fdfb5e3f1e8f35fe1ac5a3c72670bf0e4f9d431930bcbefdee472bdf7a1f0801",
+      "bytes": 619,
+      "estado": "texto_markdown",
+      "caracteres": 614,
+      "extraccion": "Agente/estado/auditoria/texto/b6fa02ff0f66.txt"
+    },
+    {
+      "id": "88e8ac9b1d79",
+      "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría/Pruebas del sistema (uat).md",
+      "sha256": "641fbca4c9f4ef4c40abcba7764462b1d19500b636b76759d8864e16e291fb28",
+      "bytes": 439,
+      "estado": "texto_markdown",
+      "caracteres": 437,
+      "extraccion": "Agente/estado/auditoria/texto/88e8ac9b1d79.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/auditoria/Apuntes/curso-integrado.md",
+      "sha256": "654e9c50040161fe8fdd8546bd5b7bc7994eb7844343306539e26a2f77d539fa"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/auditoria/Observaciones/Auditoría - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/auditoria/Observaciones/curso-integrado.md",
+      "sha256": "7016f7310c7b49285a6997e27055db102328f131e5dc8929458ca6792b1b08cc",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/auditoria/Practicas/Auditoría - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/auditoria/Practicas/curso-integrado.md",
+      "sha256": "229bbaf1a8c12b2e111768d767bbc6fc246c963e40933ce5428ddbef5a5bced1",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/auditoria/Simulacros/Auditoría - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/auditoria/Simulacros/curso-integrado.md",
+      "sha256": "1e4c2a26b70ffa34913416508abe31f74fae94e3c6f51dbc322a29f3736dc8a1",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/auditoria/Soluciones/Auditoría - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/auditoria/Soluciones/curso-integrado.md",
+      "sha256": "5f68dca284595b5f5c044a690a6d70120cfe9a5cafe39bfd05afdd6063f4e381",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,943 @@
+{
+  "materia": "bi-bigdata",
+  "fecha_utc": "2026-11-20T18:16:28.091803+00:00",
+  "fuentes": [
+    {
+      "id": "d43c2fa5cc2b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0013.jpg",
+      "sha256": "d18a3948cb56ab9ef97564089b7b75cae39fe487ca959872bf041f811e818c34",
+      "bytes": 136522,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d43c2fa5cc2b.txt"
+    },
+    {
+      "id": "a0689ad74878",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0014.jpg",
+      "sha256": "ff9aaa3b92e5d6ed731741922acc25ab50b1e135c77977e65a4db9fc5b343e07",
+      "bytes": 74609,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/a0689ad74878.txt"
+    },
+    {
+      "id": "c4e30b95397a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0015.jpg",
+      "sha256": "08c5bd509ddab6bfbb0c00710f28404ccae2f76d824c189e67394cea36b51bef",
+      "bytes": 71934,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/c4e30b95397a.txt"
+    },
+    {
+      "id": "038614779a7c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0016.jpg",
+      "sha256": "63cc4118d2cb0cdf1bde895bfef07e0fbeae8b9673d67c8a8ff6553314dd9584",
+      "bytes": 80027,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/038614779a7c.txt"
+    },
+    {
+      "id": "3583347ed15b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0017.jpg",
+      "sha256": "42b58d6f54411b03313da77496082d3a7eeced6555495f1be7fb2a7cf9b9f8ef",
+      "bytes": 67554,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/3583347ed15b.txt"
+    },
+    {
+      "id": "26201ed3fc3c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0018.jpg",
+      "sha256": "c7174cccd5caab537557afa3331fecd7b30f9ca0c8e11e07a5841452ae47e367",
+      "bytes": 93422,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/26201ed3fc3c.txt"
+    },
+    {
+      "id": "9e1302458299",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0019.jpg",
+      "sha256": "856945a5a4524849026a731e32c56aa4da20dc7f9b8daddadd17acdbdca46255",
+      "bytes": 82023,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/9e1302458299.txt"
+    },
+    {
+      "id": "e178d265d623",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0020.jpg",
+      "sha256": "8b3f47d76473937ddc7824f7874fe6769be1ff0ca4ccd1803437d39fe8739194",
+      "bytes": 95704,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e178d265d623.txt"
+    },
+    {
+      "id": "c6c122c2049a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240405-WA0021.jpg",
+      "sha256": "22838e672f588920fb3add68a48929e5a88356f732342bed1d05d0c07e14ab58",
+      "bytes": 64523,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/c6c122c2049a.txt"
+    },
+    {
+      "id": "e0b7a7240b50",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240406-WA0000.jpg",
+      "sha256": "7c9861b381af140a917c22bd3408466257afd53ce326548f9d254ad102045fa9",
+      "bytes": 23100,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e0b7a7240b50.txt"
+    },
+    {
+      "id": "ca5fd10c1b4e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0006.jpg",
+      "sha256": "4bbb3d395f0cb89551705854d1def0d24913ab22a25dfdb9bb17647c2d534c52",
+      "bytes": 176645,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ca5fd10c1b4e.txt"
+    },
+    {
+      "id": "3103a75adcc3",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0008.jpg",
+      "sha256": "6403607e99708c881f1b2b3c05184cb5c059c228ea36366a24cc553beef876e3",
+      "bytes": 205649,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/3103a75adcc3.txt"
+    },
+    {
+      "id": "8e8e4a599637",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0009.jpg",
+      "sha256": "197660e22e76e1bb3aead5e4aff7395112dba62502a497379de9ab86b825c8a6",
+      "bytes": 78809,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8e8e4a599637.txt"
+    },
+    {
+      "id": "036a49032b05",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0010.jpg",
+      "sha256": "f6ea267bf0e6080f6d88ff4cbe49df29473a2fee4d64e96828124403cd6f2682",
+      "bytes": 175572,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/036a49032b05.txt"
+    },
+    {
+      "id": "e72af1c583a2",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0011 1.jpg",
+      "sha256": "0c5fa47e2dd435f3232c7606425028085f0bc7cacd1949e8df94023bd6ff6ef4",
+      "bytes": 81716,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e72af1c583a2.txt"
+    },
+    {
+      "id": "8e070c83a0bc",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0011.jpg",
+      "sha256": "0c5fa47e2dd435f3232c7606425028085f0bc7cacd1949e8df94023bd6ff6ef4",
+      "bytes": 81716,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8e070c83a0bc.txt"
+    },
+    {
+      "id": "96f117c9247e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0012.jpg",
+      "sha256": "c1709b6f3cd9cba4ec30062ed381adcc2bcc75648e37211d78376a5d7a3bb61b",
+      "bytes": 46371,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/96f117c9247e.txt"
+    },
+    {
+      "id": "ad9d49365ad0",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0013.jpg",
+      "sha256": "f7679d6999eea21fcab81a76c5d74b38530b84db9d365686307ad81fac9138a3",
+      "bytes": 103415,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ad9d49365ad0.txt"
+    },
+    {
+      "id": "5ae8171c6bdf",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0014.jpg",
+      "sha256": "f350f20865e8bfaa25deee0b03047e79eb53876ef1380899f8515ad1d2867632",
+      "bytes": 101538,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/5ae8171c6bdf.txt"
+    },
+    {
+      "id": "be72ebbedebc",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0015.jpg",
+      "sha256": "8a7f303c3cca0a938934290420a0093490017c87502f744b87a5f81f2397cd89",
+      "bytes": 246827,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/be72ebbedebc.txt"
+    },
+    {
+      "id": "48a5052a4385",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0016.jpg",
+      "sha256": "488f920d26bc9000d30a23c4079a97a47159ae79e6f1e26168596990d8484a6e",
+      "bytes": 234009,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/48a5052a4385.txt"
+    },
+    {
+      "id": "3d78b39c9f5a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0017.jpg",
+      "sha256": "f6fd6c0acf8c38738cfb9bb69b0c53485fc343f7f2c85a7c8c6019be2f3c799c",
+      "bytes": 194843,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/3d78b39c9f5a.txt"
+    },
+    {
+      "id": "99df1d7d1e77",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0018.jpg",
+      "sha256": "eb8a2fc0f8e5899ae0217254d168044eb3d3fc36ca4b3b194c570fdcd1608d6a",
+      "bytes": 81287,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/99df1d7d1e77.txt"
+    },
+    {
+      "id": "ab41d7628608",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0020 1.jpg",
+      "sha256": "50b43b32643bc4642d840404fde9e0ba99cdc7655e4760bb50096549b901c4c0",
+      "bytes": 223416,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ab41d7628608.txt"
+    },
+    {
+      "id": "43d13d623cdf",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0020.jpg",
+      "sha256": "50b43b32643bc4642d840404fde9e0ba99cdc7655e4760bb50096549b901c4c0",
+      "bytes": 223416,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/43d13d623cdf.txt"
+    },
+    {
+      "id": "4be43d2d782c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0021 1.jpg",
+      "sha256": "0e2b0df9e045ac64a832f52b7bb04c11cdd401565bf00725006b7006a949e9b7",
+      "bytes": 232060,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/4be43d2d782c.txt"
+    },
+    {
+      "id": "bc4a120621b9",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240507-WA0021.jpg",
+      "sha256": "0e2b0df9e045ac64a832f52b7bb04c11cdd401565bf00725006b7006a949e9b7",
+      "bytes": 232060,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/bc4a120621b9.txt"
+    },
+    {
+      "id": "ca5a57060916",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0000.jpg",
+      "sha256": "0dfced52c63cd3deded8a681f952f19471500cb745eebe79dda552d3a4e3cefd",
+      "bytes": 151445,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ca5a57060916.txt"
+    },
+    {
+      "id": "922de469da26",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0001.jpg",
+      "sha256": "e06494a3f8aeb1fd39ee2e717b2110a7e50984571934a98bdf96b24a60447a0a",
+      "bytes": 124127,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/922de469da26.txt"
+    },
+    {
+      "id": "5a4e6a09b5a7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0002.jpg",
+      "sha256": "e1b69a8bdd23375772cc98b0816972806ab91f678cbd20526c02b46883a2b2d8",
+      "bytes": 58180,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/5a4e6a09b5a7.txt"
+    },
+    {
+      "id": "b36f263d37bf",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0003.jpg",
+      "sha256": "2c432dccba588ee9141866e6c1b860ac669443ee94de02df6bfb2b9c376faf25",
+      "bytes": 104076,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b36f263d37bf.txt"
+    },
+    {
+      "id": "ea37b4212a75",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0004.jpg",
+      "sha256": "08a2c0a9602ebef91210b25fe79c02312379aaf0c9ca0fa46c60c228947966be",
+      "bytes": 48972,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ea37b4212a75.txt"
+    },
+    {
+      "id": "0b23dd625393",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0005.jpg",
+      "sha256": "d4485c19e25dfb60e5201440854bfe67472d4e576f6e91d11defc7d4047aae29",
+      "bytes": 131908,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0b23dd625393.txt"
+    },
+    {
+      "id": "e55eccf440af",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240508-WA0006.jpg",
+      "sha256": "7e866979a1ac4066b208f019aec626d91a86cecf1fb1865a8ae92ea3ee82242a",
+      "bytes": 129789,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e55eccf440af.txt"
+    },
+    {
+      "id": "eb461ecdf7e7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0004(1).jpg",
+      "sha256": "bb26ba11a22aeb2c714edff654715e4b5144eabcecddf9d41c7f15363388c5d4",
+      "bytes": 71436,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/eb461ecdf7e7.txt"
+    },
+    {
+      "id": "c04fd3b6150e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0005.jpg",
+      "sha256": "4371fe64e23c843a44486a64b7b17b2f69aeac8449136f45bfaf84d2e8222041",
+      "bytes": 112275,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/c04fd3b6150e.txt"
+    },
+    {
+      "id": "1ec4fb23bc5c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0006.jpg",
+      "sha256": "9c2fbc9390165d44160733f32ff854211782c7fff779b939d7a58f664c7554dc",
+      "bytes": 96922,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1ec4fb23bc5c.txt"
+    },
+    {
+      "id": "dede7d7b3f91",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0007.jpg",
+      "sha256": "139cb711250a0450e744befb84502e4f86aa821be7bd6f8247db62bb92c3c931",
+      "bytes": 77028,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/dede7d7b3f91.txt"
+    },
+    {
+      "id": "7c2925275e69",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0008.jpg",
+      "sha256": "ce71b00b3c0cc5c5e5f73d36f0f83e37284486c2535d3c997bbfa20a973de500",
+      "bytes": 64148,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/7c2925275e69.txt"
+    },
+    {
+      "id": "8b8348f46d2f",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0009.jpg",
+      "sha256": "25eecc90afb25d484ed728d5b17ad73f53c8f8122a5726407f3951c57a5ce259",
+      "bytes": 100372,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8b8348f46d2f.txt"
+    },
+    {
+      "id": "7a25d9e7388c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240606-WA0010.jpg",
+      "sha256": "cb71058ee1f5b396119076919b28650e53f3cfa4afcfdbd4548fa7c11552eebe",
+      "bytes": 128568,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/7a25d9e7388c.txt"
+    },
+    {
+      "id": "89ea2b2801b7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240607-WA0008.jpg",
+      "sha256": "248058b6f8b57b7c3bfa37520040ed57831ab4755c4ba0974507146bbccb8ce7",
+      "bytes": 134857,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/89ea2b2801b7.txt"
+    },
+    {
+      "id": "27250430e7aa",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240607-WA0009.jpg",
+      "sha256": "54621c20abd52dc5a9179dc4b734b700ab06ca9d72475a0228769052c9657ecb",
+      "bytes": 94712,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/27250430e7aa.txt"
+    },
+    {
+      "id": "c55ba5b3c102",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Images/IMG-20240607-WA0010.jpg",
+      "sha256": "42a60a5842c50cc62087dbec1bde6983ab09c6a3a96c372c9790bcf707f055d2",
+      "bytes": 91696,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/bi-bigdata/texto/c55ba5b3c102.txt"
+    },
+    {
+      "id": "040288f693df",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Indice Business Intelligence y Big Data.md",
+      "sha256": "f3ef58828cd36dd7ce536b9439a2346cc8d8dc92e40113dff412ef122d2031d5",
+      "bytes": 2357,
+      "estado": "texto_markdown",
+      "caracteres": 2331,
+      "extraccion": "Agente/estado/bi-bigdata/texto/040288f693df.txt"
+    },
+    {
+      "id": "dc362257ab6e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.0. Qué es el Business Intelligence.md",
+      "sha256": "49507297f1c291e430c922cf38bdcc73f7b165d0139da1de90258fd23d5b404d",
+      "bytes": 549,
+      "estado": "texto_markdown",
+      "caracteres": 543,
+      "extraccion": "Agente/estado/bi-bigdata/texto/dc362257ab6e.txt"
+    },
+    {
+      "id": "11aa2ca4e361",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.1. Componentes del Business Intelligence.md",
+      "sha256": "4a9ec1887637f16d046d98637e7d1780ac070de7318308f237ae000dd390fbbd",
+      "bytes": 1437,
+      "estado": "texto_markdown",
+      "caracteres": 1410,
+      "extraccion": "Agente/estado/bi-bigdata/texto/11aa2ca4e361.txt"
+    },
+    {
+      "id": "d0e8fa961b14",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.2. Beneficios del Business Intelligence.md",
+      "sha256": "c7fc76d7bbbb1306b47eda2dddbcb8474bbe3c561dfe30c8662b096dd559e09e",
+      "bytes": 594,
+      "estado": "texto_markdown",
+      "caracteres": 590,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d0e8fa961b14.txt"
+    },
+    {
+      "id": "895074aa31fe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.3. Implementación del Business Intelligence.md",
+      "sha256": "573ad70788659941c7662d0401884ee172f5374525530640a7c9fc8c815786de",
+      "bytes": 563,
+      "estado": "texto_markdown",
+      "caracteres": 556,
+      "extraccion": "Agente/estado/bi-bigdata/texto/895074aa31fe.txt"
+    },
+    {
+      "id": "16168e2cfc0a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.4. Desafíos del Business Intelligence.md",
+      "sha256": "c511b4fb8354ef9367cd12b834abd412905e0768ed464b9567600ad1bb6bf700",
+      "bytes": 675,
+      "estado": "texto_markdown",
+      "caracteres": 660,
+      "extraccion": "Agente/estado/bi-bigdata/texto/16168e2cfc0a.txt"
+    },
+    {
+      "id": "53b0749496ca",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.5. Tipos de Datos.md",
+      "sha256": "f8c073bb59c2560137b08438f0646e8a7da64fa07894c18b597924cbaa37835f",
+      "bytes": 712,
+      "estado": "texto_markdown",
+      "caracteres": 703,
+      "extraccion": "Agente/estado/bi-bigdata/texto/53b0749496ca.txt"
+    },
+    {
+      "id": "1fd5b773e016",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.6. Proceso de analítica.md",
+      "sha256": "a9cc7d7132c856223776a9185ba9becd4166e9e12b5fa4d7ffe2461d74ddc550",
+      "bytes": 653,
+      "estado": "texto_markdown",
+      "caracteres": 640,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1fd5b773e016.txt"
+    },
+    {
+      "id": "fdaee0395ec5",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.7. Herramienta de Business Intelligence.md",
+      "sha256": "97f3dd4e165d90b666940552e0a45a61e7012fac3746def44368a7b788edb8df",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 292,
+      "extraccion": "Agente/estado/bi-bigdata/texto/fdaee0395ec5.txt"
+    },
+    {
+      "id": "43c9a9e6c24f",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.8. Tendencias en Business Intelligence.md",
+      "sha256": "dce62cf2a95ae9a44bd97b98e9a32942576d8d6b8d3f55cecff6bb6fbfcd4421",
+      "bytes": 514,
+      "estado": "texto_markdown",
+      "caracteres": 506,
+      "extraccion": "Agente/estado/bi-bigdata/texto/43c9a9e6c24f.txt"
+    },
+    {
+      "id": "bdb513e10e13",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.1. Introducción a Business Intelligence.md",
+      "sha256": "c35a91109f121eba50f562897bb082959bb887997baf2ccff498971b8e3b7878",
+      "bytes": 261,
+      "estado": "texto_markdown",
+      "caracteres": 257,
+      "extraccion": "Agente/estado/bi-bigdata/texto/bdb513e10e13.txt"
+    },
+    {
+      "id": "2582e2b069ad",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.2. Definición de Business Intelligence.md",
+      "sha256": "c4af02e9191c89fe2cb85511d5a53ad366f87c2b778121652d9cd3cbc77e22a5",
+      "bytes": 388,
+      "estado": "texto_markdown",
+      "caracteres": 379,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2582e2b069ad.txt"
+    },
+    {
+      "id": "ff8729035ad2",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.3 antecedentes del Business Intelligence.md",
+      "sha256": "5d7048874af3db29ead6ca91569ee08c93fbbf7a387a1b08c87f7b00f9135e7d",
+      "bytes": 439,
+      "estado": "texto_markdown",
+      "caracteres": 430,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ff8729035ad2.txt"
+    },
+    {
+      "id": "373a21265f2d",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.4. Quién necesita Business Intelligence.md",
+      "sha256": "a961a6d2bb68cfa913de5744e4c5ba0b822437418191d235283aeda58dba8721",
+      "bytes": 476,
+      "estado": "texto_markdown",
+      "caracteres": 472,
+      "extraccion": "Agente/estado/bi-bigdata/texto/373a21265f2d.txt"
+    },
+    {
+      "id": "ceb1b0fdcfa1",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.5.Por qué se necesita Business Intelligence.md",
+      "sha256": "db4830f2c490c46798abe1f50c911f323a1bc04d279d9f92b5b7e36ff5652d78",
+      "bytes": 370,
+      "estado": "texto_markdown",
+      "caracteres": 368,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ceb1b0fdcfa1.txt"
+    },
+    {
+      "id": "d341e05c8ebe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.6. Componentes del Business Intelligence.md",
+      "sha256": "e368eae1a86c9fb77df819e67e63dd987cac6007f241875f38b6189806536bfc",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 288,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d341e05c8ebe.txt"
+    },
+    {
+      "id": "0557c97a805a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.7. Procesos de Implementación de Business Intelligence.md",
+      "sha256": "d03f077b230e588f67b31954d097d1200163aae18e4fb00da556762de942b915",
+      "bytes": 309,
+      "estado": "texto_markdown",
+      "caracteres": 299,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0557c97a805a.txt"
+    },
+    {
+      "id": "b364a3699b05",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.8. Herramientas de Business Intelligence.md",
+      "sha256": "3b2d137402fe9a6a2e86d6e0a82be45b7e3daf31ceff340aa6829ff774f0abc2",
+      "bytes": 305,
+      "estado": "texto_markdown",
+      "caracteres": 302,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b364a3699b05.txt"
+    },
+    {
+      "id": "8e1b928b49d5",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.9. Conclusiones y Recomendaciones.md",
+      "sha256": "8d5ce35cbccd6657248792eb55279e97dbe676da0d78c4266bb2a986602f51de",
+      "bytes": 180,
+      "estado": "texto_markdown",
+      "caracteres": 177,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8e1b928b49d5.txt"
+    },
+    {
+      "id": "a83fce0fd029",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.1. La minería de Datos Una visión Multidimensional.md",
+      "sha256": "a21cc2c4cd7f966f52db9c0c9bacf4dea54b470b36d446a2ca672c02f8b34f8a",
+      "bytes": 514,
+      "estado": "texto_markdown",
+      "caracteres": 508,
+      "extraccion": "Agente/estado/bi-bigdata/texto/a83fce0fd029.txt"
+    },
+    {
+      "id": "4704d55ca6fe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.10. Data Warehouse Empresa Ventas Masivas.md",
+      "sha256": "716452657d31e043cedc3cbafa352de386df2ececa24e3e81c2ba96f2fbb9fcf",
+      "bytes": 28,
+      "estado": "texto_markdown",
+      "caracteres": 28,
+      "extraccion": "Agente/estado/bi-bigdata/texto/4704d55ca6fe.txt"
+    },
+    {
+      "id": "b5dfb4b08729",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.11. OLAP (Online Analytical Processing).md",
+      "sha256": "f2b0d12859214096f824682c6ca6f04f501c448ac43033d8d13fe94ce23a1d7c",
+      "bytes": 149,
+      "estado": "texto_markdown",
+      "caracteres": 149,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b5dfb4b08729.txt"
+    },
+    {
+      "id": "ee1fd4e71fa4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.12. Relación BI y DM (Data Mining).md",
+      "sha256": "56c02394ce2dfd09833a7cfa86cb15c097e33bcd4fa4fb1ba716d5abf11efe42",
+      "bytes": 668,
+      "estado": "texto_markdown",
+      "caracteres": 655,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ee1fd4e71fa4.txt"
+    },
+    {
+      "id": "0560882ec581",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.13. BI+DM.md",
+      "sha256": "30920bcfcd797319d8c3df91e4449c3359280d35e2161241969ea61b8b1cebb0",
+      "bytes": 524,
+      "estado": "texto_markdown",
+      "caracteres": 519,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0560882ec581.txt"
+    },
+    {
+      "id": "f5c66309d994",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.14. Clasificación (segmentación Clientes f(Edad, Ingresos)).md",
+      "sha256": "ae7e0996e08c025d446a7d1afcb8bb5ba9bccd8229f57f5ac2ef1c06942319a1",
+      "bytes": 30,
+      "estado": "texto_markdown",
+      "caracteres": 30,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f5c66309d994.txt"
+    },
+    {
+      "id": "eac543bddde9",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.2.Evolucion de los sistemas de Bases de Datos.md",
+      "sha256": "85f243a7d6d47d50eac6a304a96edb7fcf770fb9d2c1d7fa0a728396df66f384",
+      "bytes": 30,
+      "estado": "texto_markdown",
+      "caracteres": 30,
+      "extraccion": "Agente/estado/bi-bigdata/texto/eac543bddde9.txt"
+    },
+    {
+      "id": "7360120540cb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.3. Procesos de Descubrimiento de Conocimientos.md",
+      "sha256": "f6c8b07eb890a4fc7c79d3bb372553c96b25fef349ba661893e78a82602bc4c2",
+      "bytes": 440,
+      "estado": "texto_markdown",
+      "caracteres": 432,
+      "extraccion": "Agente/estado/bi-bigdata/texto/7360120540cb.txt"
+    },
+    {
+      "id": "53b9edaa11bb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.4. Tipos de Datos y Almacenamiento.md",
+      "sha256": "ca7454ee878824486c4749ccb35b4bcf82486ef09d8f9eb75d5f5dadd5509876",
+      "bytes": 372,
+      "estado": "texto_markdown",
+      "caracteres": 365,
+      "extraccion": "Agente/estado/bi-bigdata/texto/53b9edaa11bb.txt"
+    },
+    {
+      "id": "b158247b2bb4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.5. Mineria de datos Multidimensionales.md",
+      "sha256": "a65b5a1766105f307c808aeb54a3f9fa4a475c39ec9aba93e9926fb0ba36a97c",
+      "bytes": 346,
+      "estado": "texto_markdown",
+      "caracteres": 335,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b158247b2bb4.txt"
+    },
+    {
+      "id": "1b5edf726efb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.6. Tecnologías y Aplicaciones.md",
+      "sha256": "338b227c5a683b555ffc9100f0a9f1300f25d914fd2fdf0836d47dd3f4a49399",
+      "bytes": 444,
+      "estado": "texto_markdown",
+      "caracteres": 436,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1b5edf726efb.txt"
+    },
+    {
+      "id": "9db5bcc9dc3b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.7. Conceptos relacionados con la minería de datos.md",
+      "sha256": "203fbdf3afd456067182ff61567a5ee23f0fca45aa3961544e273964d6f5612e",
+      "bytes": 29,
+      "estado": "texto_markdown",
+      "caracteres": 29,
+      "extraccion": "Agente/estado/bi-bigdata/texto/9db5bcc9dc3b.txt"
+    },
+    {
+      "id": "a74456d4ddb3",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.8. Desafíos y áreas de investigación.md",
+      "sha256": "e8a5fdab5012c28ebb3bcd30d06e8b03c9c290d03d1f1607df0ca095f0260326",
+      "bytes": 212,
+      "estado": "texto_markdown",
+      "caracteres": 210,
+      "extraccion": "Agente/estado/bi-bigdata/texto/a74456d4ddb3.txt"
+    },
+    {
+      "id": "b9fc3ad779c8",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.9. Etapas de la inteligencia de negocios.md",
+      "sha256": "dde3dfde8b70f3642dfc90054a57c7f07a95894eaf8ae5d0325e7e0de1633f78",
+      "bytes": 29,
+      "estado": "texto_markdown",
+      "caracteres": 29,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b9fc3ad779c8.txt"
+    },
+    {
+      "id": "bd323342b3fb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.1 Data Warehouse Una visión general.md",
+      "sha256": "a7a1a83820b9cc3afe32d7a1a7f50ca59b6efb37dd5f3b3cc5ddab47a1e1c94b",
+      "bytes": 374,
+      "estado": "texto_markdown",
+      "caracteres": 369,
+      "extraccion": "Agente/estado/bi-bigdata/texto/bd323342b3fb.txt"
+    },
+    {
+      "id": "e7ae138fc5a4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.2 Niveles de Arquitectura en Data Warehouse.md",
+      "sha256": "1cca6d1c4607939ff3bc5e2b2e770fcb9fbf3396b51f0d813f6a05d6a983dd76",
+      "bytes": 352,
+      "estado": "texto_markdown",
+      "caracteres": 349,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e7ae138fc5a4.txt"
+    },
+    {
+      "id": "e4f597a81768",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.3. Metadatos en Data Warehouse.md",
+      "sha256": "cedb65f430551a9a5a1fe7b8d4d5083ff7b6c3f185a50e5767b7e052256c8b6f",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 291,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e4f597a81768.txt"
+    },
+    {
+      "id": "ccba1328efaa",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.4. Modelos de Datos Multidimensionales.md",
+      "sha256": "3e10da66c9ff01fce5ebdad5cf75fc51edbc26b81ab2dedab6f8040181fbbf39",
+      "bytes": 226,
+      "estado": "texto_markdown",
+      "caracteres": 224,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ccba1328efaa.txt"
+    },
+    {
+      "id": "d1784a7aee89",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.5. Operaciones OLAP EN Data Warehouse.md",
+      "sha256": "6fb7dbe729bc29a88b2c5c231d5326c9733d650cf3c9be050d65c3a58bc4b37f",
+      "bytes": 177,
+      "estado": "texto_markdown",
+      "caracteres": 177,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d1784a7aee89.txt"
+    },
+    {
+      "id": "58e638d4fc78",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.6. Mineria de datos en Data Warehouse.md",
+      "sha256": "1933f9963af2a55e4192fa1a88df52a52da7f1059f202122c52c6edcaa261920",
+      "bytes": 234,
+      "estado": "texto_markdown",
+      "caracteres": 229,
+      "extraccion": "Agente/estado/bi-bigdata/texto/58e638d4fc78.txt"
+    },
+    {
+      "id": "9ba300ab83de",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.7. Servidores OLAP en Data Warehouse.md",
+      "sha256": "9a5f9a53c8dfca5f25a37e856d24d6b9cf4bc15422a9be2b2c58841916593121",
+      "bytes": 622,
+      "estado": "texto_markdown",
+      "caracteres": 617,
+      "extraccion": "Agente/estado/bi-bigdata/texto/9ba300ab83de.txt"
+    },
+    {
+      "id": "ef0c1bf9bc3c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.8. Generalización de Datos en Data Warehouse.md",
+      "sha256": "9ea1ef4415a4647f8238258949d386f751723e56583efa50904a515ae8bafc73",
+      "bytes": 279,
+      "estado": "texto_markdown",
+      "caracteres": 272,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ef0c1bf9bc3c.txt"
+    },
+    {
+      "id": "d888d36ed32a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.1 La calidad de los datos.md",
+      "sha256": "0cf3083dc085f33d057442cbe08619b37307c5c68142bd937a48c3a056fa3864",
+      "bytes": 522,
+      "estado": "texto_markdown",
+      "caracteres": 510,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d888d36ed32a.txt"
+    },
+    {
+      "id": "0ef240a8a665",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.10. Desafíos futuros.md",
+      "sha256": "cb0df3b78b88ca7192d5ee0d9f8944803cf77c8ab4fc9372cafaddf86a2395cc",
+      "bytes": 277,
+      "estado": "texto_markdown",
+      "caracteres": 272,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0ef240a8a665.txt"
+    },
+    {
+      "id": "f2c17e62e22b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.2. Rutinas de Limpieza de Datos.md",
+      "sha256": "fe904ece386cbf389df2afeae516fc09fb7db1fd29973dd1c7fc7afbd753d62d",
+      "bytes": 445,
+      "estado": "texto_markdown",
+      "caracteres": 441,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f2c17e62e22b.txt"
+    },
+    {
+      "id": "ecd05a772ceb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.3. Interacción de Datos.md",
+      "sha256": "4a8e93ea5c059df13d630ffd57ebc0196d4220d81d327348ada442b0887e95ee",
+      "bytes": 1033,
+      "estado": "texto_markdown",
+      "caracteres": 1016,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ecd05a772ceb.txt"
+    },
+    {
+      "id": "f2b18ab3da84",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.4. Técnicas de Reducción de Datos.md",
+      "sha256": "5ced780cd81bba7ffcd1088477b65e7522730a759bc84b121fe439db2d44e918",
+      "bytes": 573,
+      "estado": "texto_markdown",
+      "caracteres": 559,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f2b18ab3da84.txt"
+    },
+    {
+      "id": "0f8df02dfdc7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.5. Rutinas de Transformación de Datos.md",
+      "sha256": "ceeaafd041ee5519c912b02e8b67458b0cfaea6a1bd70786457e212b52f831d5",
+      "bytes": 563,
+      "estado": "texto_markdown",
+      "caracteres": 551,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0f8df02dfdc7.txt"
+    },
+    {
+      "id": "8237d538f914",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.6. Rutinas de Limpieza de Datos.md",
+      "sha256": "7fc48b6b7be4b08df09a5612e5c623c39e6fb2b426f064e182d38e96c9cf12e8",
+      "bytes": 84,
+      "estado": "texto_markdown",
+      "caracteres": 84,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8237d538f914.txt"
+    },
+    {
+      "id": "32560a821268",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.7. Métodos de Preprocesamiento de Datos.md",
+      "sha256": "56298f5a7145e6672112fdc3cf810425df23e6022fb09400f72885928f3bbcd7",
+      "bytes": 253,
+      "estado": "texto_markdown",
+      "caracteres": 250,
+      "extraccion": "Agente/estado/bi-bigdata/texto/32560a821268.txt"
+    },
+    {
+      "id": "1f47b910c90c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.8. Redefinición continua.md",
+      "sha256": "7b052adeea5531a4283c041081417d51eddb0df05f4a1c48523e25a4f63f6b4a",
+      "bytes": 696,
+      "estado": "texto_markdown",
+      "caracteres": 681,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1f47b910c90c.txt"
+    },
+    {
+      "id": "6d00aa77b143",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.9. Avanzando hacia el futuro.md",
+      "sha256": "9b1ffa36e5f930f956e7f96a8f08c887076e28c1d41e70b49cc94922218b38df",
+      "bytes": 605,
+      "estado": "texto_markdown",
+      "caracteres": 588,
+      "extraccion": "Agente/estado/bi-bigdata/texto/6d00aa77b143.txt"
+    },
+    {
+      "id": "2bac979c9409",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/10. Data Lake.md",
+      "sha256": "92abaa635da81fd4a9c96f3acf8dee8017527dd90f5482c6bf705befbc868a89",
+      "bytes": 16317,
+      "estado": "texto_markdown",
+      "caracteres": 16134,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2bac979c9409.txt"
+    },
+    {
+      "id": "2040b6c78cc7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/11. Hive para Big Data.md",
+      "sha256": "19bae5b8a966acb5fb76b92c3cd3ce0eafe8c59ee273e1fa5e697e48adc67502",
+      "bytes": 4604,
+      "estado": "texto_markdown",
+      "caracteres": 4537,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2040b6c78cc7.txt"
+    },
+    {
+      "id": "f3e322a9e3a9",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/12. Apache Pig.md",
+      "sha256": "33e1c0e8736bb1f59aeeef3d7f158a31384242f995fb24fa16f5ef90566d9c64",
+      "bytes": 4801,
+      "estado": "texto_markdown",
+      "caracteres": 4739,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f3e322a9e3a9.txt"
+    },
+    {
+      "id": "cc9e7b070ba4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/13. Big Data con YARN.md",
+      "sha256": "c55e7a6c733574bb617ffa0ad2f0f2582ada29669086cce82f3a91165e9ccc23",
+      "bytes": 5856,
+      "estado": "texto_markdown",
+      "caracteres": 5789,
+      "extraccion": "Agente/estado/bi-bigdata/texto/cc9e7b070ba4.txt"
+    },
+    {
+      "id": "b1f04bd5eb61",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/14. El sistema de Archivos distribuidos de Hadoop (HDFS).md",
+      "sha256": "f5b2482915e7b248dc125fb165884086264e97d933e62fa59f6aa55503fbaad1",
+      "bytes": 8688,
+      "estado": "texto_markdown",
+      "caracteres": 8585,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b1f04bd5eb61.txt"
+    },
+    {
+      "id": "239f4280bd5e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/6.Big Data.md",
+      "sha256": "0e591a93b0f37d2104d9018fa50977e33c007b5a0db6d01f5e8bc5470c49f468",
+      "bytes": 1855,
+      "estado": "texto_markdown",
+      "caracteres": 1827,
+      "extraccion": "Agente/estado/bi-bigdata/texto/239f4280bd5e.txt"
+    },
+    {
+      "id": "2e3b316b064c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/7. Big Data vs BI.md",
+      "sha256": "d07028d0fadc60045b098b9c43541d50c9ba7a5b94cbe0ba8433c2da901bbcc3",
+      "bytes": 4300,
+      "estado": "texto_markdown",
+      "caracteres": 4233,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2e3b316b064c.txt"
+    },
+    {
+      "id": "2bae254fb7d6",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/8. Introducción a MapReduce.md",
+      "sha256": "bf0bf73934fd61a0e76cd705b6af1a97c951f680d4ea77ee7fa39990dadcc0e8",
+      "bytes": 5391,
+      "estado": "texto_markdown",
+      "caracteres": 5336,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2bae254fb7d6.txt"
+    },
+    {
+      "id": "8f214b162179",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/9. HADOOP.md",
+      "sha256": "44ae7c043fe3fb939ab0c7d1ff8a5c1f53c1fc8ca19b7a80a13995c3bf8db262",
+      "bytes": 372,
+      "estado": "texto_markdown",
+      "caracteres": 371,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8f214b162179.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

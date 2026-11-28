@@ -1,0 +1,37 @@
+{
+  "fecha_utc": "2026-11-26T13:53:27.346330+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "archivos": [
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 01 Fundamentos - sistemas, modelos y simulación.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 02 Proyecto de simulación - etapas y factores.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 03 Números pseudoaleatorios y generadores congruenciales.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 04 Pruebas estadísticas de números aleatorios.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 05 Generación de variables aleatorias.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 06 Monte Carlo y modelos de aplicación.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 01 Fundamentos - sistemas, modelos y simulación - Observaciones.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 02 Proyecto de simulación - etapas y factores - Observaciones.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 03 Números pseudoaleatorios y generadores congruenciales - Observaciones.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 04 Pruebas estadísticas de números aleatorios - Observaciones.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 05 Generación de variables aleatorias - Observaciones.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - 06 Monte Carlo y modelos de aplicación - Observaciones.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 01 Fundamentos - sistemas, modelos y simulación - Práctica.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 02 Proyecto de simulación - etapas y factores - Práctica.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 03 Números pseudoaleatorios y generadores congruenciales - Práctica.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 04 Pruebas estadísticas de números aleatorios - Práctica.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 05 Generación de variables aleatorias - Práctica.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - 06 Monte Carlo y modelos de aplicación - Práctica.md",
+    "Humano/Estudio/simulacion/Simulacros/Simulación - Simulacro.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 01 Fundamentos - sistemas, modelos y simulación - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 02 Proyecto de simulación - etapas y factores - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 03 Números pseudoaleatorios y generadores congruenciales - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 04 Pruebas estadísticas de números aleatorios - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 05 Generación de variables aleatorias - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - 06 Monte Carlo y modelos de aplicación - Soluciones.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/simulacion/Observaciones/Simulación - Observaciones.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - Práctica.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - Soluciones.md"
+  ]
+}

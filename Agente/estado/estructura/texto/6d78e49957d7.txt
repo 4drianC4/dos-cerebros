@@ -1,0 +1,424 @@
+ESTRUCTURA Y SEMÁNTICA DE
+      LENGUAJES DE
+     PROGRAMACIÓN
+
+  CAP. 5. SUBPROGRAMAS
+           UMSS
+  INTRODUCCIÓN
+                                          Divide et impera significa “Divide y vencerás”
+
+Una definición de subprograma describe la interfaz y las acciones de la
+abstracción del subprograma.
+Una llamada de subprograma es la solicitud explícita de que se ejecute un
+subprograma específico.
+Se dice que un subprograma está activo si después de haber sido llamado
+comienza la ejecución y no se ha completado aún.
+
+                          UMSS - Ing. Informática - Patricia Elizabeth Romero R.     2
+INTRODUCCIÓN
+La abstracción es el fundamento de varias disciplinas, incluyendo a
+la Ingeniería del software, en donde es una operación mental por la
+cual la concentración es en los aspectos esenciales del problema
+ignorando aquellos que no son relevantes.
+
+
+                                       ¿ Qué hace una pieza de programa?
+    En la programación
+                                       y ¿ cómo está implementada?
+
+
+                      UMSS - Ing. Informática - Patricia Elizabeth Romero R.   3
+CARACTERÍSTICAS GENERALES
+•   Cada subprograma tiene un único punto de entrada.
+
+•   La unidad del programa de donde se ha efectuado la llamada se suspende durante la
+    ejecución del subprograma llamado, lo que implica que solo hay un subprograma en
+    ejecución en un momento dado.
+
+•   El control siempre regresa al origen de la llamada cuando finaliza la ejecución del
+    subprograma.
+
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   4
+DEFINICIONES BÁSICAS
+•    Una definición de subprograma describe la interfaz y las acciones de la abstracción del
+    subprograma.
+
+•    Un encabezado de subprograma, que es la primera parte de la definición.
+
+                                        def adder ( parameters ):
+
+                                        void adder (parameters)
+
+•    Una llamada de subprograma es la solicitud explícita de que se ejecute un subprograma
+    específico.
+• Se dice que un subprograma está activo si, después de haber sido llamado, ha comenzado la
+     ejecución, pero aún no ha completado esa ejecución.
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero R.    5
+  FUNCIÓN
+Una     abstracción   de
+función    incluye   una
+expresión a ser evaluada
+y cuando es llamada
+producirá como resultado
+un valor.
+
+
+
+
+                       UMSS - Ing. Informática - Patricia Elizabeth Romero R.   6
+   PROCEDIMIENTO
+• Una abstracción de procedimiento incluye un comando a ser ejecutado, cuando
+ el procedimiento es llamado actualizará variables.
+• En C/C++, una definición de procedimiento tiene la forma: void I (PF1,..,PFn) B
+
+
+
+
+                                                                                En Python:
+                                                                                         def adder ( parameters ):
+                                                                                En C:
+                                                                                       void adder (parameters)
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.                             7
+    Parámetros formales y parámetros
+    actuales (reales o argumentos)
+• Parámetros, son valores o variables que se utilizan para transmitir información a las funciones o procedimientos.
+    Permiten la comunicación entre subprogramas (o módulos), favoreciendo la reutilización y modularidad.
+• Parámetros Formales, son las variables definidas en la cabecera de la función o procedimiento. Actúan como
+    marcadores de posición para recibir los datos. Solo existen durante la ejecución de la función o procedimiento.
+•   Parámetros Actuales, son los valores reales o variables concretas que se envían al llamar a la función. Deben coincidir en tipo, número y orden con los
+    parámetros formales.
+
+
+
+                               def suma(a, b): # a y b son parámetros formales
+                                 return a + b
+
+                               resultado = suma(5, 10) # 5 y 10 son parámetros actuales
+
+
+
+
+                                                        UMSS - Ing. Informática - Patricia Elizabeth Romero R.                                                8
+PARÁMETROS Y ARGUMENTOS
+
+
+
+
+}
+
+          UMSS - Ing. Informática - Patricia Elizabeth Romero R.   9
+MECANISMO DE PASO DE PARÁMETROS
+• POR COPIA
+ • Paso de parámetro por valor
+ • Paso de parámetro por resultado
+ • Paso de parámetro por valor-resultado
+
+
+
+• POR DEFINICIÓN (O POR ENLACE)
+
+
+
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   10
+  MECANISMO DE PASO DE PARÁMETROS POR COPIA
+Sea X el parámetro formal que denotará una variable local en la
+abstracción que será llamada, debido a que su comportamiento es
+como una variable local, X es creada en la entrada y eliminada a la
+salida de la abstracción.
+• Paso de parámetro por valor, en la entrada a la abstracción, la
+ variable X es creada y se asigna el valor del argumento. Después X se
+ comporta cómo cualquier variable local; su valor puede ser
+ inspeccionado e incluso actualizado. Debido a que es una variable
+ local, sin embargo, cualquier actualización de X no tiene efecto sobre
+ ninguna variable no local.
+                        UMSS - Ing. Informática - Patricia Elizabeth Romero R.   11
+Suponemos que <m1> es mecanismo de paso de parámetros por valor.
+…..
+int confusion(<m1> int m) {
+    cout << “El valor de m al ingresar a confusión:” << m;
+    m=m*10;
+    return m;
+}
+…….
+a=5;
+ b=confusion(a);
+cout << “El valor de a al salir de confusión:” << a;
+cout << “El valor que devuelve confusión:” << b;
+
+
+                                     UMSS - Ing. Informática - Patricia Elizabeth Romero R.   12
+  MECANISMO DE PASO DE PARÁMETROS POR COPIA
+• Paso de parámetro por resultado, el argumento debe ser (una referencia) a una
+ variable. La variable local X es creada y su valor inicial es indeterminado, a la salida el
+ valor final de X es asignado a la variable argumento.
+                    <m1> es mecanismo de paso de parámetros por resultado.
+
+                    int confusion (<m1> int m) {
+                        int i=10;
+                        m=2;
+                        m=m*10;
+                        return i;
+                     }
+                    …….
+                     a=5;
+                      b=confusion(a);
+                     cout << “El valor de a al salir de confusión:” << a;
+                     cout << “El valor que devuelve confusión:” << b;
+                                                                                       13
+  MECANISMO DE PASO DE PARÁMETROS POR COPIA
+• Paso  de parámetro por valor resultado, es la combinación de los dos
+ anteriores, por lo tanto se tiene el efecto en la entrada y en la salida de la
+ abstracción llamada.
+                 Suponemos que <m1> es mecanismo de paso de parámetros
+                 por valor_resultado.
+                 …..
+                 int confusion(<m1> int m) {
+                     cout << “El valor de m al ingresar a confusión:” << m;
+                     m=m*10;
+                     return m;
+                  }
+                 …….
+                  a=5;
+                   b=confusion(a);
+                  cout << “El valor de a al salir de confusión:” << a;
+                  cout << “El valor que devuelve confusión:” << b;
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   14
+MECANISMO DE PASO DE PARÁMETROS POR COPIA
+Sea X el parámetro formal
+
+
+
+
+                       UMSS - Ing. Informática - Patricia Elizabeth Romero R.   15
+ MECANISMO DE PASO DE PARÁMETROS POR
+ ENLACE
+• Un mecanismo de paso de parámetros por enlace permite al parámetro formal X
+ enlazarse directamente al argumento.
+• Paso de parámetro por referencia, el argumento es una referencia a una variable,
+ X es el enlace al argumento durante la activación de la abstracción llamada. Así
+ cualquier inspección (o actualización) de X es realmente una inspección o
+ actualización indirecta de la variable argumento.
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   16
+#include <iostream>
+using namespace std;
+
+void incrementar(int &x) { // parámetro por referencia
+  x = x + 1;
+}
+
+int main() {
+  int a = 5;
+  incrementar(a); // se pasa la referencia de 'a'
+  cout << "Valor de a: " << a << endl; // imprime 6
+  return 0;
+}
+
+
+
+
+                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   17
+Parámetros con Valores Predeterminados
+• Son valores que un parámetro usa automáticamente si no se le pasa un argumento en
+ la llamada a la función.
+          def calcular_impuesto(ingreso, tasa_impuesto, exenciones=1):
+            # 'ingreso' y 'tasa_impuesto' son OBLIGATORIOS.
+            # 'exenciones' es OPCIONAL. Si no se proporciona, se usará 1.
+            gravamen = (ingreso - (1000 * exenciones)) * tasa_impuesto
+            return gravamen
+
+          resultado1 = calcular_impuesto(5000, 0.15)
+          print(resultado1) # (5000 - 1000*1) * 0.15 = 600.0
+
+          resultado4 = calcular_impuesto(8000, 0.18, exenciones=0)
+          print(resultado4) # (8000 - 0) * 0.18 = 1440.0
+
+
+                                  UMSS - Ing. Informática - Patricia Elizabeth Romero R.   18
+  ORDEN DE EVALUACIÓN
+• Si una abstracción (de función o de procedimiento) es llamada: ¿exactamente
+ cuándo será evaluado el parámetro actual?
+Hay dos posibilidades:
+• Evaluar el parámetro actual en el punto de llamada o
+
+• dejar la evaluación hasta que el argumento sea realmente utilizado.
+
+
+
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   19
+ORDEN DE EVALUACIÓN
+• Considerar la función:
+                                         fn sqr (n : int) = n * n;
+
+y la llamada a la función sqr(p + q). Suponer que el valor de p es 2 y el valor de q es 5,
+aquí hay dos diferentes maneras en las cuales se podría evaluar esta llamada de
+función.
+
+
+1.    Evaluación voraz o evaluación de orden aplicado, se evalúa el parámetro
+      actual una vez y en (efecto) se substituye su valor por cada ocurrencia del
+      parámetro formal.
+     Se evalúa p + q produce 7, entonces se enlaza el parámetro formal n a 7, el
+     resultado es: (7)*(7) = 49
+
+                               UMSS - Ing. Informática - Patricia Elizabeth Romero R.   20
+ORDEN DE EVALUACIÓN
+2.    Evaluación de orden normal, el parámetro formal no se evalúa
+      inmediatamente, el parámetro actual mismo es substituido en cada
+      ocurrencia del parámetro formal en la abstracción llamada.
+
+
+     En la llamada a la abstracción, la llamada a la función sqr(p + q)
+     se evalúa la expresión para la cual n esta enlazada;
+     así la computación es: sqr(p + q) => (p + q) * (p + q) =>
+                 (2 + 5) *(p + q) => (7) * (p + q) => 7 * (2 + 5) => 7 * 7 => 49
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   21
+ORDEN DE EVALUACIÓN
+Considerar la función:
+              fun cand (b1:bool, b2:bool) = if b1 then b2 else false
+la llamada a la función cand (n>0, t/n>0.5), suponer que el valor de n es 0 y el valor de
+t es 0.8
+• Con la evaluación voraz, n>0 evalúa a false, entonces la evaluación de t/n>0.5 falla.
+
+• Con evaluación de orden normal, en efecto se evalúa if n>0 then t/n>0.5 else false,
+  lo cual produce false.
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   22
+FUNCIÓN ESTRICTA
+• La función sqr se dice que es estricta, lo que significa que una
+ llamada a la función puede ser evaluada solamente si su
+ argumento puede ser evaluado.
+• La función cand se dice que no es estricta en su segundo
+ argumento, lo que significa que una llamada a esta función
+ algunas veces puede ser evaluada incluso si su segundo
+ argumento no es evaluado. La función cand es, sin embargo,
+ estricta en su primer argumento.
+
+
+                      UMSS - Ing. Informática - Patricia Elizabeth Romero R.   23
+LA PROPIEDAD DE CHURCH-ROSSER
+Si una expresión puede ser evaluada de todas formas, ella puede
+ser evaluada utilizando consistentemente la evaluación de orden
+normal. Si una expresión puede ser evaluada de diferentes ordenes
+(mezclando evaluación de orden normal y de orden aplicado),
+entonces todos estos órdenes de evaluación producirán el mismo
+resultado.
+
+                      UMSS - Ing. Informática - Patricia Elizabeth Romero R.   24
+ EJEMPLO, EN UN LENGUAJE CON
+ EFECTOS COLATERALES
+Suponer que getInt(f) lee un entero donde se encuentra un puntero en
+el archivo f y luego cambia el puntero al siguiente valor en el archivo
+(un efecto colateral). Considerar la función sqr y la llamada a la función
+sqr(getint(f)). Con evaluación de orden normal, causaría que dos
+enteros sean leídos y devolvería su producto.
+
+
+
+
+                          UMSS - Ing. Informática - Patricia Elizabeth Romero R.   25
+  ORDEN DE EVALUACIÓN PEREZOSA
+• La evaluación de orden normal claramente es ineficiente porque el mismo argumento
+ es evaluado varias veces, si el valor del argumento siempre será el mismo.
+                                        pot4 n = n*n*n*n
+                                   La llamada pot4(a*2+c)
+
+
+
+
+• En la evaluación perezosa, el argumento es evaluado solamente una vez cuando es
+ necesario (lo cual podría ser nunca, si la función no es estricta).
+• Si un lenguaje posee la propiedad de Church-Rosser, la evaluación perezosa produce
+ siempre, exactamente, el mismo resultado que la evaluación de orden normal.
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero R.   26
+PREGUNTAS
+1. ¿Qué ventajas ofrece la parametrización en los subprogramas?
+
+                  # Subprograma con parámetros
+                  def calcular_area(base, altura):
+                    return base * altura
+
+                  # Reutilización del mismo subprograma
+                  print("Área 1:", calcular_area(5, 10))
+                  print("Área 2:", calcular_area(7, 3))
+                  print("Área 3:", calcular_area(12, 8))
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   27
+   2. Observa el siguiente código y la salida.
+
+        def imprimir_mensaje():
+          print(">> Ejecutando imprimir_mensaje()")
+          return 100
+
+        def funcion(x, y):
+          return x
+
+        # Llamada a la función
+        resultado = funcion(10, imprimir_mensaje())
+        print("Resultado:", resultado)
+                                                                    >> Ejecutando imprimir_mensaje()
+                                                                    Resultado: 10
+
+a) ¿Cuál es el valor que devuelve funcion(10, imprimir_mensaje())?
+b) ¿Era necesario ejecutar imprimir_mensaje() para obtener el resultado?
+c) ¿Por qué se imprime el mensaje en pantalla si la función funcion solo devuelve el primer parámetro?
+
+                                      UMSS - Ing. Informática - Patricia Elizabeth Romero R.           28
+3. En el lenguaje Haskell, las listas pueden ser infinitas gracias al orden de evaluación
+perezosa. Analiza el siguiente código y responde:
+(a) ¿Por qué el programa no entra en un bucle infinito al trabajar con una lista infinita?
+(b) ¿Qué hace la función take en este contexto?
+(c) ¿Cómo sería distinto este comportamiento en un lenguaje de evaluación voraz como
+Python o C?
+       -- Definimos una lista infinita de números naturales
+       naturales :: [Int]
+       naturales = [1..] -- lista infinita: 1, 2, 3, 4, ...
+
+       -- Usamos 'take' para obtener solo los primeros 10 elementos
+       main :: IO ()
+       main = print (take 10 naturales)
+
+
+
+
+                                      UMSS - Ing. Informática - Patricia Elizabeth Romero R.   29
+4. Analiza el siguiente programa en Ada y determina cuál será el valor final de la
+variable A. Explica por qué.
+  with Ada.Text_IO; use Ada.Text_IO;
+
+  procedure ValorResultado is                                                                   El paso de parámetros por
+                                                                                                valor-resultado (call by value-
+   procedure Incrementar(X : in out Integer) is                                                 result o copy-in copy-out) es un
+   begin                                                                                        mecanismo en el cual:
+    X := X + 5; -- se modifica el parámetro formal                                              1.El valor del argumento
+   end Incrementar;                                                                             actual se copia en el parámetro
+                                                                                                formal (como en paso por
+   A : Integer := 10;                                                                           valor).
+                                                                                                2.Al final de la ejecución del
+  begin                                                                                         subprograma, el valor del
+   Incrementar(A);                                                                              parámetro formal se copia de
+   Put_Line("Valor final de A: " & Integer'Image(A));                                           vuelta en el argumento actual.
+  end ValorResultado;
+
+
+                                       UMSS - Ing. Informática - Patricia Elizabeth Romero R.                              30
+

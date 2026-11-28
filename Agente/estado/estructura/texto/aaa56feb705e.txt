@@ -1,0 +1,36 @@
+tipo1 funcion(& int a){
+    a = a * 10; 
+    print ("el valor de a al ingresar:");
+    print (a); print("b", b);
+    a = a+1;
+    print ("el valor de a al salir es"); print a
+}
+.
+.
+.
+b = 2; print(b);
+...funcion(b)
+print(b) ^jcznu15t
+
+21 ^mA7DX0Wj
+
+b ^xM08Lb5k
+
+a ^3HEWIndf
+
+se pasa la variable como
+si fuera un puntero ^pBLauRcz
+
+el simbolo & significa que se esta usando punteros entonces se aplica el
+mecanismo de paso de parametros por definicion ^kshhsSwc
+
+llamada: verter (x, y, x)
+                    ?  ?  ? ^PTHDxOAk
+
+v1 = v1-v
+v2 = v2-v ^EbKzdm9W
+
+ x    y
+
+0.1  0.0
+0.0  0.0 ^waeFRIix

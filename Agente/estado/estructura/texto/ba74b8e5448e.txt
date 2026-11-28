@@ -1,0 +1,43 @@
+cad1: String [10]; ^J56X7sFF
+
+0 ^D4eZcTk7
+
+1 ^IlEcLal0
+
+2 ^sfQQiFWU
+
+3 ^KAkeeZgp
+
+4.... ^1U54ed9x
+
+a ^4QLaqtQY
+
+b ^FNqf7yPt
+
+c ^vzBl5m7b
+
+19 ^8feSS2lp
+
+1 ^iiksxAT6
+
+2 ^9KEuoHQ4
+
+0 ^Z4rHNO31
+
+a ^Ebp7Ao06
+
+b ^EvBisN4H
+
+c ^qkxEh7zv
+
+cad2: String [20]; ^bYPjSRQp
+
+Tienen diferentes tamaños pero los mismos datos,
+al comparar, son iguales?
+No se podría ya que causaría errores
+ ^POg7KsTL
+
+9 ^uYkzWpIi
+
+concadenar cad1 y cad2 cad3: String[20], se puede?
+la respuesta es depende el lenguaje pero en varios no se podría ^mg2qIp9v

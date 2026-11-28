@@ -1,0 +1,25 @@
+Clases de tipos
+
+Tipos primitivos
+
+Uniones, Registros o invariantes (+)
+
+Propio del lenguaje de programación
+
+Tipos enumerados
+
+Tipos recursivos (T = ...T...)
+
+Mapeos, tengo un tipo 1 y se transforma a un tipo2 (->) funciones o arrreglos
+
+Tuplas y registros (X) producto cartesiano
+
+Tipos Compuestos
+
+Conjuntos Potencia
+
+No confundir con Casting o Correcion
+
+Cadenas
+
+Puede ser compuesto o primitivo dependiendo el lenguaje de programación

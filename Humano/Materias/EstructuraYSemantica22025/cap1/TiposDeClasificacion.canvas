@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"6244cd37ca735788","type":"text","text":"Bajo Nivel","x":2,"y":-336,"width":117,"height":60,"color":"5"},
+		{"id":"890c2dbcebbb9fb9","type":"text","text":"Alto Nivel","x":2,"y":-262,"width":115,"height":60,"color":"5"},
+		{"id":"e985320019b1ce2b","type":"text","text":"Lenguaje Máquina","x":160,"y":-336,"width":174,"height":60,"color":"5"},
+		{"id":"21e571c42d361b7a","type":"text","text":"Lenguaje Natural","x":157,"y":-262,"width":167,"height":60,"color":"5"},
+		{"id":"0e979ae96e86153a","type":"text","text":"Compilados (c/c++)","x":-48,"y":-178,"width":182,"height":60,"color":"5"},
+		{"id":"640409ea027aa513","type":"text","text":"Interpretados (python, haskell)","x":-46,"y":-110,"width":127,"height":60,"color":"5"},
+		{"id":"473f4e27b8428b98","type":"text","text":"Forma de tipado","x":-364,"y":120,"width":250,"height":57,"color":"5"},
+		{"id":"b0312066a770313f","type":"text","text":"Estáticos","x":-46,"y":44,"width":127,"height":60,"color":"5"},
+		{"id":"309010e135b81e36","type":"text","text":"Dinámicos","x":-44,"y":165,"width":125,"height":60,"color":"5"},
+		{"id":"6c099dd272dbd723","type":"text","text":"Nivel de abstracción","x":-364,"y":-292,"width":250,"height":60,"color":"5"},
+		{"id":"c9e3d5e63d4a119f","type":"text","text":"Forma de ejecución","x":-364,"y":-107,"width":250,"height":60,"color":"5"},
+		{"id":"8b234550ffa88365","type":"text","text":"Hiibridos (Java)","x":-46,"y":-40,"width":127,"height":60,"color":"5"},
+		{"id":"53ce471c524a3d6d","type":"text","text":"Por su Propósito","x":-364,"y":340,"width":250,"height":60,"color":"5"},
+		{"id":"1295a7e9fa73f1fa","type":"text","text":"General","x":-44,"y":298,"width":105,"height":60,"color":"5"},
+		{"id":"d27df4dc1c85c35a","type":"text","text":"Específico","x":-38,"y":387,"width":119,"height":60,"color":"5"},
+		{"id":"033c40f583d8c7ea","type":"text","text":"R. Octave, Fortran. SQL","x":114,"y":387,"width":210,"height":60,"color":"5"},
+		{"id":"26617df1e00254d9","type":"text","text":"Java, c#","x":114,"y":298,"width":101,"height":60,"color":"5"}
+	],
+	"edges":[
+		{"id":"ff9b5d3199239366","fromNode":"6c099dd272dbd723","fromSide":"right","toNode":"6244cd37ca735788","toSide":"left"},
+		{"id":"98909fdd74e42e9a","fromNode":"6244cd37ca735788","fromSide":"right","toNode":"e985320019b1ce2b","toSide":"left"},
+		{"id":"9b24aa29b8a182fa","fromNode":"6c099dd272dbd723","fromSide":"right","toNode":"890c2dbcebbb9fb9","toSide":"left"},
+		{"id":"3da5cce1a07dc9f2","fromNode":"890c2dbcebbb9fb9","fromSide":"right","toNode":"21e571c42d361b7a","toSide":"left"},
+		{"id":"1bcbaa87606862e7","fromNode":"c9e3d5e63d4a119f","fromSide":"right","toNode":"0e979ae96e86153a","toSide":"left"},
+		{"id":"a4e8cdef3ffb09fe","fromNode":"c9e3d5e63d4a119f","fromSide":"right","toNode":"640409ea027aa513","toSide":"left"},
+		{"id":"f772ee6a71d5fd3a","fromNode":"c9e3d5e63d4a119f","fromSide":"right","toNode":"8b234550ffa88365","toSide":"left"},
+		{"id":"6fa01c2225106419","fromNode":"473f4e27b8428b98","fromSide":"right","toNode":"b0312066a770313f","toSide":"left"},
+		{"id":"15d41d8ba56ca98b","fromNode":"473f4e27b8428b98","fromSide":"right","toNode":"309010e135b81e36","toSide":"left"},
+		{"id":"73f8a77215a3fd5c","fromNode":"53ce471c524a3d6d","fromSide":"right","toNode":"1295a7e9fa73f1fa","toSide":"left"},
+		{"id":"626e9c18476ff367","fromNode":"53ce471c524a3d6d","fromSide":"right","toNode":"d27df4dc1c85c35a","toSide":"left"},
+		{"id":"d5a018f08d294fd8","fromNode":"1295a7e9fa73f1fa","fromSide":"right","toNode":"26617df1e00254d9","toSide":"left"},
+		{"id":"88475886f245b493","fromNode":"d27df4dc1c85c35a","fromSide":"right","toNode":"033c40f583d8c7ea","toSide":"left"}
+	]
+}

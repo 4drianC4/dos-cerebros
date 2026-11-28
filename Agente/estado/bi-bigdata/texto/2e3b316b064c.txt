@@ -1,0 +1,65 @@
+toda area genera datos, es por eso que que **nuestro mundo gira en torno a los datos**, generando datos de tipo texto o multimedia, el ser humano al paso del tiempo generó información. 
+![[IMG-20240507-WA0006.jpg]]
+![[IMG-20240507-WA0008.jpg]]
+## ¿Qué hacemos con estos datos? 
+El progreso y la innovación ya no se ven obstaculizados por la capacidad de recompilar datos, sino por la capacidad de **Extraer el valor de los datos y convertir los datos en conocimiento**. Estos datos sirven para hacer estudios de contenido, en ambitos empresariales, son utilizados para el estudio de un producto y si es que este tiene éxito dentro del mercado. 
+
+## ¿Por qué Big Data? 
+El problema fue la escalabilidad de grandes cantidades de datos, para hacer análisis de una cantidad exuberante de usuarios que pueden generar hasta 100TB de información, se necesitaría mas de 23 días. 
+Por ejemplo: Explorar 100TB en 1 nodo @ 50 MB/sec = 23 días 
+para ello existe una solución siguiendo la frase **divide y vencerás**, para el anterior ejemplo como solución se puede repartir el trabajo en diferentes nodos haciendo que un cluster de 1000 nodos revise los 100TB de información en 33 minutos. 
+
+![[IMG-20240507-WA0009.jpg]]
+
+## BIG DATA
+Big Data es un conjunto de tecnologías que permiten la recopilación, almacenamiento, gestión, análisis y visualización, potencialmente en condiciones de tiempo real, de grandes conjuntos de datos con características heterogéneas. 
+El concepto de Big Data se explica mediante 5 características principales conocidas como las **5 vs** 
+- Velocidad 
+- Volumen 
+- Variedad
+- Veracidad 
+- Valor
+Esta versión es la más completa, existen otras las cuales son:
+![[IMG-20240507-WA0010.jpg]]
+en donde nos dice que el Big Data son datos cuyo volumen, diversidad y complejidad requieren mueva arquitectura, técnicas, algoritmos y análisis para gestionar y extraer valor y conocimiento oculto entre ellos. 
+![[IMG-20240507-WA0011 1.jpg]]
+en donde:
+![[IMG-20240507-WA0013.jpg]]
+![[IMG-20240507-WA0012.jpg]]
+![[IMG-20240507-WA0014.jpg]]
+
+## Big Data y Business Intelligence
+Big Data se puede entender como una evolución del concepto Business Intelligence.
+### En Business Intelligence:
+- se captura información de una organización y tras un análisis, se obtiene resultados que tienen el fin de ayudar a la toma de decisiones estratégicas en la empresa. 
+- La información proviene de fuentes de datos estructuradas. 
+- Los datos se agrupan en un servidor central y se analizan de forma offline, estructurándose en una base de datos relacional. 
+### En Big Data:
+- Se procesa la información no estructurada: lenguaje natural, información de redes sociales, información sensores, dispositivos (wearables), etc. 
+- Los datos se almacenan de forma distribuida que permiten manejar cantidades más grandes de Información de forma más ágil. 
+- Se emplea procesamiento paralelo masivo de datos, mejorando la velocidad de análisis. 
+![[IMG-20240507-WA0015.jpg]]
+
+## Big Data Y Data Warehouse 
+- un Data Warehouse es un almacén de datos creado con el fin de permitir tomar decisiones en la organización. 
+- Una solución Big Data es al mismo tiempo un almacén de datos y una tecnología de procesamiento, análisis y visualización de datos. 
+
+## Big Data- Minería de datos- Computación en la nube 
+### Big Data y Minería de datos
+- Big data y minería de datos se relacionan por el uso de grandes conjuntos de datos para su procesamiento y análisis, sin embargo divergen en su operativa.
+- La minería de datos busca información concreta accediendo a partes pequeñas y específicas de los datos dentro de esos grandes conjuntos. 
+### Big Data y Computación en la nube
+- Big Data se trata de un conjunto de tecnologías que permiten manipular grandes conjuntos de datos. 
+- La computación en la nube es un paradigma que permite ofrecer servicios de computación a través de internet. 
+## Cronologias y Escenarios
+![[IMG-20240507-WA0016.jpg]]
+![[IMG-20240507-WA0017.jpg]]
+
+## Ciencia de Datos
+es el ámbito del conocimiento que engloba las habilidades asociadas al análisis inteligente de datos, incluyendo Big Data
+![[IMG-20240507-WA0018.jpg]]
+
+## Ejemplos:
+![[IMG-20240507-WA0021.jpg]]
+![[IMG-20240507-WA0020.jpg]]
+![[IMG-20240507-WA0021 1.jpg]]

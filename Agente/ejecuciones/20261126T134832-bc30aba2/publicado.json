@@ -1,0 +1,37 @@
+{
+  "fecha_utc": "2026-11-26T13:48:32.942927+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "archivos": [
+    "Humano/Estudio/ihc/Apuntes/IHC - 01 Introducción a la IHC.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 02 El factor humano y la psicología cognitiva.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 04 Percepción visual, color y principios de la Gestalt.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 05 Diseño centrado en el usuario y evaluación.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 01 Introducción a la IHC - Observaciones.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 02 El factor humano y la psicología cognitiva - Observaciones.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad - Observaciones.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 04 Percepción visual, color y principios de la Gestalt - Observaciones.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 05 Diseño centrado en el usuario y evaluación - Observaciones.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda - Observaciones.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 01 Introducción a la IHC - Práctica.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 02 El factor humano y la psicología cognitiva - Práctica.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad - Práctica.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 04 Percepción visual, color y principios de la Gestalt - Práctica.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 05 Diseño centrado en el usuario y evaluación - Práctica.md",
+    "Humano/Estudio/ihc/Practicas/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda - Práctica.md",
+    "Humano/Estudio/ihc/Simulacros/IHC - Simulacro.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 01 Introducción a la IHC - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 02 El factor humano y la psicología cognitiva - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 04 Percepción visual, color y principios de la Gestalt - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 05 Diseño centrado en el usuario y evaluación - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda - Soluciones.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/ihc/Observaciones/IHC - Observaciones.md",
+    "Humano/Estudio/ihc/Practicas/IHC - Práctica.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - Soluciones.md"
+  ]
+}

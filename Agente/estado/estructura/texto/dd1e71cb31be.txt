@@ -1,0 +1,94 @@
+dada la expresión de ^MLrz1dCW
+
+en su forma normal ^tLsystEG
+
+:- initialization(main).
+main :- 
+    (todos_los_aprobados(X) -> 
+        write(X)
+    ).
+
+persona(maria). 
+persona(alfredo).
+persona(tomas).
+persona(susana).
+persona(juan).
+
+lee_libro(alfredo).
+lee_libro(maria).
+
+asiste_a_clases(alfredo).
+asiste_a_clases(maria).
+
+realiza_ejercicios(alfredo).
+realiza_ejercicios(maria).
+
+sabe_todo(tomas).
+
+tutor(maria,juan).
+tutor(juan,susana).
+
+examen_facil.  % <-- AGREGAR ESTA LÍNEA
+
+aprueba_examen(X):-preparado_para_examen(X).
+aprueba_examen(X):-persona(X),examen_facil. 
+
+preparado_para_examen(X):-sabe_todo(X). 
+preparado_para_examen(X):-asiste_a_clases(X), realiza_ejercicios(X), lee_libro(X). 
+preparado_para_examen(X):-preparado_para_examen(Y),tutor(Y,X).
+
+todos_los_aprobados(0):- !.
+todos_los_aprobados(X):- aprueba_examen(X), write(X), nl, fail. ^i309Fu1P
+
+:- initialization(main).
+main :-
+    (ultimo_elemento(3, [1,2,4]) ->
+        write('true')
+    ;
+        write('false')
+    ).
+
+ultimo_elemento(X, [X]).
+ultimo_elemento(X, [_|T]) :- ultimo_elemento(X, T). ^bWMkVRtz
+
+VENTAJAS
+code: control total del codigo, totalmente flexible, puede ser usado para crear sistemas complejos, Semántica explicita
+low code: una union entre el codigo y visualizaciones, curva de aprendizaje intermedia a comparacion de low code y code, medianamente flexible
+no code: muy visual, curva de aprendizaje baja, desarrollo de programas mucho mas rapido, prototipado facil, automatizacion de tareas simples
+DESVENTAJAS
+code: curva de aprendizaje alta, desarrollo lento a comparacion de lowcode y nocode, mayor cantidad de errores en codigo
+lowcode: mediana personalizacion, depende de plataformas, no resuelve problemas complejos
+no code, baja personalizacion, mucha dependencia a plataformas, no es facil de usar en proyectos grandes. ^m1Mw1Hrk
+
+MCD≡Y (λf. λx. λy. IF (ISZERO y) x (f y (MOD x y))) ^SnBWAiAl
+
+F=λf.λx.λy.IF (ISZERO y)x(f y (MOD x y)) ^TSyDUf0m
+
+MCD  =  Y  F ^bIB3IqHp
+
+Y=λg.(λu.g(u u))(λu.g(u u)) ^CNCQA1Fn
+
+RECURSION SIMPLE
+(define (suma lst)
+  (if (null? lst)
+      0
+      (+ (car lst) (suma (cdr lst)))))
+ ^vrzRHqpq
+
+SCHEME ^S0MfAy2L
+
+COND
+(define (suma lst)
+  (cond
+    [(null? lst) 0]
+    [else (+ (car lst) (suma (cdr lst)))]))
+ ^sqEwY6HZ
+
+FOLDR
+(define (suma lst)
+  (foldr + 0 lst))
+ ^gMquaFRH
+
+Uno de los objetivos principales de Matz para el futuro de Ruby es mantener Ruby como un lenguaje impulsado por su comunidad, preservando su simplicidad y agilidad, mejorar su concurrencia y rendimiento, y fomentar la participación de desarrolladores para que el lenguaje evolucione con las necesidades modernas sin perder su esencia. ^jn9ghu9S
+
+Explica ¿Cuál es uno de los objetivos principales de Matz para el futuro de Ruby, según su exposición? ^oeqSbTJD

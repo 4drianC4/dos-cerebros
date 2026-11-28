@@ -1,0 +1,144 @@
+{
+  "id": "20261126T135327-35a3f48e",
+  "materia": "simulacion",
+  "fecha_utc": "2026-11-26T13:53:27.166323+00:00",
+  "primaria": "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "3ec9c0aa616b",
+      "ruta": "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+      "sha256": "a34aebbe14c6c4902177041cdd0403ee1e90f7655f9243b2e54a3960fcd2683f",
+      "bytes": 706,
+      "estado": "texto_markdown",
+      "caracteres": 693,
+      "extraccion": "Agente/estado/simulacion/texto/3ec9c0aa616b.txt"
+    },
+    {
+      "id": "8f8eb9d19855",
+      "ruta": "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md",
+      "sha256": "188151be9e82fda7a6fa730ec4f36b79c0609a764ee5378353507232926a4faa",
+      "bytes": 999,
+      "estado": "texto_markdown",
+      "caracteres": 987,
+      "extraccion": "Agente/estado/simulacion/texto/8f8eb9d19855.txt"
+    },
+    {
+      "id": "54c37816a07c",
+      "ruta": "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md",
+      "sha256": "6d1c7bc99cfa0f4edd66062f557560f69442dc7fc15e216fc3b5fb63733faaf3",
+      "bytes": 1007,
+      "estado": "texto_markdown",
+      "caracteres": 993,
+      "extraccion": "Agente/estado/simulacion/texto/54c37816a07c.txt"
+    },
+    {
+      "id": "579658f1b749",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md",
+      "sha256": "1cf1139441ecaa6636831bc899b6a1bec25769ec7eb808799d849a23b5804db5",
+      "bytes": 818,
+      "estado": "texto_markdown",
+      "caracteres": 808,
+      "extraccion": "Agente/estado/simulacion/texto/579658f1b749.txt"
+    },
+    {
+      "id": "3a45daa5caf8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md",
+      "sha256": "ab07928c4c3d0d08e53f1eb5b5640e7c48adb86b98154dcb3fa7f0f695192082",
+      "bytes": 238,
+      "estado": "texto_markdown",
+      "caracteres": 235,
+      "extraccion": "Agente/estado/simulacion/texto/3a45daa5caf8.txt"
+    },
+    {
+      "id": "dfb686df3523",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 2.md",
+      "sha256": "afc4de5fdfd0ad160dd99497a47c0491771aef2f2819db6b3e043037c9ca8b28",
+      "bytes": 2316,
+      "estado": "texto_markdown",
+      "caracteres": 2290,
+      "extraccion": "Agente/estado/simulacion/texto/dfb686df3523.txt"
+    },
+    {
+      "id": "9160478018e8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 3.md",
+      "sha256": "0b138e7af233fcffbc78ebd9bcacc2c1d267d50b87045a3c7ea5de23f323654a",
+      "bytes": 1453,
+      "estado": "texto_markdown",
+      "caracteres": 1442,
+      "extraccion": "Agente/estado/simulacion/texto/9160478018e8.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 01 Fundamentos - sistemas, modelos y simulación.md",
+      "sha256": "80d7456e8f20dbef7c43010935f813dd41fd5a7a3d942333cbc2dae96ae48a8b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 02 Proyecto de simulación - etapas y factores.md",
+      "sha256": "6470d29aabc7cb068c12f6df92f6916f453c92486292cbf3ffbfdeb12fe75691",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 03 Números pseudoaleatorios y generadores congruenciales.md",
+      "sha256": "c64111cb6e35fdca833d60891e5d30b348031689764a062361a49288e31e348f",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 04 Pruebas estadísticas de números aleatorios.md",
+      "sha256": "0e1e281afdea222a155d83e26a35a45ebaae2f2ae013d58e8fc81c178b37d4a8",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 05 Generación de variables aleatorias.md",
+      "sha256": "6a132d7e01c692f64ba2458f1b09670c01ef295bfaacc60a63bdd1f61dba72e3",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/Simulación - 06 Monte Carlo y modelos de aplicación.md",
+      "sha256": "d0e1bc44c9cb62a2c8d6e4f953862e53d88c12291004dccd9c2728a6f65f4605",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/simulacion/Observaciones/Simulación - Observaciones.md",
+      "sha256": "419635594c1f94120d2400221084cc0e732afa76429f1b61581c0778733d6bbc",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/simulacion/Practicas/Simulación - Práctica.md",
+      "sha256": "8c56191733be610d6271b7bc4ad50fafbdbdb18c895e55e86d41cb4193ccbf1a",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/simulacion/Simulacros/Simulación - Simulacro.md",
+      "sha256": "1a297c9d690c7b9de1a5622b592074d091d0c9662e66865c06203fd7e4da168b",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/simulacion/Soluciones/Simulación - Soluciones.md",
+      "sha256": "4b1e08164052d8ae0a72cda904050a04117d1317fedcf408074856fca3fe102b",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,21 @@
+{
+  "fecha_utc": "2026-11-26T09:54:07.844689+00:00",
+  "resumen": "Apuntes mejorados por tema (4) de la gestión 1/2025, enlazados con la gestión 2/2025; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 03 Valores y tipos.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Simulacros/Estructura 1-2025 - Simulacro.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/estructura-1-2025/Apuntes/curso-integrado.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/curso-integrado.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/curso-integrado.md",
+    "Humano/Estudio/estructura-1-2025/Simulacros/curso-integrado.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/curso-integrado.md"
+  ]
+}

@@ -1,0 +1,5 @@
+## Tecnologías Incorporadas
+La minería de datos incorpora tecnologías de muchos otros dominios, incluyendo estadísticas, aorendizaje automático, bases de datos y sistemas de almacenamiento de datosy recuperación de datos. 
+
+## Amplias Aplicaciones 
+La minería de datos tiene muchas aplicaciones exitosas, como inteligencia empresarial, Web Scraping, bioinformatica, informática de la salud, finanzas, bibliotecas digitales y gobiernos. 

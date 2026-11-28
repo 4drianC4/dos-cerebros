@@ -1,0 +1,24 @@
+{
+  "fecha_utc": "2026-11-26T09:36:00.523585+00:00",
+  "resumen": "Apuntes mejorados por tema (13), reescritos y ampliados por el agente interactivo a partir de todos los apuntes originales de Algoritmos; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 01 Correctitud y lógica de Hoare.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 02 Eficiencia y análisis de algoritmos iterativos.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 03 Análisis de algoritmos recursivos.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 04 Búsquedas y ordenamiento.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 05 Búsqueda exhaustiva y backtracking.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 06 Divide y vencerás.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 07 Algoritmos voraces.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 08 Programación dinámica.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 09 Grafos y caminos más cortos.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 10 Flujo máximo y corte mínimo.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 11 Emparejamiento de cadenas y estructuras de texto.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 12 Programación lineal.md",
+    "Humano/Estudio/algoritmos/Apuntes/Algoritmos - 13 Geometría computacional.md",
+    "Humano/Estudio/algoritmos/Observaciones/Algoritmos - Observaciones.md",
+    "Humano/Estudio/algoritmos/Practicas/Algoritmos - Práctica.md",
+    "Humano/Estudio/algoritmos/Simulacros/Algoritmos - Simulacro.md",
+    "Humano/Estudio/algoritmos/Soluciones/Algoritmos - Soluciones.md"
+  ],
+  "retirados": []
+}

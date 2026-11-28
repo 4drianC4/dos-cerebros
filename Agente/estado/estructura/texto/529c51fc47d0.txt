@@ -1,0 +1,20 @@
+son funciones anónimas, mientras que una función normal tiene identificador ^Du498rO9
+
+llamada id 5 ^xj4WeyYu
+
+second [5;2] 10 ^rjiyGZJq
+
+inc 10 ^e0hF7fxN
+
+llamadas(aplicacion)
+(lambda x.x)5 ^sM86OBPI
+
+(lambda xy.x)[5,2]10 ^UPkmJr0t
+
+(lambda x.+x1)t10 ^ZpNnFfJI
+
+Reglas de reemplazo y de reducción
+(lambda x.x)5 -> 5
+                Beta
+(lambda xy.y)2  (3+5) -> (3+5)
+                           Beta ^Xal1QqdH

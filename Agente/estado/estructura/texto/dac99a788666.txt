@@ -1,0 +1,23 @@
+tipos ^JaWCS0Wj
+
+variables ^DEbzaqdd
+
+En terminos formales el tipo de empleado;
+Entero x Cadena x Real
+(EnteroxCadenaxReal)=
+    #(Entero)x#(Cadena)x#(Real) ^UYsQrs2i
+
+(#S) ^AXGBD4z5
+
+n ^zA4ZBDw0
+
+Tupla homogenea: S x S x ... x S
+    Tupla cero, Unit: {()}
+        void
+       #(Unit) = 1 ^tjTCDZrN
+
+objet Pascal -> Ada ^80d0VIv0
+
+tipos ^KD3guuUf
+
+variables ^i0Xjb48V

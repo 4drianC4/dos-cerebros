@@ -1,0 +1,1005 @@
+{
+  "id": "20261126T133728-eea4097d",
+  "materia": "estructura",
+  "fecha_utc": "2026-11-26T13:37:28.179415+00:00",
+  "primaria": "Humano/Materias/EstructuraYSemantica22025/-IMPORTANTES.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "c159f9085606",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/-IMPORTANTES.md",
+      "sha256": "8bf90c71a73f3da61b40e5d5cbd2a4979581ead081eaf2ed2da98e60e875ad6d",
+      "bytes": 2759,
+      "estado": "texto_markdown",
+      "caracteres": 2714,
+      "extraccion": "Agente/estado/estructura/texto/c159f9085606.txt"
+    },
+    {
+      "id": "96c26ce80ce8",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+      "sha256": "44b16b7ffc89ce50e5d276964296bb5c9aed36c99e8dd07963756b9b6d00145a",
+      "bytes": 5330,
+      "estado": "texto_markdown",
+      "caracteres": 5227,
+      "extraccion": "Agente/estado/estructura/texto/96c26ce80ce8.txt"
+    },
+    {
+      "id": "d68a5701898d",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+      "sha256": "c596653f9e56100b835ea3aea4c4e44943e3b79be8f0d1a8ec6a6e1ec1c1af98",
+      "bytes": 2282,
+      "estado": "texto_markdown",
+      "caracteres": 2265,
+      "extraccion": "Agente/estado/estructura/texto/d68a5701898d.txt"
+    },
+    {
+      "id": "ceb03f284d2b",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+      "sha256": "c57476b6a4e194c9ff7ec31da9e8feefd227b89b0a393e67151d373ee224b3c5",
+      "bytes": 2652,
+      "estado": "texto_markdown",
+      "caracteres": 2622,
+      "extraccion": "Agente/estado/estructura/texto/ceb03f284d2b.txt"
+    },
+    {
+      "id": "d32ad57b888a",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+      "sha256": "c04de98a68a7f90bf6037890102b2bd114d786b6f168bc7dcc4f895f81492331",
+      "bytes": 3529,
+      "estado": "texto_markdown",
+      "caracteres": 3485,
+      "extraccion": "Agente/estado/estructura/texto/d32ad57b888a.txt"
+    },
+    {
+      "id": "f4542ef8cdc4",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+      "sha256": "6904ddeeec7a3c316f1ac8217261aa8c042d7cde0ee044183e24d1f5f23e0556",
+      "bytes": 3050,
+      "estado": "texto_markdown",
+      "caracteres": 2994,
+      "extraccion": "Agente/estado/estructura/texto/f4542ef8cdc4.txt"
+    },
+    {
+      "id": "a03bd4a02177",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+      "sha256": "b29fe119739f636e0d75cac08dce028fe1e263caca7532a1199b471d3c5ceb25",
+      "bytes": 5241,
+      "estado": "texto_markdown",
+      "caracteres": 5136,
+      "extraccion": "Agente/estado/estructura/texto/a03bd4a02177.txt"
+    },
+    {
+      "id": "097359ec6201",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/cap8. Prolog.md",
+      "sha256": "61d462dd0736595262c0d1a22bd39618d0a039d6b58d84ded540842625b731d5",
+      "bytes": 1035,
+      "estado": "texto_markdown",
+      "caracteres": 1022,
+      "extraccion": "Agente/estado/estructura/texto/097359ec6201.txt"
+    },
+    {
+      "id": "670a8f974915",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Drawing 2025-09-29 11.40.02.excalidraw.md",
+      "sha256": "00dff163898eaac001be902ceef0c1043a336424f793536eb5d2d9d7f9933d09",
+      "bytes": 98341,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 5660,
+      "extraccion": "Agente/estado/estructura/texto/670a8f974915.txt"
+    },
+    {
+      "id": "b6fe286ca437",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+      "sha256": "670ce8cd213c8b5fdc15a91e7830b72a2995d974013d9f5a6012e538e4190220",
+      "bytes": 109250,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 2648,
+      "extraccion": "Agente/estado/estructura/texto/b6fe286ca437.txt"
+    },
+    {
+      "id": "e47b9396d5bb",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf",
+      "sha256": "781361d758fce9babad2dd480c6b67b9de6f9a09c71fba3942edae652a4ebe86",
+      "bytes": 271731,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 4435,
+      "extraccion": "Agente/estado/estructura/texto/e47b9396d5bb.txt"
+    },
+    {
+      "id": "62aa1f29cc51",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ExamenPP1.excalidraw.md",
+      "sha256": "affd79134f3710c545dc407cba0a9cbb1082e3abbc689166b7eac680a2790479",
+      "bytes": 14700,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 797,
+      "extraccion": "Agente/estado/estructura/texto/62aa1f29cc51.txt"
+    },
+    {
+      "id": "e2b2919dcfce",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+      "sha256": "7df06b2e59b9ea0e0677ae09f6aa5e6f0d11758ba607f0af1767bc3a6dbc5d34",
+      "bytes": 202819,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 4472,
+      "extraccion": "Agente/estado/estructura/texto/e2b2919dcfce.txt"
+    },
+    {
+      "id": "4a6e45e3d577",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+      "sha256": "54ad886c5d7a386f6c848ce549baa64b39379ab7a1b243fedc9b619b158e3ee6",
+      "bytes": 91471,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 2220,
+      "extraccion": "Agente/estado/estructura/texto/4a6e45e3d577.txt"
+    },
+    {
+      "id": "64505609c4b8",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EX_SEG.pdf",
+      "sha256": "df7f126546f1c8a447c65d42b2b990104538964927ecde745ab8efecc237e7c1",
+      "bytes": 17254,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 1471,
+      "extraccion": "Agente/estado/estructura/texto/64505609c4b8.txt"
+    },
+    {
+      "id": "f3ba2e084667",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+      "sha256": "a3e483edec39d0976ed2e45e3dd820b21f8fb657f90c59859dc9f0f8e3aab49c",
+      "bytes": 104459,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 2241,
+      "extraccion": "Agente/estado/estructura/texto/f3ba2e084667.txt"
+    },
+    {
+      "id": "6b90c4ef4172",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+      "sha256": "e42fd1a75dbfcbf39838c02740f4803bfbcf8e844f0773bcf0be11592b09f45c",
+      "bytes": 102111,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 2168,
+      "extraccion": "Agente/estado/estructura/texto/6b90c4ef4172.txt"
+    },
+    {
+      "id": "01ced2bfeafc",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+      "sha256": "aec4770331ce176b8a6b37ecc3f76336f8ef3118a22bab299a32b7f7534e96bf",
+      "bytes": 105961,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 2085,
+      "extraccion": "Agente/estado/estructura/texto/01ced2bfeafc.txt"
+    },
+    {
+      "id": "dd1e71cb31be",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md",
+      "sha256": "aa4859426c2ef97b4bed145f067c0595af1fc98aa17c894251a7817c1936d998",
+      "bytes": 76682,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2768,
+      "extraccion": "Agente/estado/estructura/texto/dd1e71cb31be.txt"
+    },
+    {
+      "id": "5ad9887778b1",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md",
+      "sha256": "a17633a3398f9ce30dbe9f1c688ddf817bcbde7dd49f408d3aedc24b258e19ab",
+      "bytes": 60988,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 580,
+      "extraccion": "Agente/estado/estructura/texto/5ad9887778b1.txt"
+    },
+    {
+      "id": "2fbd80fabeef",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+      "sha256": "363defb62a04f406e010503626ed1b00bf7b2108c8f3b0cdbf3aaf32f55df114",
+      "bytes": 598481,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 5319,
+      "extraccion": "Agente/estado/estructura/texto/2fbd80fabeef.txt"
+    },
+    {
+      "id": "53fae65698a9",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap1/TiposDeClasificacion.canvas",
+      "sha256": "0573df754c6162aea2ce10d664913d4563c3d0823d119226c2f7635843927743",
+      "bytes": 3667,
+      "estado": "texto_parcial_canvas",
+      "caracteres": 284,
+      "extraccion": "Agente/estado/estructura/texto/53fae65698a9.txt"
+    },
+    {
+      "id": "e8b661679ce9",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Cap2p1.excalidraw.md",
+      "sha256": "e9c1d0cdea295ab81440e74e42fa7aca961c92a2acbecb2dd1ecb22e03922685",
+      "bytes": 20125,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 79,
+      "extraccion": "Agente/estado/estructura/texto/e8b661679ce9.txt"
+    },
+    {
+      "id": "e4e723ac7c5b",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+      "sha256": "3fd62903137e39b5858140d917502bc58cf2798daf7932b1a208e52d9de0aef8",
+      "bytes": 8692,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 268,
+      "extraccion": "Agente/estado/estructura/texto/e4e723ac7c5b.txt"
+    },
+    {
+      "id": "0b16ae303be8",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Division de tipos.canvas",
+      "sha256": "2d8b843263f44880a11b4e574084f6e208ed906f0003b6e47561b9bda894fae3",
+      "bytes": 3044,
+      "estado": "texto_parcial_canvas",
+      "caracteres": 439,
+      "extraccion": "Agente/estado/estructura/texto/0b16ae303be8.txt"
+    },
+    {
+      "id": "ba74b8e5448e",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Ejemplo cadena.excalidraw.md",
+      "sha256": "fb973210d43ee0d5837cce7ac875d5463e73ec7a597e40219cb4b3f3cf04cd13",
+      "bytes": 12722,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 521,
+      "extraccion": "Agente/estado/estructura/texto/ba74b8e5448e.txt"
+    },
+    {
+      "id": "8881f77f7e0c",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+      "sha256": "5a338ecf76f7908fdea8e626fbd452e00c7c140dd57571ef5f16cb44371608a0",
+      "bytes": 14632,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 696,
+      "extraccion": "Agente/estado/estructura/texto/8881f77f7e0c.txt"
+    },
+    {
+      "id": "7b48c6a54eca",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/ResolPractica.excalidraw.md",
+      "sha256": "35a073a79aaef53de44fa8bca693a0faa4e48d315964c2de515a7d8c6cb5b7fa",
+      "bytes": 38920,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 342,
+      "extraccion": "Agente/estado/estructura/texto/7b48c6a54eca.txt"
+    },
+    {
+      "id": "07da0e97c74d",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+      "sha256": "e4bb9622ad314162d6543facd14d8ca84bdad347e368437124c2008b21a5f1c6",
+      "bytes": 19865,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 456,
+      "extraccion": "Agente/estado/estructura/texto/07da0e97c74d.txt"
+    },
+    {
+      "id": "98a12ac69d95",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/TiposRecursivos.excalidraw.md",
+      "sha256": "bfccc44fb924ae15631350367dd224525ba573067ac3791f1bbf3bff74dd988b",
+      "bytes": 30596,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 341,
+      "extraccion": "Agente/estado/estructura/texto/98a12ac69d95.txt"
+    },
+    {
+      "id": "27b759447451",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/Union Disyunta.excalidraw.md",
+      "sha256": "7b8d82e38eac022274e1355f8415283e9b9450341bc63e09169308b7c344bd50",
+      "bytes": 14299,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 330,
+      "extraccion": "Agente/estado/estructura/texto/27b759447451.txt"
+    },
+    {
+      "id": "eb8527096ed3",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+      "sha256": "1ae0104bf304f902cf3957df33361e1803fc3efb2465450df43fdfc735cbe96e",
+      "bytes": 9810,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 401,
+      "extraccion": "Agente/estado/estructura/texto/eb8527096ed3.txt"
+    },
+    {
+      "id": "c2c7110b1d93",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/VerificacionDeTipos.excalidraw.md",
+      "sha256": "e1966d8c65efa6f08c67887e64d8e702b20dffbe534f2beccfc13587f223521b",
+      "bytes": 8181,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 505,
+      "extraccion": "Agente/estado/estructura/texto/c2c7110b1d93.txt"
+    },
+    {
+      "id": "65f41c389136",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+      "sha256": "5efb41032b05985c6478ac6d483aaafb0c538fa09eb6a0b62306583918b9d8ff",
+      "bytes": 375881,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 6596,
+      "extraccion": "Agente/estado/estructura/texto/65f41c389136.txt"
+    },
+    {
+      "id": "dac99a788666",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap2/productoCartesiano.excalidraw.md",
+      "sha256": "606b75870eca1c0a881348502b367656888062f76126d1595131a32858d878bf",
+      "bytes": 8656,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 367,
+      "extraccion": "Agente/estado/estructura/texto/dac99a788666.txt"
+    },
+    {
+      "id": "3ffdf9d8c910",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/Alcance.excalidraw.md",
+      "sha256": "70075064c6768891efe126648bea33b36cdcd0343e81559fad978612e3a9686c",
+      "bytes": 6275,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 145,
+      "extraccion": "Agente/estado/estructura/texto/3ffdf9d8c910.txt"
+    },
+    {
+      "id": "50211d6ab326",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/BloqueComando.excalidraw.md",
+      "sha256": "c08fa421c1574e7de3752729099b9c7379dcb1c6ff57098947bef60d44eb1031",
+      "bytes": 12405,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 276,
+      "extraccion": "Agente/estado/estructura/texto/50211d6ab326.txt"
+    },
+    {
+      "id": "2b4bd81bdbce",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+      "sha256": "6d7f34231e65b927eba41ab59717da6b650a13a8e2bcc3cfc5c924cbef953a5f",
+      "bytes": 373399,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 6782,
+      "extraccion": "Agente/estado/estructura/texto/2b4bd81bdbce.txt"
+    },
+    {
+      "id": "74cbe8071f30",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionSecuencial.excalidraw.md",
+      "sha256": "6f5f4fcbea1c924575693a630a29ab6b85c9522f5bed474773d491a2bedc669e",
+      "bytes": 8645,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 171,
+      "extraccion": "Agente/estado/estructura/texto/74cbe8071f30.txt"
+    },
+    {
+      "id": "eabbb11b049b",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionesRecursivas.excalidraw.md",
+      "sha256": "d143b94dfb37eba21968ee0b072197fc202b29cdcbbcc51db7930a72ad65e0bf",
+      "bytes": 3182,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 70,
+      "extraccion": "Agente/estado/estructura/texto/eabbb11b049b.txt"
+    },
+    {
+      "id": "80ddc3d1102c",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/EnlacesYAmbientes.excalidraw.md",
+      "sha256": "1ebdd941b8145f82e094004babf71d769fe8f6ae62414e91339110e1fefed6ee",
+      "bytes": 3737,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 310,
+      "extraccion": "Agente/estado/estructura/texto/80ddc3d1102c.txt"
+    },
+    {
+      "id": "36bcb00d3459",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/Identificador.excalidraw.md",
+      "sha256": "4d53ac124b235b197f86eba247c5f9d8fe139e80a105189e9a4f940dddb55f7d",
+      "bytes": 23197,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 240,
+      "extraccion": "Agente/estado/estructura/texto/36bcb00d3459.txt"
+    },
+    {
+      "id": "8900369ac777",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/ReglasdeAlcances.excalidraw.md",
+      "sha256": "993a2c0ecafe11944224a12fa9840a45ade04c8270b926dfb39c46cca933bc59",
+      "bytes": 6151,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 556,
+      "extraccion": "Agente/estado/estructura/texto/8900369ac777.txt"
+    },
+    {
+      "id": "ade1cc4d238c",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/bloqueExpresion.excalidraw.md",
+      "sha256": "ce9c80054bdf24b13ed811f80f4d8224c297360f31a4a18d7300e5efd5a4b0f7",
+      "bytes": 4686,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 48,
+      "extraccion": "Agente/estado/estructura/texto/ade1cc4d238c.txt"
+    },
+    {
+      "id": "91a373714d13",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap3/declaracionColateral.excalidraw.md",
+      "sha256": "0427c24e68ff950cf0bc1358e7ae5aeec6efb77057c4873ce0148400e552c7cf",
+      "bytes": 9850,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 391,
+      "extraccion": "Agente/estado/estructura/texto/91a373714d13.txt"
+    },
+    {
+      "id": "5a3f046758f6",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/Arreglos.excalidraw.md",
+      "sha256": "95034ff77d569300baecb697c342c854837b53b5cc9b77a1a583cf94751a2f27",
+      "bytes": 23799,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 811,
+      "extraccion": "Agente/estado/estructura/texto/5a3f046758f6.txt"
+    },
+    {
+      "id": "0609368b145d",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/Comandos.excalidraw.md",
+      "sha256": "1c6425c0bda97529082390caa099758a6087fa26452f8f4ea1a31062affa69af",
+      "bytes": 20297,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 826,
+      "extraccion": "Agente/estado/estructura/texto/0609368b145d.txt"
+    },
+    {
+      "id": "591e7afa5d41",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/ExpresionComando.excalidraw.md",
+      "sha256": "1c4b7e091d3b2942a16938050d8e425a3c22eccd2ca07a5147bb289d2c467847",
+      "bytes": 5940,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 123,
+      "extraccion": "Agente/estado/estructura/texto/591e7afa5d41.txt"
+    },
+    {
+      "id": "10a8877f47a8",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+      "sha256": "6bdf8cac801b4a60b5da77569ff0d5af6e9e1682d7512b45575918a76341610f",
+      "bytes": 311873,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 12206,
+      "extraccion": "Agente/estado/estructura/texto/10a8877f47a8.txt"
+    },
+    {
+      "id": "adf37068fab6",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/expresiones.excalidraw.md",
+      "sha256": "c02fd1345c9b1fcf7cc056804ec2913ce668584d9b7e7ec64f26f25a7688d742",
+      "bytes": 5513,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 240,
+      "extraccion": "Agente/estado/estructura/texto/adf37068fab6.txt"
+    },
+    {
+      "id": "d4a0ad843eb6",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap4/referencias-colgantes.excalidraw.md",
+      "sha256": "0a0f161a19e26c2782cc952c5f2f4963cfb8d8a65194ca314653652ff1ab18ec",
+      "bytes": 3270,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 81,
+      "extraccion": "Agente/estado/estructura/texto/d4a0ad843eb6.txt"
+    },
+    {
+      "id": "6d78e49957d7",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+      "sha256": "88b32fd330495d2af8435a6783d3cec6143ec99e7bb4030eadb9cebed13186d9",
+      "bytes": 497036,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 17679,
+      "extraccion": "Agente/estado/estructura/texto/6d78e49957d7.txt"
+    },
+    {
+      "id": "fdb69d931931",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/Mecanismodepasodeparametros.excalidraw.md",
+      "sha256": "2a6cb13e4d2defc5d53fc1fca77783993640d5d31cfc5041ed2b70ad2d274ec8",
+      "bytes": 17640,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1624,
+      "extraccion": "Agente/estado/estructura/texto/fdb69d931931.txt"
+    },
+    {
+      "id": "bc4e7ea63f27",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/OrdenDeEvaluacion.excalidraw.md",
+      "sha256": "719ab5bfa34d3c72805dbae60f5ac603d41a4d9288c36e562f7c2788cddb665d",
+      "bytes": 7268,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 865,
+      "extraccion": "Agente/estado/estructura/texto/bc4e7ea63f27.txt"
+    },
+    {
+      "id": "d6829cc93f8b",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/ParametrosyArgumentos.excalidraw.md",
+      "sha256": "7fcb7473f3aa70e9ad05c0b32582b54f590e2a9e6c255fc8f661854648c78c8c",
+      "bytes": 5636,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 340,
+      "extraccion": "Agente/estado/estructura/texto/d6829cc93f8b.txt"
+    },
+    {
+      "id": "aaa56feb705e",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/PasoDeParametrosPorDefinicion.excalidraw.md",
+      "sha256": "dbbab2131786bddb4120d4fc7648aa404d1b8b2bf0d80c234a3d6aa6b7cc9775",
+      "bytes": 11481,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 593,
+      "extraccion": "Agente/estado/estructura/texto/aaa56feb705e.txt"
+    },
+    {
+      "id": "c3c14c394857",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/Preguntas.excalidraw.md",
+      "sha256": "76557d89cedd06dc59127a7ba1628c6d7fa98b93cd9453473c83117673ed152b",
+      "bytes": 20853,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 787,
+      "extraccion": "Agente/estado/estructura/texto/c3c14c394857.txt"
+    },
+    {
+      "id": "43ec734a53f2",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/efectoColateral.excalidraw.md",
+      "sha256": "c99dbeb5f283249ebf60dff3b95b4402c5aa00694e8f55136542c3bd1d67a43d",
+      "bytes": 7259,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 612,
+      "extraccion": "Agente/estado/estructura/texto/43ec734a53f2.txt"
+    },
+    {
+      "id": "b6c81ea12006",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/funcion.excalidraw.md",
+      "sha256": "68e5af1620fda68495f17a6d44e368087a8a3ff605ceb74971c7e15331e507e8",
+      "bytes": 4783,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 202,
+      "extraccion": "Agente/estado/estructura/texto/b6c81ea12006.txt"
+    },
+    {
+      "id": "b176b6a2f0b4",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap5/introduccion.excalidraw.md",
+      "sha256": "ca83af00a5136852f9280f49e7aac2f26406bb4537421e7467b1eacfd885f4bf",
+      "bytes": 8479,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 346,
+      "extraccion": "Agente/estado/estructura/texto/b176b6a2f0b4.txt"
+    },
+    {
+      "id": "529c51fc47d0",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/AplicacionDeFuncionesLambda.excalidraw.md",
+      "sha256": "32751db047f39ac06bc21cb003dfba20d8dc2e0cf5133356ea0d5684ef4a0a72",
+      "bytes": 8880,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 410,
+      "extraccion": "Agente/estado/estructura/texto/529c51fc47d0.txt"
+    },
+    {
+      "id": "2bc0ad861e2e",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/FormaNormal.excalidraw.md",
+      "sha256": "403198ea120d61bba874774a15dee64facd21aee827716e88aca6f7cace568ac",
+      "bytes": 135282,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 57,
+      "extraccion": "Agente/estado/estructura/texto/2bc0ad861e2e.txt"
+    },
+    {
+      "id": "4d97873b30d7",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+      "sha256": "82c673d2f3acb54f1b48d054590116a84fb918519259d4f618666d8d4c921980",
+      "bytes": 2025874,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 23102,
+      "extraccion": "Agente/estado/estructura/texto/4d97873b30d7.txt"
+    },
+    {
+      "id": "26f741a1fc2e",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/Logica.excalidraw.md",
+      "sha256": "f1af3d287f7cc3249d2e5cd9787baa61702f9fb47c11c11b5ba615050cb3c5cd",
+      "bytes": 237033,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 236,
+      "extraccion": "Agente/estado/estructura/texto/26f741a1fc2e.txt"
+    },
+    {
+      "id": "7701b0386e08",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/ML.excalidraw.md",
+      "sha256": "a7c46e2cc4925e13aa4eac96e20bb77c4d539f4eccde9275c0775f906aef96d1",
+      "bytes": 12256,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 543,
+      "extraccion": "Agente/estado/estructura/texto/7701b0386e08.txt"
+    },
+    {
+      "id": "65d0fdae93aa",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/OcurrenciaDeUnTermino.excalidraw.md",
+      "sha256": "c014dc6aabf2fae155c663b1e985852e1e86e5e505a3a5713b0f7866669e65ed",
+      "bytes": 19842,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 171,
+      "extraccion": "Agente/estado/estructura/texto/65d0fdae93aa.txt"
+    },
+    {
+      "id": "1454c952bf3f",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/Programación imperativa - Programación funcional.excalidraw.md",
+      "sha256": "7e60263e6d7a28ac33193649f9061896e66c1b86db298961d2a6f978bf92466a",
+      "bytes": 6650,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 108,
+      "extraccion": "Agente/estado/estructura/texto/1454c952bf3f.txt"
+    },
+    {
+      "id": "566979d23d9d",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/Recursividad.excalidraw.md",
+      "sha256": "b77320743417e194330c667d7d384ccf72860f3b7ef7e7115c8291ecdac73db5",
+      "bytes": 395049,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 267,
+      "extraccion": "Agente/estado/estructura/texto/566979d23d9d.txt"
+    },
+    {
+      "id": "d7860b40f154",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/ReduccionLambda.excalidraw.md",
+      "sha256": "98a90e90403bbc787f360f8e2d3086d047ae06480d420496bb8c97c15172687c",
+      "bytes": 295499,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 539,
+      "extraccion": "Agente/estado/estructura/texto/d7860b40f154.txt"
+    },
+    {
+      "id": "f3943b74bcf5",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/expresionesLambda.excalidraw.md",
+      "sha256": "c22653c9f1f2b5600149485f2062968f03d2c05b7b215ec6bfa6870cca085f63",
+      "bytes": 29522,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 150,
+      "extraccion": "Agente/estado/estructura/texto/f3943b74bcf5.txt"
+    },
+    {
+      "id": "eb634310cc37",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap6/paradigmasLP.excalidraw.md",
+      "sha256": "fadd8ae9d628782635971aad4f0c43b2ec4b502ed4cfa87e9fe3cb3cddf9280a",
+      "bytes": 5954,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 193,
+      "extraccion": "Agente/estado/estructura/texto/eb634310cc37.txt"
+    },
+    {
+      "id": "cf307f2e851f",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-06 11.38.14.excalidraw.md",
+      "sha256": "fad9bd600a2d6764fe7c1969267e403baecfa12d2645ba3b375aa454ebbb6c9c",
+      "bytes": 25995,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 659,
+      "extraccion": "Agente/estado/estructura/texto/cf307f2e851f.txt"
+    },
+    {
+      "id": "3d544b991526",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-10 11.48.21.excalidraw.md",
+      "sha256": "fc2d69b1c42295292a4b5a405ad41db96cf7d101c43bb18b314c96f82879242a",
+      "bytes": 14038,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 518,
+      "extraccion": "Agente/estado/estructura/texto/3d544b991526.txt"
+    },
+    {
+      "id": "34d5325d34c6",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/LenguajesDeProgramacion.excalidraw.md",
+      "sha256": "d3c31bdd46f75f1b4f9da10a7bda781a141f55a20b2b4574d925b62265b876d0",
+      "bytes": 12908,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 328,
+      "extraccion": "Agente/estado/estructura/texto/34d5325d34c6.txt"
+    },
+    {
+      "id": "121e926ce1b5",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+      "sha256": "a10f65b1647eaa05f3ca8b3937e2a72fb09f55f5d69f9f393dbee1c3a6740c2f",
+      "bytes": 515594,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 16050,
+      "extraccion": "Agente/estado/estructura/texto/121e926ce1b5.txt"
+    },
+    {
+      "id": "7e99da63ceb4",
+      "ruta": "Humano/Materias/EstructuraYSemantica22025/cap7/Recursividad.excalidraw.md",
+      "sha256": "6decdde2663922b4d7422a1caa1040cafe3361dd4012b40c2c435aa9b1d9a83e",
+      "bytes": 5516,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 89,
+      "extraccion": "Agente/estado/estructura/texto/7e99da63ceb4.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas.md",
+      "sha256": "f81736811d10ec62adf3393a76e6c8eba033a0805b88f8d40cdd9bcd6f96b01c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 02 Valores y tipos compuestos.md",
+      "sha256": "cad58bfd47025c4dbb1b0d255680957b57a334a1c0f9760543f4cc93fd6cad5c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 03 Tipos recursivos, cadenas y verificación de tipos.md",
+      "sha256": "8d4e296b23418c33f1549f41d6b347eef0c953e99336c6ce76d612435cf65629",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance.md",
+      "sha256": "e06bcde95a171ef52091d0fbbd493aa261c1faa0171387275fd8b34fea96287e",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 05 Declaraciones y bloques.md",
+      "sha256": "682a837c6355d995b8e50f290b20a1c13bbdf2f408c7a22b0f3be9c040b2ef43",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 06 Expresiones.md",
+      "sha256": "a6fc52e029069274373f21e7a1a79c7f7a68ada51a19d1ba778490430367c896",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 07 Variables, almacén y comandos.md",
+      "sha256": "ddbcd41ac3ed3aa1521c2d17401f802784900dedf188373e00fabbb9ec51106b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 08 Subprogramas y paso de parámetros.md",
+      "sha256": "1d1e98524fc598c7932e7f166200d4da41e0e64339b1939c131a68087e440e06",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales.md",
+      "sha256": "167b28d862b0ec52f5c463392e9406c894e6c1bfa6a730350040a8cb89d130f8",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 10 Programación funcional.md",
+      "sha256": "6801defd4772c45885d4624c48944075703f988f905fb38c8f0510b4da179326",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 11 Cálculo lambda.md",
+      "sha256": "7228efbde33b12a6b917d28c47e98ff143b073eb9c532beb5d113b93eedfea92",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 12 Programación lógica y Prolog.md",
+      "sha256": "73a77644e7ab93ea854df18ca049301e501f68374cb449b5f71e5322fc8e03ea",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas - Observaciones.md",
+      "sha256": "38ec32db2a2b1f2a21f22e916f0d8cbb5241ea952cde20c1268a940b411f6207",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 02 Valores y tipos compuestos - Observaciones.md",
+      "sha256": "44808e4569e588183145d44318c094c818d7df35c21aea96d8ff73316016779c",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 03 Tipos recursivos, cadenas y verificación de tipos - Observaciones.md",
+      "sha256": "a380c1375425cbee3bdacda2c4058e2ab84d88248294886d0e2ce973c6c4490b",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance - Observaciones.md",
+      "sha256": "41ded00f5a6c50ca9c58a59be0f9c8b1b0f0e8e43b237fe65caeaad959beebe1",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 05 Declaraciones y bloques - Observaciones.md",
+      "sha256": "43b9563773f06f2e39cc0afae216c593809f12fce25758e325b370847a4b41c2",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 06 Expresiones - Observaciones.md",
+      "sha256": "02f5a65c5bde3d85d4d62086b62046453ad6e6d05869427c64b4f7c8f5fe6a50",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 07 Variables, almacén y comandos - Observaciones.md",
+      "sha256": "47f95dd3e1b898deb1698e612f78bf55c21b74f80c951d12fe0d3fa09a0c6fab",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 08 Subprogramas y paso de parámetros - Observaciones.md",
+      "sha256": "57362e75f2438d7a4a58bfcd08157a1a07754cefd9834a4ea1f6b1e69b147b3f",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales - Observaciones.md",
+      "sha256": "1b7ef55eac3a85698295793d05774ca6510b511f00cdf517dac3ce9f5b78f9b7",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 10 Programación funcional - Observaciones.md",
+      "sha256": "5523e44e344eb78025cd7fc124467b4ea12c7866d9c6d454ba2670c05b33e936",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 11 Cálculo lambda - Observaciones.md",
+      "sha256": "cc3959103fcc9871a74c73f4e61608800ab975af3d5831fc2debf53a2bde0b03",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - 12 Programación lógica y Prolog - Observaciones.md",
+      "sha256": "37164acfcd7a694fc7d1e3b8edbcbc9b7cad2c82acc64418c269e5eda1775bc1",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas - Práctica.md",
+      "sha256": "e2fd578a2abb84a73b5fa8bea96d596302d95331c456eb01d09ed9036c85d04b",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 02 Valores y tipos compuestos - Práctica.md",
+      "sha256": "86c167cc5c3e0fa591ea366636e665942cd8dd675abc8e5a7dff4d007f917980",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 03 Tipos recursivos, cadenas y verificación de tipos - Práctica.md",
+      "sha256": "dadbf36d7cad34cbe6bbe0166ec50f6a1f4ab99ae20261fd76fa0e57d5b35502",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance - Práctica.md",
+      "sha256": "5fba59317d8497deca7aeb2dd0ecc503d40939551f1adbc44c82cb153869f9f9",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 05 Declaraciones y bloques - Práctica.md",
+      "sha256": "c29b127bc5a41e7afbeeac2503e99f2bdf0d3456ed93350548abfe3b2a4845fc",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 06 Expresiones - Práctica.md",
+      "sha256": "135aa77eaf4bbc38625dceb4cbef294406928d89d7f0abad3faf6003932b3143",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 07 Variables, almacén y comandos - Práctica.md",
+      "sha256": "d74b21426492fceaee1dacce9c3cbec9f2fa297b9c5864ce8de0645d925a69b3",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 08 Subprogramas y paso de parámetros - Práctica.md",
+      "sha256": "326a6ddd30ff4def52f90320224ee4600cd61bfb0be97fcf91c183410aafcc3c",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales - Práctica.md",
+      "sha256": "1985ea9e44df9b5edffaab25cabfc25605f8eb41dac5c87117a735ecb82d8b5d",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 10 Programación funcional - Práctica.md",
+      "sha256": "9bd47026b8fd21c5d6066cf55e0c00a263855d69d420a52a221203a387b8ac60",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 11 Cálculo lambda - Práctica.md",
+      "sha256": "438ad6a4c87764e2347ab97305bb13c6686377b8c01536e3537c96c82aad0e15",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - 12 Programación lógica y Prolog - Práctica.md",
+      "sha256": "e1013ff731cd17f437922f0765558060ecefc583ecf00bef8f37c3edc454d698",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/estructura/Simulacros/Estructura 2-2025 - Simulacro.md",
+      "sha256": "f56eed099d2e705dd5c01f27f6f01c4267ec2ad4101e8b10fd5032c2f5b3f7e3",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas - Soluciones.md",
+      "sha256": "8ff8048b8d14df6b2195532a7123a60d7ef1301fc8fb5a20d9a222751e6fa353",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 02 Valores y tipos compuestos - Soluciones.md",
+      "sha256": "0dbdbac6b0d3d3f540f9194574e47ef7e14e3e9ba49abb2690e6cd907f129b42",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 03 Tipos recursivos, cadenas y verificación de tipos - Soluciones.md",
+      "sha256": "26d1cdf079639ff56b3e426baaa10ceef5f4dad39e490ac1df1a3ef72e793bfa",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance - Soluciones.md",
+      "sha256": "b454fc40fa698a7ca5cb96b79e0fe19462054bb5bd607988cf6cbefd7fcfdbfa",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 05 Declaraciones y bloques - Soluciones.md",
+      "sha256": "5560c96f1b4d58d34b9f74a8dced37f1967cc5b67f92f300d1a7de919a1a28cf",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 06 Expresiones - Soluciones.md",
+      "sha256": "50e03fef3516f157e863e0c1e723e9e25551787f7b831abcd41e7c50d1451f99",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 07 Variables, almacén y comandos - Soluciones.md",
+      "sha256": "144bb668650a79e56b92c4062fcbc485c975a3f7667d7c04b69739fd67feca28",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 08 Subprogramas y paso de parámetros - Soluciones.md",
+      "sha256": "4b7b6082d58f1092c691a44cb2e1e6a8b35506197e768beb7f66ed4f1678aec3",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales - Soluciones.md",
+      "sha256": "4b2a52c7b3adcb49ea00bfb805279b3c7bf912a4db02e406aaba7b537edb0f59",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 10 Programación funcional - Soluciones.md",
+      "sha256": "56b13ce4934c815ec29fe80ed992013ab69722ac973155112bad4010f817e8de",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 11 Cálculo lambda - Soluciones.md",
+      "sha256": "b178b991a1cf1f5c3238e058cbd53bb75cd2f4894b3615dc441c32685657f69e",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - 12 Programación lógica y Prolog - Soluciones.md",
+      "sha256": "189127fdf209ed698e1126e924cbf71f82a4fb7c7676547713e606b49147f616",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - Simulacro - Soluciones.md",
+      "sha256": "292a80a87eefc28ad3484d8432c229f61bc14a28dbef323d35b57c27206c518b",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,23 @@
+{
+  "fecha_utc": "2026-11-26T09:53:09.091398+00:00",
+  "resumen": "Apuntes mejorados por tema (6); se revisaron visualmente dos fotos de pizarra (generador mixto y propiedades del multiplicativo); productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 01 Fundamentos - sistemas, modelos y simulación.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 02 Proyecto de simulación - etapas y factores.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 03 Números pseudoaleatorios y generadores congruenciales.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 04 Pruebas estadísticas de números aleatorios.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 05 Generación de variables aleatorias.md",
+    "Humano/Estudio/simulacion/Apuntes/Simulación - 06 Monte Carlo y modelos de aplicación.md",
+    "Humano/Estudio/simulacion/Observaciones/Simulación - Observaciones.md",
+    "Humano/Estudio/simulacion/Practicas/Simulación - Práctica.md",
+    "Humano/Estudio/simulacion/Simulacros/Simulación - Simulacro.md",
+    "Humano/Estudio/simulacion/Soluciones/Simulación - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/simulacion/Apuntes/curso-integrado.md",
+    "Humano/Estudio/simulacion/Observaciones/curso-integrado.md",
+    "Humano/Estudio/simulacion/Practicas/curso-integrado.md",
+    "Humano/Estudio/simulacion/Simulacros/curso-integrado.md",
+    "Humano/Estudio/simulacion/Soluciones/curso-integrado.md"
+  ]
+}

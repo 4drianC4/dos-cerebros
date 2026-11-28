@@ -1,0 +1,48 @@
+{
+  "id": "20261120T181712-dfbe4367",
+  "materia": "ia2",
+  "fecha_utc": "2026-11-20T18:17:12.615956+00:00",
+  "primaria": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "f3046d955934",
+      "ruta": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+      "sha256": "b765b9cad8e213eba7fb0647d2ba41c1fce6e9532aafc0dd9b0a3443fcbe52ab",
+      "bytes": 1862,
+      "estado": "texto_markdown",
+      "caracteres": 1840,
+      "extraccion": "Agente/estado/ia2/texto/f3046d955934.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/ia2/Observaciones/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/ia2/Practicas/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/ia2/Simulacros/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/ia2/Soluciones/curso-integrado.md",
+      "sha256": null
+    }
+  ],
+  "comentario": null,
+  "criterios_sha256": "d0ddd09e90bb8671d82c42dca5d3cf9b344164fe05f930271f2ab432e75bfdc0",
+  "motor": "agente-interactivo"
+}

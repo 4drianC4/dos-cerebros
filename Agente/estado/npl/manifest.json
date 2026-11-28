@@ -1,0 +1,16 @@
+{
+  "materia": "npl",
+  "fecha_utc": "2026-11-20T18:16:28.126231+00:00",
+  "fuentes": [
+    {
+      "id": "ec87fb23a237",
+      "ruta": "Humano/Materias/NPL/Teoría.md",
+      "sha256": "459767e38993cf0a3295c52341da7534fa733c2bcc0b2fc7e8aafcd116fe1d09",
+      "bytes": 1114,
+      "estado": "texto_markdown",
+      "caracteres": 1095,
+      "extraccion": "Agente/estado/npl/texto/ec87fb23a237.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

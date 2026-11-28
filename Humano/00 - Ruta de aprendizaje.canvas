@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"validacion","type":"text","text":"Revisión humana\n\nComparar con originales.\nAceptar la atención del comentario.\nMedir aprendizaje sin asistencia.","x":-420,"y":600,"width":400,"height":180,"color":"6"},
+		{"id":"agente","type":"text","text":"Agente\n\nContexto por materia o cliente.\nCriterios de calidad y fuentes.\nScripts, extracciones e historial.","x":-140,"y":0,"width":400,"height":220,"color":"2"},
+		{"id":"apunte","type":"text","text":"Apuntes mejorados por tema\n\nTus apuntes reescritos y ampliados.\n➕ marca lo añadido por la IA.","x":360,"y":-280,"width":400,"height":180,"color":"3"},
+		{"id":"practica","type":"text","text":"Práctica y simulacro\n\nIntentar sin mirar respuestas.\nAbrir soluciones después del intento.","x":400,"y":20,"width":400,"height":180,"color":"4"},
+		{"id":"humano","type":"text","text":"Humano\n\nMateriales originales en Humano/Materias.\nResultados de IA en Humano/Estudio.\nComentarios y validación del estudiante.","x":-820,"y":0,"width":400,"height":220,"color":"1"},
+		{"id":"comentario","type":"text","text":"Comentario del estudiante\n\nPedir una corrección concreta.\nConservar el comentario y la versión anterior.","x":360,"y":420,"width":400,"height":180,"color":"5"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"humano","fromSide":"right","toNode":"agente","toSide":"left","label":"fuentes"},
+		{"id":"e1","fromNode":"agente","fromSide":"right","toNode":"apunte","toSide":"left","label":"genera"},
+		{"id":"e2","fromNode":"apunte","fromSide":"bottom","toNode":"practica","toSide":"top","label":"aplica"},
+		{"id":"e3","fromNode":"practica","fromSide":"bottom","toNode":"comentario","toSide":"top","label":"detecta dudas"},
+		{"id":"e4","fromNode":"comentario","fromSide":"left","toNode":"agente","toSide":"bottom","label":"solicita corrección"},
+		{"id":"e5","fromNode":"comentario","fromSide":"bottom","toNode":"validacion","toSide":"right","label":"revisa"},
+		{"id":"e6","fromNode":"validacion","fromSide":"top","toNode":"humano","toSide":"bottom","label":"conserva decisiones"}
+	]
+}

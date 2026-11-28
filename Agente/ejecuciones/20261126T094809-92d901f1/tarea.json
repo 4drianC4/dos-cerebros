@@ -1,0 +1,124 @@
+{
+  "id": "20261126T094809-92d901f1",
+  "materia": "robotica",
+  "fecha_utc": "2026-11-26T09:48:09.705925+00:00",
+  "primaria": "Humano/Materias/Robótica/Capítulo 1.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "7198f1748db2",
+      "ruta": "Humano/Materias/Robótica/Capítulo 1.md",
+      "sha256": "51faf88122fc51cf7781c960c3d6fab04c2ebc97712b5eae3ccc76e38d819916",
+      "bytes": 12278,
+      "estado": "texto_markdown",
+      "caracteres": 12047,
+      "extraccion": "Agente/estado/robotica/texto/7198f1748db2.txt"
+    },
+    {
+      "id": "f0ef0bb7d46a",
+      "ruta": "Humano/Materias/Robótica/Capítulo 2.md",
+      "sha256": "548745b9f775d4d40196da379bdedc94d7ce2309ebe3fb18df2fff5f6a3f06b9",
+      "bytes": 12222,
+      "estado": "texto_markdown",
+      "caracteres": 12028,
+      "extraccion": "Agente/estado/robotica/texto/f0ef0bb7d46a.txt"
+    },
+    {
+      "id": "dde08190f933",
+      "ruta": "Humano/Materias/Robótica/DRONES.md",
+      "sha256": "bbed60a1e5d798e9f5ecffdfd1fadd3eb8a00e125b40b9a5e2d5857344e54e93",
+      "bytes": 19866,
+      "estado": "texto_markdown",
+      "caracteres": 19532,
+      "extraccion": "Agente/estado/robotica/texto/dde08190f933.txt"
+    },
+    {
+      "id": "bfb55073c054",
+      "ruta": "Humano/Materias/Robótica/Exoesqueletos.md",
+      "sha256": "559ba8bccc13a1f95ebc5212d48eeb0b3f7dc4ae924d6b2fdf8cba9998f179f8",
+      "bytes": 31875,
+      "estado": "texto_markdown",
+      "caracteres": 31436,
+      "extraccion": "Agente/estado/robotica/texto/bfb55073c054.txt"
+    },
+    {
+      "id": "193e200ab748",
+      "ruta": "Humano/Materias/Robótica/Nanorobótica.md",
+      "sha256": "3e35c3b827400fcbdb626e83cdb651fb9d2230cc4742643e702047bc497eae98",
+      "bytes": 41420,
+      "estado": "texto_markdown",
+      "caracteres": 40502,
+      "extraccion": "Agente/estado/robotica/texto/193e200ab748.txt"
+    },
+    {
+      "id": "15b1dd31fbdb",
+      "ruta": "Humano/Materias/Robótica/Robots militares.md",
+      "sha256": "a0d530dbef8ab0b64c120982571e56d8e17cdacdf5d87e9bd35af548a08662e6",
+      "bytes": 32723,
+      "estado": "texto_markdown",
+      "caracteres": 32103,
+      "extraccion": "Agente/estado/robotica/texto/15b1dd31fbdb.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/curso-integrado.md",
+      "sha256": "1526df7071995722f6c3b4867cae0f46d5596072c8fbdbe09aaae3827c258390"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/robotica/Observaciones/Robótica - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/robotica/Observaciones/curso-integrado.md",
+      "sha256": "d10d662932f4045f017cd3c9b3b447d24918bfd7e0de4e996b7459f6e14660b8",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/robotica/Practicas/Robótica - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/robotica/Practicas/curso-integrado.md",
+      "sha256": "1e690c2234413b639bc2d2d27050f99e9705337d2883690ef17d50f4443d736a",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/robotica/Simulacros/Robótica - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/robotica/Simulacros/curso-integrado.md",
+      "sha256": "5ace36ebbd06456bfdc342886bd8efde14e9b4b50ee642d7d9f5bfacc69ac3de",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/robotica/Soluciones/Robótica - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/robotica/Soluciones/curso-integrado.md",
+      "sha256": "975cb4971db4101f65fc8f3ffb618fb45a2b2161953f8f317dda23ccde48fa21",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

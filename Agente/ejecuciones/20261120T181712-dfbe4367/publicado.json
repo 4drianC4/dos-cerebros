@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:18:34.470368+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo (Claude Code) a partir del paquete de la materia. La fuente es un temario sin desarrollo: el contenido conceptual se marca como propuesta de IA pendiente de contrastar. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/ia2/Apuntes/curso-integrado.md",
+    "Humano/Estudio/ia2/Observaciones/curso-integrado.md",
+    "Humano/Estudio/ia2/Practicas/curso-integrado.md",
+    "Humano/Estudio/ia2/Simulacros/curso-integrado.md",
+    "Humano/Estudio/ia2/Soluciones/curso-integrado.md"
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Fundamentos - sistemas, modelos y simulación",
+      "contenido": "## Conceptos base\n- **Computadora:** máquina electrónica que trata información; para simular, lo clave es su **memoria** y capacidad de cálculo repetido.\n- **Sistema:** conjunto de elementos que interactúan para un fin; tiene **estructura** (qué elementos y cómo se relacionan) y **comportamiento** (cómo evoluciona).\n  - **Estático:** estructura y comportamiento no cambian en el tiempo.\n  - **Dinámico:** cambian en el tiempo.\n- **Modelo:** representación de la realidad.\n  - **Concreto (físico):** maqueta, prototipo, túnel de viento.\n  - **Abstracto (matemático o lógico):** ecuaciones, algoritmos, programas.\n- **Abstracción:** quedarse con lo relevante para el objetivo y descartar el resto.\n- **Variables:** **discretas** (se asocian al **conteo**: clientes en cola) y **continuas** (a la **medida**: tiempo de espera, temperatura).\n\n## ➕ Clasificación de modelos\n| Criterio | Tipos | Ejemplo |\n|---|---|---|\n| Tiempo | estático / dinámico | Monte Carlo de π / cola de un banco |\n| Azar | determinista / **estocástico** | trayectoria de un proyectil / llegadas aleatorias |\n| Cambio de estado | **discreto** (en instantes, por eventos) / continuo | cajero / nivel de un tanque |\n\nEl curso trata **simulación de sistemas dinámicos discretos y estocásticos**: el estado cambia en instantes concretos (llega un cliente, termina un servicio) y hay aleatoriedad.\n\n## Simulación\nConstruir un modelo y **experimentar con él** para entender y controlar el sistema real. La simulación es un sistema de **apoyo a la toma de decisiones**: un modelo **parametrizable** (cambiamos parámetros y observamos el efecto) que responde **«¿qué pasa si…?»**.\n\n➕ **Cuándo simular:**\n- el sistema real no existe todavía (diseñar una planta);\n- experimentar con él sería caro, peligroso o lento (cerrar un carril de una avenida);\n- el modelo matemático es demasiado complejo para resolverlo analíticamente.\n\n➕ **Ventajas:** probar alternativas sin riesgo, comprimir o expandir el tiempo, entender interacciones. **Desventajas:** construir y validar el modelo cuesta; da **estimaciones** (con error aleatorio), no soluciones exactas; un modelo mal validado lleva a malas decisiones.\n\n## ➕ Elementos de un modelo de eventos discretos\n- **Entidades** (clientes, piezas) y sus **atributos**.\n- **Recursos** (cajeros, máquinas).\n- **Eventos** que cambian el estado (llegada, inicio y fin de servicio).\n- **Reloj** de simulación y **lista de eventos futuros**: se avanza al siguiente evento más próximo.\n- **Estadísticas** acumuladas (espera promedio, utilización).",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Proyecto de simulación - etapas y factores",
+      "contenido": "## Etapas\n1. **Definición del sistema:** elementos, datos asociados, alcance, relaciones internas y objetivos del estudio.\n2. **Colección de datos:** los datos que acompañan al sistema (tiempos entre llegadas, tiempos de servicio) ➕ y ajuste de distribuciones (prueba χ², tema 04).\n3. **Modelo de simulación:** representación construida con los datos; puede tomar muchas formas (diagrama de flujo, red de colas, ecuaciones).\n4. **Implementación:** programar e integrar el modelo.\n5. **Validación:** comprobar que el modelo representa al sistema real.\n6. **Experimentación:** correr escenarios y alternativas.\n7. **Interpretación:** convertir los resultados en conclusiones con significado.\n8. **Documentación:** manual técnico y de usuario, manual del modelo.\n\n➕ **Verificación frente a validación:** **verificar** es comprobar que el programa implementa bien el modelo (no tiene errores); **validar** es comprobar que el modelo representa bien la realidad (comparar con datos históricos o con expertos).\n\n## Factores a considerar\n### Lenguajes\n- **De propósito general:** Python, C, Java (flexibles; hay que programarlo todo).\n- **Especializados:** **GPSS** (de varias generaciones atrás), ➕ SIMSCRIPT, SIMAN/Arena, y hoy AnyLogic, Simio, o bibliotecas como SimPy.\n\n### Variables aleatorias\nLos datos variables del sistema se modelan con distribuciones y se generan con los métodos de los temas 03 y 05.\n\n### Diseño de experimentos\nPlanificar qué escenarios correr y cómo variar los factores para obtener la mayor información con el menor número de corridas (➕ diseños factoriales).\n\n### Tamaño de la muestra\nNúmero de **corridas** (réplicas). La confianza en los resultados depende de cuántas veces se ejecuta el modelo.\n➕ Intervalo de confianza para la media con n réplicas: `x̄ ± t(α/2, n−1) · s / √n`. Para reducir el error a la mitad hay que **cuadruplicar** n.\n\n### Condiciones iniciales: estado transitorio y estable\nAl empezar (por ejemplo, con la cola vacía) el sistema pasa por un **estado transitorio** antes de llegar al **estado estable**. Para no sesgar los resultados:\n- identificar el punto en que se estabiliza y **descartar** las observaciones del periodo transitorio (*warm-up*); o\n- elegir condiciones iniciales cercanas al estado estable para que la transición sea corta.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Números pseudoaleatorios y generadores congruenciales",
+      "contenido": "## Aleatoriedad\nLa aleatoriedad existe de forma intrínseca en muchos fenómenos y la mejor manera de expresarla es con **números**. Formas de obtener números aleatorios:\n- **Medir un fenómeno fortuito** (ruido térmico, desintegración radiactiva): requiere equipo que garantice que es aleatorio y que lo mida.\n- **Comprarlos:** tablas publicadas (la RAND Corporation publicó en 1955 *A Million Random Digits*).\n- **Generarlos con fórmulas:** números **pseudoaleatorios**, el objeto del curso.\n\n## Pseudoaleatorios\nNúmeros generados por una **fórmula recursiva** determinista que **parecen** aleatorios y cumplen ciertas condiciones. Requisitos de la fórmula: **sencilla**, **implementable** (programable) y de **bajo consumo** de recursos; permiten **reproducir** un experimento (misma semilla → misma secuencia), lo que es una ventaja.\n\nPropiedades que deben cumplir los números `Rᵢ ∈ [0, 1)`:\n- **Uniformidad:** todos los valores igualmente probables.\n- **Independencia:** un número no permite predecir el siguiente.\n➕ Además: **periodo largo** (cuántos números antes de repetirse).\n\n> [!warning] Corrección\n> El apunte dice «independencia e **informalidad**» y «los generadores más importantes son **concurrentes**»: son **uniformidad** y generadores **congruenciales**.\n\n## Generador congruencial mixto (lineal)\n`X(n+1) = (a · X(n) + c) mod m`, con `R(n) = X(n) / m`\n- `X₀`: **semilla**; `a`: constante **multiplicativa**; `c`: constante **aditiva**; `m`: **módulo**.\nEl periodo es como máximo m.\n\n### Condiciones de periodo completo (Hull–Dobell)\n1. **c y m primos entre sí** (no comparten factores primos).\n2. **Todo primo que divide a m divide a (a − 1).**\n3. **Si m es múltiplo de 4, (a − 1) también.**\n\nEjemplo de clase: `a = 5, c = 7, m = 8`:\n1. 7 = 7; 8 = 2·2·2 → sin factores comunes ✓.\n2. El único primo que divide a 8 es 2; a − 1 = 4 es divisible por 2 ✓.\n3. 8 es múltiplo de 4 y 4 también ✓.\n➕ Con `X₀ = 4`: 4 → (5·4+7) mod 8 = 3 → 6 → 5 → 0 → 7 → 2 → 1 → 4… **periodo 8** (completo).\nRᵢ = 3/8, 6/8, 5/8, 0, 7/8, 2/8, 1/8, 4/8 = 0,375; 0,75; 0,625; 0; 0,875; 0,25; 0,125; 0,5.\n\n## Generador congruencial multiplicativo\n`X(n+1) = (a · X(n)) mod m` (es el mixto con c = 0). Nunca alcanza periodo m (el 0 no puede aparecer, porque se repetiría para siempre).\n\nPropiedades vistas en clase para módulo decimal `m = 10ᵈ`:\n1. La **semilla X₀ debe ser impar**, no divisible entre 2 ni 5: relativamente prima con m.\n2. El **multiplicador** se obtiene con `a = 200t ± p`, con `t` entero ≥ 0 y `p ∈ {3, 11, 13, 19, 21, 27, 29, 37, 53, 59, 61, 67, 69, 77, 83, 91}`.\n➕ Así se logra el periodo máximo, que para módulos grandes (d ≥ 5) es `5 · 10^(d−2)`. Para módulo binario `m = 2ᵏ`: X₀ impar y `a = 8t ± 3`, periodo máximo `m / 4`.\n\n> [!warning] Corrección\n> La foto de la pizarra llama a `a` «constante aditiva»; en el multiplicativo **no hay** constante aditiva: `a` es la constante **multiplicativa**.\n\n➕ Ejemplo: `m = 100` (d = 2), `a = 3` (t = 0, p = 3), `X₀ = 7`: 7 → 21 → 63 → 89 → 67 → 1 → 3 → 9 → 27 → 81 → 43 → 29 → 87 → 61 → 83 → 49 → 47 → 41 → 23 → 69 → 7. Periodo **20**, el máximo posible para m = 100 (con módulos tan pequeños el periodo se comprueba contando).\n\n## ➕ Advertencias\n- Un generador con periodo completo no es necesariamente bueno: hay que pasar las **pruebas estadísticas** (tema 04).\n- Los generadores congruenciales con m pequeño muestran patrones (los puntos caen en pocos hiperplanos). Hoy se usa, por ejemplo, **Mersenne Twister** (periodo 2¹⁹⁹³⁷ − 1, en Python `random`) o PCG.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 2.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Pruebas estadísticas de números aleatorios",
+      "contenido": "## Qué se prueba\nQue los números generados se comporten como una **muestra de U(0, 1)**:\n- **Uniformidad:** pruebas de **promedios** y de **frecuencias (χ²)**; ➕ Kolmogorov-Smirnov.\n- **Independencia:** prueba de **series**; ➕ corridas (rachas), póker, huecos.\nSe trabaja con **muestra** (los números generados) y **población** (la distribución teórica).\n\n**Distribución uniforme U(0, 1):**\n`f(x) = 1` si 0 ≤ x ≤ 1 (0 en otro caso); `F(x) = x` en [0, 1]. Media `1/2`, varianza `1/12`.\n\n## Esquema de toda prueba de hipótesis ➕\n- **H₀:** los números son uniformes (o independientes). **H₁:** no lo son.\n- Calcular un **estadístico** con la muestra y compararlo con un **valor crítico** de tablas para un nivel de significancia **α** (habitualmente 0,05).\n- Si el estadístico cae en la zona de rechazo, se rechaza H₀; si no, **no hay evidencia** para rechazarla (no «se demuestra» la uniformidad).\n\n## Prueba de promedios ➕\n`Z₀ = (x̄ − 1/2) · √n / √(1/12)`. Si `|Z₀| < Z(α/2)` (1,96 para α = 0,05), no se rechaza que la media sea 1/2.\nEjemplo: n = 100, x̄ = 0,53 → `Z₀ = 0,03 · 10 / 0,2887 = 1,04 < 1,96` → no se rechaza.\n\n## Prueba de frecuencias (χ², uniformidad)\nIdea clave: comparar **frecuencias**.\n- **Frecuencia esperada:** `FE = n / k` (ejemplo de clase: 10 naranjas en 2 partes = 5 por parte).\n- **Frecuencia observada:** `FOᵢ`, cuántos números caen en el intervalo i (1 ≤ i ≤ k).\n\nPasos:\n1. Tener la muestra y su tamaño n.\n2. Calcular `FE = n / k` (k intervalos iguales en [0, 1)).\n3. Contar las `FOᵢ`.\n4. Calcular el estadístico: `χ²₀ = Σ (FOᵢ − FE)² / FE`.\n5. Buscar el valor teórico `χ²(α, k − 1)` con nivel α y **k − 1 grados de libertad**.\n6. Comparar ambos.\n7. **Concluir:** si `χ²₀ < χ²(α, k−1)`, no se rechaza la uniformidad.\n\n➕ Ejemplo: 20 números, k = 4 → FE = 5; FO = 6, 4, 3, 7 → `χ²₀ = (1 + 1 + 4 + 4)/5 = 2,0`; `χ²(0,05; 3) = 7,815` → no se rechaza.\n➕ Regla práctica: FE ≥ 5 en cada intervalo.\n\n## Prueba de series (independencia)\n1. Formar **pares ordenados consecutivos** `(R₁,R₂), (R₂,R₃), …`: hay **n − 1** pares, que son el tamaño de la muestra.\n2. Dividir el cuadrado unitario en **k × k** celdas: `FE = (n − 1) / k²`.\n3. Contar `FOᵢⱼ`, los pares que caen en cada celda.\n4. ➕ Calcular `χ²₀ = Σᵢ Σⱼ (FOᵢⱼ − FE)² / FE` y comparar con `χ²(α, k² − 1)`.\nSi los números fueran dependientes (por ejemplo, a un número alto le sigue otro alto), los pares se concentrarían en ciertas celdas.\n\n➕ Ejemplo de tamaño: n = 51 números, k = 5 → 50 pares, FE = 50 / 25 = 2 (algo bajo: convendría k = 3, FE ≈ 5,6).\n\n## ➕ Prueba de corridas arriba y abajo\nSe marca con + si el número es mayor que el anterior y − si es menor; una corrida es una racha de signos iguales. Con n números, el número esperado de corridas es `(2n − 1)/3` y la varianza `(16n − 29)/90`; se compara con Z. Muy pocas corridas indican tendencia; demasiadas, oscilación.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "05 Generación de variables aleatorias",
+      "contenido": "## Objetivo\nTransformar números `R ~ U(0, 1)` en valores de la distribución que modela el sistema (tiempos exponenciales, demandas de Poisson, etc.).\n\n## Transformada inversa (TI) ➕\nSi F es la función de distribución acumulada, se genera `x = F⁻¹(R)`.\n| Distribución | F(x) | Generador |\n|---|---|---|\n| Uniforme U(a, b) | (x − a)/(b − a) | `x = a + (b − a)·R` |\n| Exponencial (λ) | 1 − e^(−λx) | `x = −(1/λ)·ln(1 − R)` (o `−ln R / λ`) |\n| Discreta (tabla) | acumulada por saltos | elegir el valor cuyo intervalo acumulado contiene R |\nEjemplo: λ = 2 clientes por minuto, R = 0,3 → `x = −0,5 · ln 0,7 ≈ 0,178` minutos.\nEjemplo discreto: demanda 0, 1, 2 con probabilidades 0,2; 0,5; 0,3 → acumuladas 0,2; 0,7; 1,0. R = 0,65 → demanda **1**.\n\n## Método de rechazo (R) ➕\nPara densidades sin inversa sencilla. Con f(x) en [a, b] acotada por M:\n1. Generar R₁, R₂.\n2. Candidato `x = a + (b − a)·R₁`.\n3. **Aceptar** x si `R₂ ≤ f(x) / M`; si no, rechazar y volver a 1.\nLa eficiencia es el área bajo f dividida por el área del rectángulo (b − a)·M.\n\n## Método de composición (de mezclas)\nPara una f(x) que se puede dividir en **subáreas**, cada una con una forma sencilla. Pasos (de clase):\n1. Tener la función f(x) y dividirla en **subáreas**.\n2. Determinar la subfunción **fᵢ(x)** de cada subárea.\n3. Reexpresar f(x) en términos de las fᵢ(x) y sus subáreas: `f(x) = Σ pᵢ · fᵢ(x)`, donde `pᵢ` es el área (probabilidad) de cada parte.\n4. Generar **R₁ y R₂**.\n5. Relacionar gráficamente las subfunciones con las **áreas acumuladas** de las subáreas.\n6. Con **R₁** escoger la fᵢ(x) cuyo intervalo acumulado contiene a R₁.\n7. A la fᵢ(x) elegida aplicarle **transformada inversa y/o rechazo** usando R₂. Repetir cuantas veces sea necesario.\n\n➕ **Ejemplo resuelto:** f(x) triangular simétrica en [0, 2] con pico en x = 1: `f(x) = x` en [0, 1] y `2 − x` en [1, 2]. Cada mitad tiene área 1/2 → p₁ = p₂ = 0,5.\n- f₁(x) = 2x en [0, 1] → `F₁ = x²` → `x = √R₂`.\n- f₂(x) = 2(2 − x) en [1, 2] → `x = 2 − √(1 − R₂)`.\nCon R₁ = 0,3 (< 0,5) → f₁; R₂ = 0,49 → **x = 0,7**. Con R₁ = 0,8 → f₂; R₂ = 0,36 → x = 2 − √0,64 = **1,2**.\n\n> [!note] Los gráficos de las subáreas están en las fotos de la clase (carpeta images); este ejemplo reproduce el procedimiento con una función propia.\n\n## ➕ Otras técnicas\n- **Convolución:** sumar variables (Erlang = suma de exponenciales; normal aproximada sumando 12 uniformes y restando 6).\n- **Box-Muller** para la normal: `Z = √(−2 ln R₁)·cos(2πR₂)`.\n- **Poisson:** contar cuántas llegadas exponenciales caben en una unidad de tiempo.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "06 Monte Carlo y modelos de aplicación",
+      "contenido": "## Método de Monte Carlo\nEstimar una cantidad **repitiendo un experimento aleatorio** muchas veces y promediando. Base: la **ley de los grandes números** (el promedio se acerca al valor esperado al crecer n). El error disminuye como `1/√n`.\n\n## Cálculo de π\nGenerar puntos `(x, y)` con x, y ~ U(0, 1) y ver si caen dentro del **cuarto de círculo**: `x² + y² ≤ 1`.\nEl área del cuarto de círculo es π/4 y la del cuadrado 1, así que:\n`π ≈ 4 · (puntos dentro) / (puntos totales)`.\n➕ Ejemplo: de 1000 puntos, 787 caen dentro → π ≈ 3,148.\n```python\nimport random\nn = 100_000\ndentro = sum(1 for _ in range(n) if random.random()**2 + random.random()**2 <= 1)\nprint(4 * dentro / n)\n```\n\n### ➕ La aguja de Buffon (consigna de la hoja rayada)\nLa clase pidió traer una hoja con rayas verticales separadas el largo de un alfiler: es el experimento de **Buffon**. Si se lanza una aguja de largo L sobre líneas separadas d (L ≤ d), la probabilidad de que cruce una línea es `2L / (π d)`. Con L = d: `π ≈ 2n / cruces`. Ejemplo: 100 lanzamientos y 64 cruces → π ≈ 3,125.\n\n## Modelos de aplicación\n### Colas (líneas de espera) ➕\nElementos: llegadas (tiempo entre llegadas, a menudo exponencial), servicio (tiempo de atención), número de servidores, disciplina (primero en llegar, primero en ser atendido). Notación de Kendall: **M/M/1** (llegadas y servicio exponenciales, 1 servidor).\nFórmulas M/M/1 para comprobar la simulación, con λ llegadas y μ servicios por unidad de tiempo (λ < μ):\n`ρ = λ/μ` (utilización), `L = ρ/(1 − ρ)` (clientes en el sistema), `W = 1/(μ − λ)` (tiempo en el sistema).\nEjemplo: λ = 4/h, μ = 5/h → ρ = 0,8, L = 4 clientes, W = 1 hora.\nSimulación manual: generar tiempos de llegada y servicio con la transformada inversa y llevar una tabla con llegada, inicio, fin, espera.\n\n### Inventario ➕\nDecidir **cuándo** pedir (punto de reorden) y **cuánto** (cantidad de pedido) ante demanda y tiempo de entrega aleatorios, minimizando costos de pedido, mantenimiento y faltante. Se simulan los días: demanda generada → actualizar inventario → si baja del punto de reorden, pedir → registrar costos.\n\n### Inversiones ➕\nSimular rendimientos aleatorios (por ejemplo, normales con media y desviación estimadas) para obtener la **distribución** del valor futuro y el riesgo (probabilidad de pérdida), en lugar de un solo valor esperado.\n\nLa clase cita como referencia un libro de **modelos estocásticos** (autor mencionado sin datos completos en la nota).",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Fundamentos - sistemas, modelos y simulación",
+      "contenido": "## Ideas clave\n- **Sistema:** conjunto de elementos que interactúan con un objetivo. **Modelo:** representación simplificada del sistema para estudiarlo. **Simulación:** experimentar con un modelo (normalmente en computadora) para entender o predecir el comportamiento del sistema.\n- Clasificación de modelos: físicos o matemáticos; **estáticos** o **dinámicos**; **deterministas** o **estocásticos**; **continuos** o **discretos**.\n- Elementos de un modelo de eventos discretos: **entidades** (clientes), **atributos**, **recursos** (cajeros), **colas**, **eventos** (llegada, fin de servicio), **reloj** de simulación, estado del sistema.\n- Se simula cuando el sistema real no existe, es caro o peligroso experimentar, o el modelo analítico es demasiado complejo.\n\n## Confusiones y errores frecuentes\n- Pensar que la simulación da la solución óptima: evalúa escenarios; no optimiza por sí misma.\n- Confundir un modelo estocástico (con aleatoriedad) con uno dinámico (que cambia en el tiempo).\n- Creer que un modelo más detallado siempre es mejor.\n\n## Lo que el original deja flojo\nLa clasificación de modelos y los elementos de eventos discretos los añadió el apunte. Las fórmulas de clase están en fotos de pizarra; revisa las que reconstruyó la IA.\n\n## Conexiones\n- Tema 02: proyecto de simulación. Tema 06: colas e inventarios.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre modelo y simulación?\n2. ¿Una cola de banco es un sistema continuo o discreto?\n3. Nombra tres razones para simular en lugar de experimentar con el sistema real.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Proyecto de simulación - etapas y factores",
+      "contenido": "## Ideas clave\n- Etapas: (1) formular el problema y objetivos; (2) recolectar datos y definir el modelo conceptual; (3) construir el modelo computacional; (4) **verificar** (el programa hace lo que el modelo dice); (5) **validar** (el modelo representa al sistema real); (6) diseñar experimentos; (7) ejecutar y analizar; (8) documentar e implementar.\n- Factores: lenguaje o herramienta (lenguaje general, lenguaje de simulación, software como Arena o AnyLogic), **variables aleatorias** con distribuciones ajustadas a datos, **diseño de experimentos**, **tamaño de muestra** (número de réplicas) y **condiciones iniciales**.\n- **Estado transitorio** (al inicio, influido por las condiciones iniciales) frente a **estable**; se descarta un periodo de calentamiento.\n- Tamaño de muestra para estimar una media con error `e` y confianza `1 − α`: `n = (z_{α/2} · σ / e)²`.\n\n## Confusiones y errores frecuentes\n- Confundir verificar con validar.\n- Analizar resultados incluyendo el periodo transitorio.\n- Hacer una sola corrida y tomar su resultado como verdad.\n\n## Lo que el original deja flojo\nLa fórmula del tamaño de muestra no aparece completa en las fotos de pizarra; la práctica usa la forma estándar.\n\n## Conexiones\n- Tema 04: validar los generadores. Tema 05: variables aleatorias.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre verificación y validación?\n2. ¿Qué es el periodo de calentamiento?\n3. ¿Qué pasa con `n` si se quiere la mitad del error?",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Números pseudoaleatorios y generadores congruenciales",
+      "contenido": "## Ideas clave\n- Los números **pseudoaleatorios** se generan con un algoritmo determinista, pero se comportan como uniformes e independientes en [0, 1). Son reproducibles con la misma semilla.\n- **Congruencial mixto:** `X(n+1) = (a·X(n) + c) mod m`, `R(n) = X(n)/m`. Periodo completo `m` si (Hull–Dobell): `c` y `m` primos entre sí; todo primo que divide a `m` divide a `a − 1`; si `4 | m`, entonces `4 | (a − 1)`.\n- **Multiplicativo:** `c = 0`. Con `m = 10ᵈ`: semilla impar y no múltiplo de 5, `a = 200t ± p` con `p` de la lista de clase. Con `m = 2ᵏ`: semilla impar, `a = 8t ± 3`, periodo `m/4`.\n- Un buen generador tiene periodo largo, es uniforme, independiente, rápido y reproducible.\n\n## Confusiones y errores frecuentes\n- Llamar a `a` «constante aditiva» en el multiplicativo (corrección ya señalada en el apunte: es la multiplicativa).\n- Dividir `X(n)` entre `m − 1` en lugar de `m`.\n- Usar semilla 0 en el multiplicativo (se queda en 0 para siempre).\n\n## Lo que el original deja flojo\nLas condiciones del multiplicativo vienen de fotos de pizarra; la IA leyó dos y reconstruyó el resto. Contrasta la lista de valores de `p` con tu cuaderno.\n\n## Conexiones\n- Tema 04: se prueba que los números generados sean uniformes e independientes.\n- Tema 05: a partir de ellos se generan otras distribuciones.\n\n## Autoevaluación rápida\n1. Enuncia las tres condiciones de Hull–Dobell.\n2. ¿Por qué el multiplicativo no alcanza periodo `m`?\n3. ¿Qué ventaja tiene que el generador sea reproducible?",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 2.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Pruebas estadísticas de números aleatorios",
+      "contenido": "## Ideas clave\n- Se prueba que los números generados sean **uniformes** en [0, 1) e **independientes**.\n- Toda prueba: hipótesis `H₀` (los números son uniformes / independientes), estadístico calculado, valor crítico de tablas con nivel `α`, decisión (no rechazar o rechazar).\n- **Promedios:** `Z₀ = (x̄ − 0,5)·√n / √(1/12)`; no se rechaza si `|Z₀| < z_{α/2}`.\n- **Frecuencias (χ²):** `k` intervalos, `FE = n/k`, `χ²₀ = Σ (FO − FE)²/FE`; comparar con `χ²(α, k − 1)`.\n- **Series:** pares consecutivos `(Rᵢ, Rᵢ₊₁)` en una cuadrícula `k × k`; χ² con `k² − 1` grados de libertad.\n- **Corridas arriba y abajo:** contar rachas de subidas y bajadas; `μ = (2n − 1)/3`, `σ² = (16n − 29)/90`, `Z = (C − μ)/σ`.\n\n## Confusiones y errores frecuentes\n- Decir «se acepta H₀»: lo correcto es «no se rechaza».\n- Usar `k` en lugar de `k − 1` grados de libertad.\n- Pensar que pasar la prueba de frecuencias garantiza independencia (son propiedades distintas).\n\n## Lo que el original deja flojo\nEl esquema general y las pruebas de promedios y corridas los añadió el apunte. La práctica incluye un cálculo de cada prueba.\n\n## Conexiones\n- Tema 03: los generadores que se prueban. Tema 02: validación del modelo.\n\n## Autoevaluación rápida\n1. ¿Qué propiedades se prueban?\n2. ¿Cuántos grados de libertad tiene la prueba χ² con 10 intervalos?\n3. ¿Qué mide la prueba de corridas?",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "05 Generación de variables aleatorias",
+      "contenido": "## Ideas clave\n- A partir de números uniformes `R ∈ [0, 1)` se generan variables con otras distribuciones.\n- **Transformada inversa:** si `F` es la función de distribución acumulada, `X = F⁻¹(R)`. Ejemplos: uniforme `X = a + (b − a)R`; exponencial `X = −ln(1 − R)/λ` (o `−ln(R)/λ`). Para discretas, se busca el primer valor cuya acumulada supera `R`.\n- **Rechazo:** generar un candidato y aceptarlo con probabilidad `f(x)/(M·g(x))`; sirve cuando `F⁻¹` no tiene fórmula cerrada.\n- **Composición:** si `f` es una mezcla `Σ pᵢ fᵢ`, elegir la componente `i` con probabilidad `pᵢ` y generar de `fᵢ`.\n- Otras: convolución (sumas: Erlang como suma de exponenciales; normal aproximada sumando 12 uniformes) y Box-Muller para la normal.\n\n## Confusiones y errores frecuentes\n- Olvidar el signo negativo en la exponencial.\n- Confundir `λ` (tasa) con `1/λ` (media).\n- En el rechazo, usar un `M` menor que el máximo de `f/g` (se generan valores incorrectos).\n\n## Lo que el original deja flojo\nLa transformada inversa y el rechazo los desarrolló el apunte con fórmulas; verifica los ejemplos con tu cuaderno.\n\n## Conexiones\n- Tema 03: fuente de los `R`. Tema 06: llegadas y servicios exponenciales en colas.\n\n## Autoevaluación rápida\n1. ¿Qué fórmula genera una exponencial con la transformada inversa?\n2. ¿Cuándo conviene el método de rechazo?\n3. ¿Cómo se genera una variable discreta con la transformada inversa?",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "06 Monte Carlo y modelos de aplicación",
+      "contenido": "## Ideas clave\n- **Monte Carlo:** estimar una cantidad repitiendo experimentos aleatorios y promediando. El error disminuye como `1/√n`.\n- **π con puntos:** la proporción de puntos al azar en el cuadrado que caen dentro del cuarto de círculo estima `π/4`.\n- **Aguja de Buffon:** con agujas de longitud `L ≤ d` (distancia entre líneas), `P(cruzar) = 2L/(πd)` → `π ≈ 2L·n/(d·cruces)`.\n- **Colas:** llegadas y servicios aleatorios; para M/M/1, `ρ = λ/μ`, `L = ρ/(1 − ρ)`, `W = 1/(μ − λ)`, `Lq = ρ²/(1 − ρ)`, `Wq = ρ/(μ − λ)`. La simulación sirve cuando las fórmulas no aplican.\n- **Inventario:** simular demanda y tiempos de entrega para elegir punto de reorden y cantidad. **Inversiones:** simular rendimientos para estimar riesgo y distribución del resultado.\n\n## Confusiones y errores frecuentes\n- Creer que con pocas repeticiones Monte Carlo da un resultado preciso.\n- Aplicar las fórmulas de M/M/1 con `ρ ≥ 1` (la cola crece sin límite).\n- Confundir `L` (clientes en el sistema) con `Lq` (en cola).\n\n## Lo que el original deja flojo\nLa consigna de la hoja rayada (Buffon) es de clase; los modelos de colas, inventario e inversión los desarrolló el apunte.\n\n## Conexiones\n- Tema 05: generar llegadas y servicios. Tema 02: réplicas y tamaño de muestra.\n\n## Autoevaluación rápida\n1. ¿Cómo disminuye el error de Monte Carlo con `n`?\n2. ¿Qué condición debe cumplir `ρ` en M/M/1?\n3. ¿Qué estima la aguja de Buffon?",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Fundamentos - sistemas, modelos y simulación",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Clasificar modelos\nClasifica (estático/dinámico, determinista/estocástico, continuo/discreto): (a) cola de un cajero automático; (b) nivel de agua de una represa; (c) cálculo del área de una figura con puntos aleatorios; (d) trayectoria de un proyectil sin viento.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Elementos\nPara una peluquería con dos peluqueros, identifica entidades, atributos, recursos, colas, eventos y variables de estado.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● ¿Simular o no?\n¿Conviene simular? (a) cuántos cajeros abrir en un supermercado nuevo; (b) calcular el interés de un depósito a plazo fijo; (c) entrenar pilotos para emergencias.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Ventajas y desventajas\nDa tres ventajas y tres desventajas de la simulación.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Proyecto de simulación - etapas y factores",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Etapas\nOrdena las etapas de un proyecto de simulación y explica en una línea cada una.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Verificar o validar\nClasifica: (a) comparar el tiempo de espera simulado con el medido en el banco real; (b) revisar que el contador de clientes no se vuelva negativo; (c) seguir paso a paso una corrida con pocos clientes; (d) mostrar los resultados al gerente para ver si son creíbles.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Tamaño de muestra\nCorridas piloto indican `σ = 10` minutos en el tiempo de espera. ¿Cuántas réplicas hacen falta para estimar la media con error de ±2 minutos al 95 % de confianza? ¿Y con error de ±1?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Estado transitorio\nUna simulación de una fábrica empieza con todas las máquinas vacías. Explica por qué eso sesga los resultados y cómo se corrige.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Números pseudoaleatorios y generadores congruenciales",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Hull–Dobell\n¿Tienen periodo completo? (a) `a = 3, c = 5, m = 16`; (b) `a = 5, c = 3, m = 16`; (c) `a = 13, c = 4, m = 64`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Generar la secuencia\nGenera la secuencia con `a = 3, c = 5, m = 16, X₀ = 7` hasta que se repita. ¿Cuál es el periodo? Da los primeros cuatro `Rᵢ`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Multiplicativo decimal\nCon `m = 10⁴`: ¿qué semillas son válidas entre 15, 21, 40, 37, 125? ¿Qué multiplicadores cumplen `a = 200t ± p` entre 211, 197, 150, 413, 389?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Multiplicativo binario\nGenera con `m = 32`, `a = 5`, `X₀ = 7` hasta que se repita. ¿Coincide el periodo con `m/4`?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 2.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Pruebas estadísticas de números aleatorios",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Promedios\nCon `n = 50` números y `x̄ = 0,45`, aplica la prueba de promedios con `α = 0,05`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Frecuencias\n50 números se reparten en 5 intervalos con frecuencias 8, 12, 14, 7, 9. Aplica χ² con `α = 0,05` (`χ²(0,05; 4) = 9,488`).\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Corridas arriba y abajo\nSecuencia: 0,41; 0,68; 0,89; 0,94; 0,74; 0,91; 0,55; 0,62; 0,36; 0,27. Cuenta las corridas y aplica la prueba con `α = 0,05`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Interpretar\nUn generador pasa la prueba de frecuencias, pero produce la secuencia 0,1; 0,2; 0,3; … ¿Es aceptable? ¿Qué prueba lo detectaría?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "05 Generación de variables aleatorias",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Uniforme y exponencial\nCon `R = 0,42` genera: (a) una uniforme en [5, 15]; (b) una exponencial con `λ = 2` usando `X = −ln(1 − R)/λ`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Discreta\nLa demanda diaria es 0 (p = 0,2), 1 (p = 0,5) o 2 (p = 0,3). Genera la demanda para `R = 0,15; 0,65; 0,93`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Rechazo\nPara `f(x) = 2x` en [0, 1], usa como candidata la uniforme y `M = 2`. Decide si se aceptan los pares `(R₁, R₂)`: (0,6; 0,4), (0,3; 0,5), (0,9; 0,85). ¿Qué proporción de candidatos se acepta en promedio?\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Composición\nLos tiempos de servicio son exponenciales de media 2 min con probabilidad 0,7 y de media 10 min con probabilidad 0,3. Describe cómo generar un tiempo y genera uno con `R₁ = 0,8` (elige la componente) y `R₂ = 0,5`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "06 Monte Carlo y modelos de aplicación",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● π con puntos\nDe 200 puntos al azar en el cuadrado unitario, 157 cumplen `x² + y² ≤ 1`. Estima π. ¿Cuántos puntos harían falta para reducir el error a la mitad?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Aguja de Buffon\nSe lanzan 100 palillos de longitud igual a la distancia entre las líneas de una hoja rayada, y 64 cruzan una línea. Estima π.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Cola M/M/1\nA un cajero llegan 4 clientes por hora (Poisson) y atiende 6 por hora (exponencial). Calcula `ρ`, `L`, `Lq`, `W` y `Wq`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Simular inventario\nDemanda diaria: 0 (0,2), 1 (0,5), 2 (0,3). Inventario inicial 3 unidades; si al final del día quedan 1 o menos, se piden 3 que llegan al inicio del día siguiente. Simula 5 días con `R = 0,15; 0,62; 0,91; 0,48; 0,77` e indica faltantes.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "**Simulación del sistema.** 90 minutos, 100 puntos. Se permite calculadora y tabla χ².\n\n**S1 (15).** Explica por qué la simulación es una herramienta para responder «¿qué pasa si?» y da un ejemplo de colas. [Ver solución](#solucion-s1)\n\n**S2 (20).** Para m = 64, propone a y c que garanticen periodo completo y justifica cada condición. [Ver solución](#solucion-s2)\n\n**S3 (25).** Con los números 0,12; 0,87; 0,45; 0,33; 0,91; 0,05; 0,67; 0,58; 0,24; 0,79 aplica la prueba de frecuencias con k = 5 y α = 0,05 (χ²(0,05;4) = 9,488). [Ver solución](#solucion-s3)\n\n**S4 (20).** f(x) = 0,5 en [0,1) y 0,5 en [1,2) se puede ver como mezcla de dos uniformes. Describe el método de composición con R1 = 0,7 y R2 = 0,4. [Ver solución](#solucion-s4)\n\n**S5 (20).** Describe cómo estimar π por Monte Carlo y cómo influye el tamaño de muestra. [Ver solución](#solucion-s5)",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md",
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md",
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md",
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md",
+        "Humano/Materias/Simulación de sistemas/Tema 2.md",
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Fundamentos - sistemas, modelos y simulación",
+      "contenido": "### Solución P1\na) dinámico, estocástico, discreto · b) dinámico, estocástico (lluvias) o determinista, continuo · c) estático, estocástico (Monte Carlo) · d) dinámico, determinista, continuo.\n\n### Solución P2\nEntidades: clientes. Atributos: hora de llegada, tipo de corte. Recursos: 2 peluqueros, sillas. Cola: sala de espera. Eventos: llegada, inicio y fin del servicio. Estado: clientes en cola, peluqueros ocupados.\n\n### Solución P3\na) **Sí:** llegadas aleatorias, el sistema no existe aún. b) **No:** basta una fórmula. c) **Sí:** experimentar en la realidad es peligroso (simulador de vuelo).\n\n### Solución P4\nVentajas: probar escenarios sin riesgo; comprimir o expandir el tiempo; estudiar sistemas que no existen. Desventajas: construir y validar el modelo cuesta tiempo y datos; los resultados son estimaciones con error; un modelo mal validado da conclusiones falsas.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Proyecto de simulación - etapas y factores",
+      "contenido": "### Solución P1\n1. Problema y objetivos. 2. Datos y modelo conceptual. 3. Modelo computacional. 4. Verificación. 5. Validación. 6. Diseño de experimentos. 7. Ejecución y análisis. 8. Documentación e implementación.\n\n### Solución P2\na) validación · b) verificación · c) verificación · d) validación (validez aparente).\n\n### Solución P3\n`n = (1,96 · 10 / 2)² = 9,8² = 96,04` → **97 réplicas**. Con ±1: `(19,6)² = 384,16` → **385** (la mitad del error cuadruplica las réplicas).\n\n### Solución P4\nAl inicio no hay colas ni piezas en proceso, así que los tiempos de espera son menores que en régimen normal (estado transitorio). Se corrige descartando un **periodo de calentamiento** (identificado graficando la media móvil) o empezando con un estado inicial típico.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Números pseudoaleatorios y generadores congruenciales",
+      "contenido": "### Solución P1\na) `c = 5` y 16 primos entre sí ✓; 2 divide a `a − 1 = 2` ✓; 16 es múltiplo de 4 pero `a − 1 = 2` no ✗ → **no**.\nb) ✓, ✓, `a − 1 = 4` múltiplo de 4 ✓ → **sí** (periodo 16).\nc) `c = 4` y 64 comparten el factor 2 ✗ → **no**.\n\n### Solución P2\n`7 → 10 → 3 → 14 → 15 → 2 → 11 → 6 → 7`. Periodo **8** (la mitad de 16, como predice P1a).\n`R = 10/16, 3/16, 14/16, 15/16 = 0,625; 0,1875; 0,875; 0,9375`.\n\n### Solución P3\nSemillas válidas (impares, no múltiplos de 5): **21 y 37**. 15 y 125 son múltiplos de 5; 40 es par.\nMultiplicadores: 211 = 200 + 11 ✓; 197 = 200 − 3 ✓; 150 ✗; 413 = 400 + 13 ✓; 389 = 400 − 11 ✓.\n\n### Solución P4\n`a = 5 = 8·1 − 3` ✓, semilla impar ✓.\n`7 → 35 mod 32 = 3 → 15 → 75 mod 32 = 11 → 55 mod 32 = 23 → 115 mod 32 = 19 → 95 mod 32 = 31 → 155 mod 32 = 27 → 135 mod 32 = 7`. Periodo **8 = 32/4** ✓.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 2.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Pruebas estadísticas de números aleatorios",
+      "contenido": "### Solución P1\n`Z₀ = (0,45 − 0,5)·√50 / 0,2887 = −0,05 · 7,071 / 0,2887 ≈ −1,22`. `|−1,22| < 1,96` → **no se rechaza** que la media sea 0,5.\n\n### Solución P2\n`FE = 10`. `χ²₀ = (4 + 4 + 16 + 9 + 1)/10 = 3,4 < 9,488` → **no se rechaza** la uniformidad.\n\n### Solución P3\nSignos (sube +, baja −): + + + − + − + − − → corridas: (+++) (−) (+) (−) (+) (−−) = **C = 6**.\n`μ = 19/3 ≈ 6,33`; `σ² = (160 − 29)/90 ≈ 1,456`, `σ ≈ 1,207`; `Z = (6 − 6,33)/1,207 ≈ −0,28`. `|Z| < 1,96` → **no se rechaza** la independencia.\n\n### Solución P4\nNo es aceptable: los números son uniformes pero **no independientes** (crecen siempre). La detectaría la prueba de **corridas** (una sola corrida ascendente) o la de series.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "05 Generación de variables aleatorias",
+      "contenido": "### Solución P1\na) `5 + 10 · 0,42 = ` **9,2**. b) `−ln(0,58)/2 = 0,5447/2 ≈ ` **0,272**.\n\n### Solución P2\nAcumuladas: 0 → 0,2; 1 → 0,7; 2 → 1,0.\n`R = 0,15` → **0**; `R = 0,65` → **1**; `R = 0,93` → **2**.\n\n### Solución P3\nSe acepta `x = R₁` si `R₂ ≤ f(R₁)/M = R₁`.\n(0,6; 0,4): 0,4 ≤ 0,6 → **acepta** x = 0,6. (0,3; 0,5): 0,5 > 0,3 → **rechaza**. (0,9; 0,85): 0,85 ≤ 0,9 → **acepta** x = 0,9.\nProporción aceptada en promedio: `1/M = ` **50 %**.\n\n### Solución P4\nCon `R₁`: si `R₁ < 0,7`, componente de media 2; si no, de media 10. Luego `X = −media · ln(1 − R₂)`.\n`R₁ = 0,8` → media 10; `X = −10 · ln(0,5) ≈ ` **6,93 min**.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "06 Monte Carlo y modelos de aplicación",
+      "contenido": "### Solución P1\n`π ≈ 4 · 157/200 = ` **3,14**. Para reducir el error a la mitad hacen falta **4 veces** más puntos (800).\n\n### Solución P2\nCon `L = d`: `P = 2/π` → `π ≈ 2 · 100 / 64 = ` **3,125**.\n\n### Solución P3\n`ρ = 4/6 ≈ 0,667`. `L = 0,667/0,333 = ` **2 clientes**. `Lq = 0,444/0,333 ≈ ` **1,33**. `W = 1/(6 − 4) = ` **0,5 h** (30 min). `Wq = 0,667/2 ≈ ` **0,33 h** (20 min).\n\n### Solución P4\n| Día | Inicial | R | Demanda | Final | Faltante | ¿Pide? |\n|---|---|---|---|---|---|---|\n| 1 | 3 | 0,15 | 0 | 3 | 0 | no |\n| 2 | 3 | 0,62 | 1 | 2 | 0 | no |\n| 3 | 2 | 0,91 | 2 | 0 | 0 | sí |\n| 4 | 3 | 0,48 | 1 | 2 | 0 | no |\n| 5 | 2 | 0,77 | 2 | 0 | 0 | sí |\nSin faltantes en estos 5 días; se piden dos veces. Con más réplicas se estimaría la probabilidad de faltante.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "### Solución S1\nPermite experimentar con el modelo sin alterar el sistema real. Ej.: ¿qué pasa con la espera si se abre una segunda caja en un banco?\n\n### Solución S2\nEj. a = 5, c = 3: c y 64 primos entre sí; 2 divide a 4; 64 múltiplo de 4 y 4 también ✓.\n\n### Solución S3\nIntervalos de 0,2: [0,0,2): 0,12; 0,05 → 2. [0,2;0,4): 0,33; 0,24 → 2. [0,4;0,6): 0,45; 0,58 → 2. [0,6;0,8): 0,67; 0,79 → 2. [0,8;1): 0,87; 0,91 → 2. FE = 2; χ² = 0 < 9,488 → no se rechaza.\n\n### Solución S4\np1 = p2 = 0,5. R1 = 0,7 > 0,5 → se elige f2 = U[1,2). Transformada inversa: x = 1 + R2 = 1,4.\n\n### Solución S5\nGenerar pares (x,y) uniformes; contar los que cumplen x²+y² ≤ 1; π ≈ 4·dentro/total. El error disminuye aproximadamente con 1/√n.\n\n**Rúbrica:** planteamiento 30 %, cálculo 50 %, conclusión 20 %.",
+      "fuentes": [
+        "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+        "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md",
+        "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md",
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md",
+        "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md",
+        "Humano/Materias/Simulación de sistemas/Tema 2.md",
+        "Humano/Materias/Simulación de sistemas/Tema 3.md"
+      ]
+    }
+  ]
+}

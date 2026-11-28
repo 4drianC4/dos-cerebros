@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resumen",
+    "productos"
+  ],
+  "properties": {
+    "resumen": {
+      "type": "string"
+    },
+    "productos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tipo",
+          "titulo",
+          "contenido",
+          "fuentes"
+        ],
+        "properties": {
+          "tipo": {
+            "type": "string",
+            "enum": [
+              "simulacro"
+            ]
+          },
+          "titulo": {
+            "type": "string"
+          },
+          "contenido": {
+            "type": "string"
+          },
+          "fuentes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

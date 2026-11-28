@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"738418eff1388555","type":"text","text":"Clases de tipos","x":-360,"y":-340,"width":153,"height":60,"color":"5"},
+		{"id":"1190f74b502d3367","type":"text","text":"Tipos primitivos","x":-111,"y":-425,"width":160,"height":60,"color":"5"},
+		{"id":"0e14a37504c04785","type":"text","text":"Uniones, Registros o invariantes (+)","x":218,"y":-248,"width":250,"height":60,"color":"5"},
+		{"id":"966e4eddf328fb61","type":"text","text":"Propio del lenguaje de programación","x":138,"y":-515,"width":250,"height":60,"color":"5"},
+		{"id":"7655e45ed8b596d1","type":"text","text":"Tipos enumerados","x":135,"y":-619,"width":250,"height":60,"color":"5"},
+		{"id":"a87891a60ad7b7ba","type":"text","text":"Tipos recursivos (T = ...T...)","x":218,"y":80,"width":250,"height":60,"color":"5"},
+		{"id":"a5fffd05046f1f8b","type":"text","text":"Mapeos, tengo un tipo 1 y se transforma a un tipo2 (->) funciones o arrreglos","x":218,"y":-159,"width":250,"height":99,"color":"5"},
+		{"id":"c3699d06a6396d23","type":"text","text":"Tuplas y registros (X) producto cartesiano","x":218,"y":-344,"width":250,"height":60,"color":"5"},
+		{"id":"f6a02ba53fca37d1","type":"text","text":"Tipos Compuestos","x":-156,"y":-139,"width":250,"height":60,"color":"5"},
+		{"id":"eb19a51cb2306e32","type":"text","text":"Conjuntos Potencia","x":216,"y":-18,"width":250,"height":60,"color":"5"},
+		{"id":"75efeafbf2ff92af","type":"text","text":"No confundir con Casting o Correcion","x":480,"y":-139,"width":250,"height":60,"color":"5"},
+		{"id":"b5bc29191c2abc83","type":"text","text":"Cadenas","x":-230,"y":237,"width":250,"height":60,"color":"5"},
+		{"id":"f7abb36f11acbfb6","type":"text","text":"Puede ser compuesto o primitivo dependiendo el lenguaje de programación","x":140,"y":218,"width":250,"height":98,"color":"5"}
+	],
+	"edges":[
+		{"id":"5115978df4b3387a","fromNode":"738418eff1388555","fromSide":"right","toNode":"1190f74b502d3367","toSide":"left"},
+		{"id":"51e97a20f1e9301b","fromNode":"738418eff1388555","fromSide":"right","toNode":"f6a02ba53fca37d1","toSide":"left"},
+		{"id":"8ca6ac7572f692a0","fromNode":"f6a02ba53fca37d1","fromSide":"right","toNode":"c3699d06a6396d23","toSide":"left"},
+		{"id":"da7b4c0b45f358f4","fromNode":"f6a02ba53fca37d1","fromSide":"right","toNode":"0e14a37504c04785","toSide":"left"},
+		{"id":"915a474aa5d6bddd","fromNode":"1190f74b502d3367","fromSide":"right","toNode":"966e4eddf328fb61","toSide":"left"},
+		{"id":"3ab99627f2149592","fromNode":"1190f74b502d3367","fromSide":"right","toNode":"7655e45ed8b596d1","toSide":"left"},
+		{"id":"4c08592028957857","fromNode":"f6a02ba53fca37d1","fromSide":"right","toNode":"a5fffd05046f1f8b","toSide":"left"},
+		{"id":"2859780b8e9cbc79","fromNode":"f6a02ba53fca37d1","fromSide":"right","toNode":"eb19a51cb2306e32","toSide":"left"},
+		{"id":"20a77408979a2047","fromNode":"f6a02ba53fca37d1","fromSide":"right","toNode":"a87891a60ad7b7ba","toSide":"left"},
+		{"id":"d0f97ea3a5a57424","fromNode":"b5bc29191c2abc83","fromSide":"right","toNode":"f7abb36f11acbfb6","toSide":"left"}
+	]
+}

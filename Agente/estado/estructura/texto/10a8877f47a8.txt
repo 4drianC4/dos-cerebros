@@ -1,0 +1,362 @@
+CAP. 4. EXPRESIONES Y
+   SENTENCIAS DE
+     ASIGNACIÓN
+                       UMSS
+
+
+
+
+       UMSS - Ing. Informática - Patricia Elizabeth Romero   1
+  Expresiones
+• Una expresión es una frase de programa que es evaluada para producir un valor.
+
+• Para entender la evaluación de expresiones, es necesario estar familiarizado con:
+
+  • Órdenes de evaluación de operadores y operandos.
+
+  • Reglas de asociatividad y precedencia del lenguaje.
+
+• Expresiones aritméticas, constan de operadores, operandos, paréntesis y llamadas a
+
+ funciones.
+• Un operador puede ser unario, binario o ternario.
+
+• En Scheme y Lisp, todos los operadores son prefijos.
+
+• La mayoría de los operadores unarios son prefijos. En C (y de los lenguajes basados en C)
+
+ los operadores ++ y -- pueden ser prefijos o postfijos.
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero   2
+Cuestiones de diseño de las expresiones aritméticas
+
+• ¿Cuáles son las reglas de precedencia de los operadores?
+
+• ¿Cuáles son las reglas de asociatividad de los operadores?
+
+• ¿Cuál es el orden de evaluación de los operandos?
+
+• ¿Existen restricciones sobre los efectos secundarios de la evaluación de operandos?
+
+• ¿Permite el lenguaje la sobrecarga de operadores definida por el usuario?
+
+• ¿Qué mezcla de tipos se permite en las expresiones?
+
+
+
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero    3
+Orden de evaluación de los operadores
+El valor de una expresión depende, al menos en parte, del orden de evaluación de los
+operadores de la expresión. Considere la siguiente expresión:
+         a+b*c
+Supongamos que las variables a, b y c tienen los valores 3, 4 y 5, respectivamente. Si se
+evalúa de izquierda a derecha (primero la suma y luego la multiplicación), el resultado es 35. Si
+se evalúa de derecha a izquierda, el resultado es 23.
+
+Los matemáticos desarrollaron el concepto de situar los operadores en una jerarquía de
+prioridades de evaluación y basar el orden de evaluación de las expresiones en parte en esta
+jerarquía.
+
+                                  UMSS - Ing. Informática - Patricia Elizabeth Romero           4
+ Precedencias de los operadores aritméticos
+
+Las precedencias de los operadores aritméticos de Ruby y los lenguajes basados en C
+son las siguientes:
+
+
+
+
+ El operador ** es una exponenciación.
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero   5
+ Asociatividad
+Considere la siguiente expresión: a - b + c - d
+Los operadores de suma y resta tienen el mismo nivel de precedencia.
+Cuando una expresión contiene dos operadores adyacentes con el mismo nivel de
+precedencia, las reglas de asociatividad del lenguaje responden a la pregunta de qué
+operador se evalúa primero. Un operador puede tener asociatividad izquierda o
+derecha, lo que significa que cuando hay dos operadores adyacentes con la misma
+precedencia, el operador izquierdo se evalúa primero o el operador derecho se evalúa
+primero, respectivamente.
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero   6
+Asociatividad
+La asociatividad común es de izquierda a derecha. En la expresión Java a - b + c
+el operador de la izquierda se evalúa primero.
+La exponenciación en Fortran y Ruby es asociativa a la derecha, por lo que en la expresión
+    A ** B ** C
+el operador de la derecha se evalúa primero.
+
+
+
+
+  Los programadores pueden alterar las reglas de precedencia y asociatividad colocando paréntesis
+  en las expresiones.
+
+                                     UMSS - Ing. Informática - Patricia Elizabeth Romero        7
+  Tipos de expresiones
+• Literales, es el tipo de expresión más simple, es un valor fijo y manifiesto de algún tipo.
+
+ Ejemplos: “hola”, 3.1416.
+
+• Llamadas a funciones, la llamada a la función típicamente tiene la forma F(PA), donde F
+
+ determina la abstracción de la función y PA el parámetro actual. En Haskell las funciones son
+ tratadas como valores de primera clase, entonces F puede ser cualquier expresión que produce
+ una abstracción de función, por ejemplo:
+
+                (if ... sin else cos) (x)
+
+
+
+                                       UMSS - Ing. Informática - Patricia Elizabeth Romero   8
+Tipos de expresiones
+
+• Un operador puede ser visto como la denotación de una función. La aplicación de un
+
+ operador unario o binario a sus operandos es esencialmente equivalente a la llamada a una
+ función pasando uno a más argumentos:
+
+
+                                 E es equivalente a (E)
+                             E1  E2 es equivalente a (E1;E2)
+
+
+
+
+                               UMSS - Ing. Informática - Patricia Elizabeth Romero       9
+Tipos de expresiones
+
+• Expresiones   condicionales, una expresión condicional esta compuesta de sub-
+ expresiones, donde una es elegida para ser evaluada.
+                                      if x>y then x else y
+
+
+En un lenguaje de programación imperativo:
+                              if x>y then aux:=x else aux:=y
+
+
+
+
+                               UMSS - Ing. Informática - Patricia Elizabeth Romero   10
+  Tipos de expresiones
+• Acceso a constantes y variables
+
+
+
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero   11
+ VARIABLE
+• Una   variable es un objeto que contiene un valor; este valor puede ser
+ modificado e inspeccionado cuando sea necesario.
+
+• Una variable, puede representar algún estado de un objeto en el mundo real,
+
+ por ejemplo: el número de la población actual en Cochabamba, el estado civil de
+ Maria, el salario actual del portero, etc.,
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   12
+MODELO ABSTRACTO DE ALMACENAMIENTO
+• Almacén, es una colección de celdas (o localizaciones) de memoria.
+
+
+• Celda, toda celda tiene un estado actual: libre o asignado.
+
+
+• Cada celda asignada tiene un contenido actual, el cuál es un valor almacenable o
+
+ indefinido.
+
+
+
+• Tiempo de vida de una variable, es el intervalo de tiempo entre la creación y la
+
+ eliminación de esta. Una variable ocupa espacio en el almacén cuando esta viva.
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   13
+  Tipos de variables
+• Simple
+
+
+
+
+• Compuesta
+
+
+
+
+                   UMSS - Ing. Informática - Patricia Elizabeth Romero R.   14
+VARIABLE ARREGLO
+
+• Elrango de los índices de esta variable compuesta, dependiendo del lenguaje de
+ programación, son determinados de las siguientes maneras:
+ • Arreglo estático, el rango de índices es establecido en tiempo de compilación.
+ • Arreglo dinámico, el rango de índices es fijado en tiempo de ejecución, cuando la
+   variable arreglo es creada.
+ • Arreglos flexibles, Un arreglo flexible es aquel cuyo rango de índices no es fijo. Un
+   arreglo flexible cambiará el rango de sus índices cuando un nuevo valor es añadido al
+   arreglo.
+
+
+
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   15
+UMSS - Ing. Informática - Patricia Elizabeth Romero R.   16
+UMSS - Ing. Informática - Patricia Elizabeth Romero R.   17
+• En el lenguaje Java, se tiene la clase Vector que es similar a una variable arreglo, a diferencia que
+
+ un objeto Vector crece automáticamente cuando alcanza la dimensión inicial máxima. Además,
+ proporciona métodos para añadir, eliminar e insertar elementos.
+
+
+
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero R.        18
+  Variables pila
+• Una variable pila (o del montón) es aquella que puede ser creada y eliminada en cualquier
+ momento.
+
+
+
+
+                                  UMSS - Ing. Informática - Patricia Elizabeth Romero R.      19
+Persistencia de variables
+• Una variable persistente es aquella cuyo tiempo de vida se extiende
+ después de la activación de cualquier programa, los archivos estarían
+ considerados como este tipo de variables. Al contrario, una variable
+ transitoria es aquella cuyo tiempo de vida esta limitado por la activación
+ del programa que la creo.
+• Las variables locales y las variables pila, son variables transitorias.
+
+
+
+
+                            UMSS - Ing. Informática - Patricia Elizabeth Romero R.   20
+REFERENCIAS COLGANTES
+
+• Un intento para referirse a una variable cuyo tiempo de vida ha terminado, es llamado
+ referencia colgante, un programa sencillo se presenta a continuación:
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   21
+COMANDOS
+
+Un comando es una frase de programa que será ejecutada para actualizar variables.
+TIPOS DE COMANDOS
+• Asignaciones, tiene la forma: V=E o V:=E
+
+ asignaciones multiples: V1=...=Vn=E
+ asignaciones simultáneas: V1,...,Vn=E1,...,En.
+ Incluso en algunos casos V puede ser una expresión, por ejemplo:
+                                      (if ... then n else m)=7
+
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   22
+TIPOS DE COMANDOS
+
+• Una llamada de procedimiento logra su efecto mediante la aplicación de un procedimiento
+ a sus argumentos.
+                                          P(pa1, pa2...)
+• Comandos secuenciales, puesto que los comandos modifican variables, el orden en el cual
+ los comandos son ejecutados es importante.
+                                                C1; C2
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero R.   23
+  TIPOS DE COMANDOS
+• Comandos colaterales: C1, C2
+
+tanto C1 como C2 son ejecutados, pero no en un orden en particular.
+• Ejemplo:   n:=7, n:=n+1, el efecto neto depende del orden de ejecución. Suponga que n
+ inicialmente contiene 0.
+  • Si n:=7 es ejecutado primero, n contendrá 8.
+  • Si n:=7 es ejecutado segundo, n contendrá ?.
+  • Si n:=7 es ejecutado entre la evaluación de n+1 y la asignación de 7 a n, n contendrá ?.
+
+
+
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero R.   24
+  TIPOS DE COMANDOS
+• Una computación es determinística si es posible predecir anticipadamente, exactamente la
+ secuencia de pasos que deberá seguirse. Sino la computación es no-determinística, los
+ comandos colaterales tienen una computación no-determinística.
+
+• Una computación no-determinística podría tener un efecto neto predecible, aunque la secuencia
+ de pasos por las cuales se obtiene sea impredecible; Tal computación es conocida como:
+ “computación efectivamente no determinística”.
+
+
+
+Muestra un ejemplo de un comando colateral cuya computación es efectivamente no
+determinística.
+
+
+
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero R.   25
+   TIPOS DE COMANDOS
+Un comando condicional tiene un número de comandos de los cuales uno es exactamente
+ejecutado, en su forma más simple:
+
+                                      if E then C1; else C2;
+
+Un comando iterativo contiene un subcomando que es ejecutado repetidamente.
+
+
+
+
+                                 UMSS - Ing. Informática - Patricia Elizabeth Romero R.   26
+EXPRESIONES COMANDO
+
+• En los lenguajes de programación imperativos las evaluaciones de expresiones vienen
+ acompañados del efecto colateral de producir cambios en el almacén.
+Por ejemplo: cin >> a;
+el flujo de datos del teclado produce un valor y éste valor se
+almacena en a.
+
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   27
+Ejemplos
+
+En Perl se puede escribir
+         ($first, $second, $third) = (20, 40, 60);
+
+
+Si los valores de dos variables deben intercambiarse, esto se puede hacer con una sola
+asignación, como con
+         ($first, $second) = ($second, $first);
+Esto intercambia correctamente los valores de $first y $second, sin el uso de una variable
+temporal (al menos una creada y administrada por el programador).
+
+
+
+
+                                  UMSS - Ing. Informática - Patricia Elizabeth Romero R.     28
+Ejemplos
+
+Perl permite destinos condicionales en sentencias de asignación. Por ejemplo, considere
+           ($flag ? $count1 : $count2) = 0;
+que es equivalente a
+if ($flag) {
+    $count1 = 0;
+} else {
+    $count2 = 0;
+}
+
+
+                                   UMSS - Ing. Informática - Patricia Elizabeth Romero R.   29
+

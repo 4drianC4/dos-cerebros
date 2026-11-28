@@ -1,0 +1,11 @@
+Un enlace es una asociación entre el identificador y la entidad
+un ambiente es un conjunto de enlaces  ^WTJmb65h
+
+En ada:
+    Bloque
+        Procedure
+        function
+        begin-end ^gxDmLgaS
+
+un bloque es una frase del programa que delimita su alcance de
+cualquier declaración que pueda contener ^LXv1rdr8

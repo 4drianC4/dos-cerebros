@@ -1,0 +1,22 @@
+# Concepto principal
+Esta estrategia consiste en explorar todo el espacio de posibles soluciones para encontrar la respuesta u óptimo. Es el enfoque más directo y seguro, equivalente a buscar un objeto perdido revisando absolutamente cada centímetro de una habitación.
+# Variantes clave
+## Fuerza Bruta
+Genera y evalúa todas las combinaciones o estados posibles sin discriminar.
+### Ejemplo
+si olvidas la combinación de un candado de 3 dígitos, pruebas metódicamente desde el 000 hasta el 999 uno por uno.
+## Backtracking (vuelta atrás)
+Es una optimización de la fuerza bruta. Construye la solución parcial paso a paso y, si en algún punto determina que el camino actual es inválido o no llevará la solución, "poda" esa rama, retrocede al paso anterior y prueba la siguiente opción.
+### Ejemplo 
+Resolver un Sudoku o laberinto. Si llegas a un callejón sin salida o pones un número inválido, no reinicias todo desde cero; retrocedes hasta la última decisión válida y tomas un camino diferente.
+# El problema de la complejidad
+Dada una lista de N números, saber si existe una subsecuencia que sume exactamente X. 
+Con fuerza bruta pura, tendríamos que generar todas las posibles combinaciones de números que son 2<sup>N</sup> combinaciones, lo cual hace que el tiempo de ejecución se dispare exponencialmente a medida que N crece.
+
+---
+# Pregunta
+Pensando en su funcionamiento y en el alto costo computacional que tiene explorar todas las opciones, ¿en qué escenarios específicos crees que si es útil y recomendable aplicar búsqueda exhaustiva?
+
+<font color="#00b0f0">Es util cuando queremos buscar un dato dentro de una lista totalmente desordenada ya que es la única forma de garantizar si el dato existe (o no) es revisar cada uno de los elementos existentes en la lista.</font>
+
+---

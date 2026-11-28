@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "perfiles": {
+    "estudio": {
+      "activo": true,
+      "materias": {
+        "algoritmos": {
+          "ruta": "Humano/Materias/Algoritmos",
+          "nombre": "Algoritmos Avanzados",
+          "prefijo": "Algoritmos"
+        },
+        "automatas": {
+          "ruta": "Humano/Materias/Automatas",
+          "nombre": "Autómatas y Lenguajes Formales",
+          "prefijo": "Autómatas"
+        },
+        "estructura": {
+          "ruta": "Humano/Materias/EstructuraYSemantica22025",
+          "nombre": "Estructura y Semántica 2/2025",
+          "prefijo": "Estructura 2-2025"
+        },
+        "estructura-1-2025": {
+          "ruta": "Humano/Materias/Estructura y Semantica",
+          "nombre": "Estructura y Semántica 1/2025",
+          "prefijo": "Estructura 1-2025"
+        },
+        "auditoria": {
+          "ruta": "Humano/Materias/Apuntes Evaluación y Auditoría",
+          "nombre": "Evaluación y Auditoría de Sistemas",
+          "prefijo": "Auditoría"
+        },
+        "bi-bigdata": {
+          "ruta": "Humano/Materias/Business Intelligence y Big Data",
+          "nombre": "Business Intelligence y Big Data",
+          "prefijo": "BI y Big Data"
+        },
+        "ia2": {
+          "ruta": "Humano/Materias/Inteligencia Artificial 2",
+          "nombre": "Inteligencia Artificial 2",
+          "prefijo": "IA 2"
+        },
+        "ihc": {
+          "ruta": "Humano/Materias/Interacción Humano Computador",
+          "nombre": "Interacción Humano Computador",
+          "prefijo": "IHC"
+        },
+        "npl": {
+          "ruta": "Humano/Materias/NPL",
+          "nombre": "Procesamiento de Lenguaje Natural",
+          "prefijo": "PLN"
+        },
+        "robotica": {
+          "ruta": "Humano/Materias/Robótica",
+          "nombre": "Robótica",
+          "prefijo": "Robótica"
+        },
+        "simulacion": {
+          "ruta": "Humano/Materias/Simulación de sistemas",
+          "nombre": "Simulación de Sistemas",
+          "prefijo": "Simulación"
+        },
+        "taller-grado-1": {
+          "ruta": "Humano/Materias/Taller de Grado 1",
+          "nombre": "Taller de Grado 1",
+          "prefijo": "Taller de Grado 1"
+        },
+        "taller-grado-2": {
+          "ruta": "Humano/Materias/Taller de Grado 2",
+          "nombre": "Taller de Grado 2",
+          "prefijo": "Taller de Grado 2"
+        }
+      },
+      "salida": "Humano/Estudio",
+      "raiz_materias": "Humano/Materias"
+    },
+    "trabajo": {
+      "activo": false,
+      "raiz": "Trabajo",
+      "salida": "Humano/Trabajo",
+      "nota": "Definir un cliente por contexto y entregables propios antes de activar. No reutilizar exámenes ni mezclar clientes."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{DC} ^x1h54RbP
+
+for (int i = 1; i < n; n++){
+    m = i*m
+} ^uuYxGwWP
+
+comando ^WTG5Q4rm
+
+expresion ^D84vCczJ
+
+D; begin C; end; ^QyQatRjV
+
+if m>n then begin var aux:integer; aux:=m; m:=n; n:=aux; end; ^DckFC4Xt
+
+D ^t9fXAG6I
+
+c1 ^7YiHxlL3
+
+c2 ^OsK6n06x
+
+bloque comando ^sZq2do7b

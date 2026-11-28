@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:20:19.516889+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo desde la única nota de la materia. Ejemplos numéricos y TF-IDF marcados como propuesta de IA. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/npl/Apuntes/curso-integrado.md",
+    "Humano/Estudio/npl/Observaciones/curso-integrado.md",
+    "Humano/Estudio/npl/Practicas/curso-integrado.md",
+    "Humano/Estudio/npl/Simulacros/curso-integrado.md",
+    "Humano/Estudio/npl/Soluciones/curso-integrado.md"
+  ]
+}

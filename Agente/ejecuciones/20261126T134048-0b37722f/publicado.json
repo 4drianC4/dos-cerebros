@@ -1,0 +1,29 @@
+{
+  "fecha_utc": "2026-11-26T13:40:48.901605+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema (4 temas); simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "archivos": [
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 03 Valores y tipos.md",
+    "Humano/Estudio/estructura-1-2025/Apuntes/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - 03 Valores y tipos - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - 03 Valores y tipos - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Simulacros/Estructura 1-2025 - Simulacro.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - 01 Lenguajes, traductores y paradigmas - Soluciones.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - 02 Criterios de evaluación de lenguajes - Soluciones.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - 03 Valores y tipos - Soluciones.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - 04 Ámbito, declaraciones y expresiones - Soluciones.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - Observaciones.md",
+    "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - Práctica.md",
+    "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - Soluciones.md"
+  ]
+}

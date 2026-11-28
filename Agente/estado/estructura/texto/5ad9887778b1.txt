@@ -1,0 +1,28 @@
+ultimo_elemento(E, [E]).
+ultimo_elemento(E, [_|T]):- ultimo_elemento(E,T).) ^iNFRXkLW
+
+primer_elemento(E,[E|_]). ^LEL08t9U
+
+nsimo_elemento(0, E, [E|_]).
+nsimo_elemento(N, E, [_|T]):-
+    N>0,
+    N1 is N - 1,
+    nsimo_elemento(N1, E, T). ^m4wr2wpx
+
+longitud([], 0).
+longitud([_|T], N) :-
+    longitud(T, M),
+    N is M + 1. ^JbJLlGMv
+
+suma([], 0).
+suma([X|T], S) :-
+    suma(T, R),
+    S is X + R. ^FDLfUT8F
+
+S=Y (λf. λn. IF (ISZERO n) 0 (ADD n (f (PRED n)))) ^nnzwrUqb
+
+S 2=(YF) 2→(F (YF)) 2 ^thjOplAO
+
+Esto da: ^O1EfT8L1
+
+F(YF) 2=IF(ISZERO 2) 0 (ADD 2 ((YF)(PRED 2))) ^GmDBl8aW

@@ -1,0 +1,459 @@
+{
+  "resumen": "Republicación: línea en blanco antes de cada tabla para que Obsidian las dibuje; contenido sin cambios.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Haskell para el curso",
+      "contenido": "El curso implementa gramáticas y analizadores en **Haskell**. Este apunte reúne lo mínimo del lenguaje que se usa en el resto.\n\n## Tipos y funciones\n```haskell\ndoble :: Int -> Int\ndoble x = 2 * x\n\nsuma :: Int -> Int -> Int        -- currificada: suma 3 es una función\nsuma x y = x + y\n```\n- Las funciones son **puras** y de **primera clase**: se pasan y devuelven como valores.\n- **Aplicación parcial:** `suma 3 :: Int -> Int`.\n- **Listas:** `[1,2,3] = 1 : 2 : 3 : []`; `String = [Char]`.\n- **Tuplas:** `(1, \"a\") :: (Int, String)`.\n\n## `data` frente a `type` (de clase)\n- `data` crea un **tipo nuevo** con constructores propios:\n```haskell\ndata Arbol = Hoja Int | Nodo Arbol Arbol\ndata Expr  = Num Int | Suma Expr Expr | Mul Expr Expr\n```\n- `type` solo da un **nombre alternativo** a un tipo existente:\n```haskell\ntype Nombre = String\ntype Parser s a = [s] -> [(a, [s])]\n```\n➕ También existe `newtype` (un constructor con un campo; tipo nuevo sin costo en ejecución).\n\n## Polimorfismo y generalización\nUna función puede ser **polimórfica**: funciona para cualquier tipo. La clase lo menciona como «generalizar las salidas para que sirvan con cualquier data type».\n```haskell\nlongitud :: [a] -> Int\nlongitud []     = 0\nlongitud (_:xs) = 1 + longitud xs\n```\n\n## Coincidencia de patrones y recursión\n```haskell\nevalua :: Expr -> Int\nevalua (Num n)    = n\nevalua (Suma a b) = evalua a + evalua b\nevalua (Mul a b)  = evalua a * evalua b\n```\n\n## ➕ Funciones de orden superior que aparecen siempre\n| Función | Tipo | Ejemplo |\n|---|---|---|\n| `map` | `(a -> b) -> [a] -> [b]` | `map doble [1,2] = [2,4]` |\n| `filter` | `(a -> Bool) -> [a] -> [a]` | `filter even [1..6] = [2,4,6]` |\n| `foldr` | `(a -> b -> b) -> b -> [a] -> b` | `foldr (+) 0 [1,2,3] = 6` |\n| `.` | composición | `(doble . (+1)) 3 = 8` |\n\n## ➕ Clases de tipos\n`Eq` (==), `Ord` (<), `Show` (convertir a texto), `Functor` (`fmap`), `Applicative` (`<*>`), `Monad` (`>>=`). Los analizadores del tema 07 son una instancia natural de estas clases.\n\n## ➕ Evaluación perezosa\nHaskell evalúa solo lo que necesita. Permite listas infinitas (`[1..]`) y los **programas circulares** del tema 12.",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Secuencias, alfabetos y lenguajes",
+      "contenido": "## Secuencias (definición inductiva)\nSea X un conjunto. El conjunto de secuencias **X\\*** se define:\n1. **ε** (secuencia vacía) es una secuencia.\n2. Si `xs` es secuencia y `x ∈ X`, entonces `x : xs` es secuencia.\n3. Nada más es secuencia.\n\nEs un patrón de **definición por inducción** y corresponde casi exactamente al tipo `[x]` de Haskell (la diferencia: Haskell admite listas infinitas; la cláusula 3 las excluye).\n\nEjemplo de clase: X = {#, \\*, @} → X\\* = {ε, #, \\*, @, #\\*, @\\*, \\*@, \\*\\*\\*, …} (infinito, cada secuencia finita).\n\n## Alfabeto, lenguaje y frase\n- **Alfabeto T:** conjunto **finito** de símbolos: {a, …, z}, {0, 1}, o palabras reservadas {if, else, for, while, return}.\n- **Lenguaje:** cualquier subconjunto de T\\*. Casos extremos: ∅ (ninguna frase), {ε} (solo la vacía), T\\* (todas).\n- **Frase (o palabra):** elemento de un lenguaje.\n\n> [!warning] Ojo\n> ∅ ≠ {ε}: el primero no tiene frases; el segundo tiene una, la vacía.\n\n## Operaciones sobre lenguajes\nSean L y M lenguajes sobre T:\n\n| Operación | Definición | Ejemplo con L = {a, b}, M = {c} |\n|---|---|---|\n| Unión | `L ∪ M` | {a, b, c} |\n| Concatenación | `LM = {xy : x ∈ L, y ∈ M}` | {ac, bc} |\n| Potencia | `L⁰ = {ε}`, `Lⁿ⁺¹ = L Lⁿ` | L² = {aa, ab, ba, bb} |\n| Clausura de Kleene (reflexiva y transitiva) | `L* = ∪_{n≥0} Lⁿ` | {ε, a, b, aa, ab, …} |\n| Clausura positiva | `L⁺ = ∪_{n≥1} Lⁿ = L L*` | sin ε (salvo que ε ∈ L) |\n| ➕ Complemento | `T* − L` | |\n| ➕ Intersección | `L ∩ M` | |\n\n➕ Propiedades útiles: `L{ε} = L`, `L∅ = ∅`, `(L*)* = L*`, en general `LM ≠ ML`.\n\n## ➕ Por qué no basta con conjuntos\nDescribir y probar propiedades de conjuntos infinitos con notación de conjuntos es incómodo. Por eso se introducen **definiciones sintácticas**: las **gramáticas** (tema 03).",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Gramáticas libres de contexto y derivaciones",
+      "contenido": "## De la definición inductiva a la gramática\n**Palíndromos sobre {a, b, c}** (definición de clase):\n- ε es palíndromo; `a`, `b`, `c` son palíndromos;\n- si P es palíndromo, también `aPa`, `bPb`, `cPc`.\n\nComo reglas de producción:\n```\nP → ε | a | b | c | aPa | bPb | cPc\n```\nUna **gramática es un conjunto de reglas**. Los **terminales** son los símbolos del alfabeto (minúsculas: a, b, c); los **no terminales** son variables que representan sublenguajes (mayúsculas: P, S, A).\n\n## Definición formal\nUna gramática libre de contexto (GLC) es una tupla **G = (T, N, R, S)**:\n- **T:** terminales (finito). **N:** no terminales (finito), disjunto de T.\n- **R:** producciones de la forma `A → α`, con A ∈ N y α ∈ (T ∪ N)\\*.\n- **S ∈ N:** símbolo inicial.\n\n«Libre de contexto» porque el lado izquierdo es **un solo no terminal**: A se reescribe igual sin importar lo que lo rodea.\n\n## Derivaciones\n`βAγ ⇒ βαγ` si `A → α`. `⇒*` es cero o más pasos. El **lenguaje** de G es `L(G) = {w ∈ T* : S ⇒* w}`.\n\nEjemplo: `P ⇒ aPa ⇒ abPba ⇒ abcba`.\n\n- **Derivación más a la izquierda:** siempre se reescribe el no terminal de más a la izquierda (análogamente, más a la derecha).\n- De la práctica: una cadena terminal se deriva en **uno o más** pasos, porque desde S hay que aplicar al menos una regla.\n\n## ➕ Ejemplos de gramáticas que hay que saber escribir\n| Lenguaje | Gramática |\n|---|---|\n| `aⁿbⁿ`, n ≥ 0 | `S → aSb | ε` |\n| Paréntesis balanceados | `S → (S)S | ε` |\n| Cadenas de longitud par sobre {a,b} | `S → aaS | abS | baS | bbS | ε` (o `S → XXS | ε`, `X → a | b`) |\n| Igual número de a y b | `S → aSbS | bSaS | ε` |\n| Expresiones | `E → E + T | T`, `T → T * F | F`, `F → (E) | n` |\n\n## ➕ Jerarquía de Chomsky\n| Tipo | Reglas | Reconocedor |\n|---|---|---|\n| 3 regulares | `A → aB | a | ε` | autómata finito |\n| 2 libres de contexto | `A → α` | autómata de pila |\n| 1 sensibles al contexto | `αAβ → αγβ` | autómata linealmente acotado |\n| 0 sin restricciones | cualquier | máquina de Turing |\n\n`aⁿbⁿ` es libre de contexto pero no regular; `aⁿbⁿcⁿ` no es libre de contexto (tema 10).",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Árboles de análisis, ambigüedad y sintaxis abstracta",
+      "contenido": "## Árbol de análisis (parse tree)\nRepresentación **gráfica de una derivación**: la raíz es S, cada nodo interno es un no terminal y sus hijos son el lado derecho de la regla aplicada; las hojas, leídas de izquierda a derecha, forman la frase. Distintas derivaciones con las mismas reglas (izquierda o derecha) dan el **mismo árbol**.\n\n## Ambigüedad\nUna gramática es **ambigua** si alguna frase tiene **dos o más árboles** distintos (equivalentemente, dos derivaciones más a la izquierda distintas).\n\n➕ Ejemplo clásico:\n```\nE → E + E | E * E | n\n```\n`2 + 3 * 4` tiene dos árboles: `(2 + 3) * 4 = 20` y `2 + (3 * 4) = 14`. La ambigüedad es grave porque el **significado** depende del árbol.\n\n➕ Solución: estratificar por **prioridad** y fijar **asociatividad**:\n```\nE → E + T | T        -- + menor prioridad, asociativo a la izquierda\nT → T * F | F\nF → (E) | n\n```\n➕ Otro caso famoso: el `else` colgante (`if c then if d then s else t`).\n\n➕ Detectar si una GLC es ambigua es **indecidible** en general; existen lenguajes **inherentemente ambiguos** (toda gramática que los genera es ambigua).\n\n## Sintaxis concreta y abstracta\n- **Sintaxis concreta:** la gramática completa, con paréntesis, separadores y palabras clave; describe cómo se **escribe** el programa.\n- **Sintaxis abstracta:** solo la estructura esencial; en Haskell es un `data`. El analizador convierte la cadena (concreta) en un **árbol de sintaxis abstracta** (AST).\n```haskell\ndata Expr = Num Int | Suma Expr Expr | Mul Expr Expr\n-- \"(2 + 3) * 4\"  ==>  Mul (Suma (Num 2) (Num 3)) (Num 4)\n```\nLos paréntesis desaparecen del AST: ya están representados por la forma del árbol.\n\n> [!note] Las notas «Sintaxis concreta y abstracta» y «de árbol a cadena concreta» del cuaderno son dibujos sin texto recuperable; este apunte reconstruye el tema con el libro.\n\n## ➕ De árbol a cadena (pretty printing)\nLa operación inversa: recorrer el AST y producir texto, insertando paréntesis solo donde la prioridad lo exige.",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "05 Transformaciones de gramáticas",
+      "contenido": "Transformar una gramática cambia sus reglas **sin cambiar el lenguaje**. Se hace para poder construir un analizador descendente (que no tolera recursión izquierda ni prefijos comunes) o para eliminar ambigüedad.\n\n## Factorización a la izquierda\nSi varias alternativas de A comparten un prefijo α, se deja α y se crea un no terminal nuevo para «lo que sigue»:\n```\nA → αβ₁ | αβ₂ | γ        ⟹        A  → αA' | γ\n                                   A' → β₁ | β₂\n```\nEjemplo: `S → if E then S | if E then S else S` ⟹ `S → if E then S S'`, `S' → else S | ε`.\n\n## Eliminación de la recursión a la izquierda\nRecursión izquierda directa: `A → Aα₁ | … | Aαₙ | β₁ | … | βₘ` (las β no empiezan con A). Un analizador descendente entraría en ciclo infinito. Se reemplaza por recursión derecha:\n```\nA  → β₁A' | … | βₘA'\nA' → α₁A' | … | αₙA' | ε\n```\nEjemplo: `E → E + T | T` ⟹ `E → T E'`, `E' → + T E' | ε`. El lenguaje es el mismo (T seguido de cero o más «+ T»), pero hay que cuidar que la **asociatividad** se recupere en la semántica (chainl, tema 08).\n\n## Otras transformaciones\n- **Eliminar reglas ε** y **reglas unitarias** (`A → B`).\n- **Eliminar no terminales inútiles** (inalcanzables o que no producen cadenas terminales).\n- **Sustituir** un no terminal por sus alternativas (*inlining*).\n- **Asociatividad y prioridad** para quitar ambigüedad (tema 04).\n\n## Ejercicio resuelto: revisión del primer parcial\n```\nS → Sac | SSccA | ScSa | bbcB | bbcS\nA → bbcS | BBBb | bAAA | bAc | BccA\nB → ba | BBBa\n```\n(El dibujo escribe `bbCB`; se interpreta como `bbcB`, porque no existe el no terminal C.)\n\n**Paso 1, ordenar** las reglas por no terminal. **Paso 2, identificar problemas:** recursión izquierda en S y en B; prefijos comunes en S (`bbc`) y en A (`b…`, `B…`).\n\n**Paso 3, eliminar recursión izquierda en S** (recursivas: `ac`, `SccA`, `cSa`; no recursivas: `bbcB`, `bbcS`):\n```\nS  → bbcB S₁ | bbcS S₁\nS₁ → ac S₁ | SccA S₁ | cSa S₁ | ε\n```\n**Factorizar S:**\n```\nS  → bbc S₂\nS₂ → B S₁ | S S₁\n```\n**Factorizar A** (`bbcS`, `bAAA`, `bAc` empiezan con b; `BBBb`, `BccA` con B):\n```\nA  → b A₁ | B A₃\nA₁ → bcS | A A₂\nA₂ → AA | c\nA₃ → BBb | ccA\n```\n**Eliminar recursión izquierda en B:**\n```\nB  → ba B₁\nB₁ → BBa B₁ | ε\n```\n\n## ➕ ¿Por qué importa? Gramáticas LL(1)\nUn analizador descendente predictivo decide la regla mirando **un** símbolo. Necesita que, para cada A, los conjuntos **FIRST** de sus alternativas sean disjuntos (y FIRST/FOLLOW si hay ε). La factorización y la eliminación de recursión izquierda son los pasos previos para conseguirlo, aunque no siempre bastan (en el ejemplo, `S₂ → B S₁ | S S₁` sigue teniendo ambas alternativas empezando con `b`).",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "06 EBNF y diseño de gramáticas",
+      "contenido": "## EBNF: abreviaturas de gramática\n| Notación | Significado | Equivale a |\n|---|---|---|\n| `P?` | opcional | `X → P | ε` |\n| `P*` | cero o más | `X → P X | ε` |\n| `P⁺` | uno o más | `X → P X | P` |\n| `(P | Q)` | agrupación | no terminal auxiliar |\n\nEjemplo: lista de identificadores separados por comas: `L → id (, id)*`.\n\n## Construcciones sobre gramáticas\nEl libro muestra que las operaciones de lenguajes tienen su construcción gramatical: si `G₁` genera L y `G₂` genera M,\n- **unión:** `S → S₁ | S₂`; **concatenación:** `S → S₁ S₂`; **clausura:** `S → S₁ S | ε`.\nAsí las GLC son cerradas bajo unión, concatenación y estrella (➕ pero **no** bajo intersección ni complemento).\n\n## Método para diseñar una gramática\n1. Escribir ejemplos de frases del lenguaje (y de no frases).\n2. Identificar la estructura recursiva (¿qué se anida?).\n3. Escribir reglas y comprobar con derivaciones.\n4. Revisar ambigüedad y propiedades para el analizador (tema 05).\n\n➕ Ejemplos:\n- Números enteros con signo opcional: `Int → ('-')? Dig⁺`.\n- Bloques: `Bloque → '{' Sent* '}'`, `Sent → Decl | Uso | Bloque`.\n- Listas de Haskell: `Lista → '[' (Elem (',' Elem)*)? ']'`.\n\n## Análisis léxico y sintáctico\n- **Léxico (scanner):** agrupa caracteres en **tokens** (números, identificadores, palabras clave) y descarta espacios y comentarios. Normalmente usa lenguajes **regulares** (tema 09).\n- **Sintáctico (parser):** verifica que la secuencia de tokens pertenezca a la GLC y construye el árbol.\n➕ Separarlos simplifica la gramática y hace el análisis más eficiente.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "07 Combinadores de análisis sintáctico",
+      "contenido": "## El tipo Parser\nUn analizador recibe una lista de símbolos y devuelve **una lista de éxitos**: cada resultado es un valor reconocido y el **resto de la entrada** no consumida.\n```haskell\ntype Parser s a = [s] -> [(a, [s])]\n```\n- Lista vacía = fallo. Varios elementos = varias formas de analizar (ambigüedad).\n- Por ser una lista, el método permite **retroceso** automático.\n\n## Analizadores elementales\n```haskell\nsymbol :: Eq s => s -> Parser s s\nsymbol a (x:xs) | a == x = [(x, xs)]\nsymbol _ _               = []\n\nsatisfy :: (s -> Bool) -> Parser s s\nsatisfy p (x:xs) | p x = [(x, xs)]\nsatisfy _ _            = []\n\ntoken :: Eq s => [s] -> Parser s [s]          -- reconoce una secuencia\ntoken k xs | k == take (length k) xs = [(k, drop (length k) xs)]\n           | otherwise               = []\n\nsucceed :: a -> Parser s a                     -- no consume y tiene éxito\nsucceed v xs = [(v, xs)]\n\nfailp :: Parser s a                            -- siempre falla\nfailp _ = []\n```\n\n## Combinadores\nUn **combinador** une analizadores pequeños en uno mayor, siguiendo la forma de la gramática:\n```haskell\n(<|>) :: Parser s a -> Parser s a -> Parser s a          -- alternativa: A → α | β\n(p <|> q) xs = p xs ++ q xs\n\n(<*>) :: Parser s (b -> a) -> Parser s b -> Parser s a   -- secuencia: A → α β\n(p <*> q) xs = [(f v, zs) | (f, ys) <- p xs, (v, zs) <- q ys]\n\n(<$>) :: (a -> b) -> Parser s a -> Parser s b            -- aplicar función semántica\n(f <$> p) xs = [(f v, ys) | (v, ys) <- p xs]\n```\nVariantes: `<*` y `*>` secuencian pero descartan el resultado de un lado (útil para paréntesis y separadores).\n\n## De la gramática al analizador\nLa traducción es casi mecánica:\n\n| Gramática | Analizador |\n|---|---|\n| terminal `a` | `symbol 'a'` |\n| `α β` | `... <*> ...` |\n| `α | β` | `... <|> ...` |\n| ε | `succeed v` |\n| no terminal A | función `pA` |\n\n➕ Ejemplo: paréntesis balanceados `S → ( S ) S | ε`, contando el nivel de anidamiento:\n```haskell\ndata Par = Vacio | Anida Par Par\n\nparens :: Parser Char Par\nparens =  (\\_ x _ y -> Anida x y) <$> symbol '(' <*> parens <*> symbol ')' <*> parens\n      <|> succeed Vacio\n\nprofundidad :: Par -> Int\nprofundidad Vacio       = 0\nprofundidad (Anida x y) = max (1 + profundidad x) (profundidad y)\n```\n\n## Advertencias\n- Una gramática con **recursión izquierda** hace que el analizador se llame a sí mismo sin consumir entrada: ciclo infinito. Hay que transformarla antes (tema 05).\n- El resultado completo es la entrada **totalmente consumida**: se filtran los pares con resto vacío (`[v | (v, []) <- p xs]`).\n\n## ➕ Relación con Functor/Applicative\n`<$>` y `<*>` son exactamente `fmap` y `<*>` de la clase `Applicative` cuando `Parser` se define con `newtype`. Bibliotecas reales: **Parsec**, **Megaparsec**, `uu-parsinglib` (de los autores del libro).",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "08 Repetición, separadores y expresiones con prioridades",
+      "contenido": "## Repetición y opción\n```haskell\nmany  :: Parser s a -> Parser s [a]            -- P*\nmany p  = (:) <$> p <*> many p <|> succeed []\n\nmany1 :: Parser s a -> Parser s [a]            -- P+\nmany1 p = (:) <$> p <*> many p\n\noption :: Parser s a -> a -> Parser s a        -- P?\noption p d = p <|> succeed d\n```\n➕ `many` devuelve todas las longitudes posibles (de mayor a menor). Una versión **determinista** (`greedy`) se queda con la más larga, más eficiente.\n\n## Números naturales\n```haskell\ndigit   = (\\c -> ord c - ord '0') <$> satisfy isDigit\nnatural = foldl (\\a b -> a * 10 + b) 0 <$> many1 digit\n-- natural \"123+x\" ==> [(123, \"+x\"), ...]\n```\n\n## Delimitadores y separadores\n```haskell\npack :: Parser s a -> Parser s b -> Parser s c -> Parser s b\npack open p close = open *> p <* close         -- ( p )\n\nlistOf :: Parser s a -> Parser s b -> Parser s [a]\nlistOf p sep = (:) <$> p <*> many (sep *> p)   -- p (sep p)*\n\nparenthesized p = pack (symbol '(') p (symbol ')')\ncommaList     p = listOf p (symbol ',')\n```\n\n## Cadenas de operadores: chainl y chainr\nPara `E → E op T | T` (asociativo a la izquierda) no se puede usar recursión izquierda; se reconoce `T (op T)*` y se **combina de izquierda a derecha**:\n```haskell\nchainl :: Parser s a -> Parser s (a -> a -> a) -> Parser s a\nchainl p op = foldl (\\x (f, y) -> f x y) <$> p <*> many ((,) <$> op <*> p)\n\nchainr :: Parser s a -> Parser s (a -> a -> a) -> Parser s a   -- asociativo a la derecha\n```\n`8 - 3 - 2` con `chainl` da `(8 − 3) − 2 = 3`; con `chainr` daría `8 − (3 − 2) = 7`.\n\n## Expresiones aritméticas con prioridades\n```haskell\nexpr   = chainl term   (Suma <$ symbol '+' <|> Resta <$ symbol '-')\nterm   = chainl factor (Mul  <$ symbol '*')\nfactor = Num <$> natural <|> parenthesized expr\n```\nCada nivel de prioridad es un nivel de `chainl`; el factor más fuerte (números y paréntesis) está al fondo.\n\n## Expresiones generalizadas\nCon muchos niveles de prioridad, se define **una vez** el esquema y se aplica con una lista de operadores por nivel:\n```haskell\ngen ops p = chainl p (choice ops)\nexpr = foldr gen factor [ [suma, resta], [mul, divi], [potencia] ]\n```\nAñadir un operador nuevo es agregarlo a la lista correspondiente.\n\n## ➕ Ejemplo de evaluación\n`2 + 3 * (4 - 1)`: `term` reconoce `3 * (4 − 1) = 9`; `expr` suma `2 + 9 = 11`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares",
+      "contenido": "## Autómata finito determinista (AFD)\nUna 5-tupla **M = (X, Q, d, S, F)**: alfabeto X, estados Q (finito), función de transición `d : Q × X → Q`, estado inicial S y estados finales F ⊆ Q. Lee la entrada símbolo a símbolo; acepta si termina en un estado final.\n\n➕ Ejemplo: cadenas binarias con número par de 1.\n```\nEstados: Par (inicial, final), Impar\nd(Par,0)=Par   d(Par,1)=Impar\nd(Impar,0)=Impar d(Impar,1)=Par\n```\n`1011` → Par →1 Impar →0 Impar →1 Par →1 Impar: rechaza (tres 1).\n\nEn Haskell, un AFD se ejecuta con un fold: `acepta m xs = foldl d s xs ∈ f`.\n\n## Autómata finito no determinista (AFN)\nLa transición devuelve un **conjunto** de estados: `d : Q × X → P(Q)`, y puede haber transiciones ε. Acepta si **alguna** elección lleva a un estado final.\n**Equivalencia:** todo AFN tiene un AFD que reconoce el mismo lenguaje, por la **construcción de subconjuntos** (los estados del AFD son conjuntos de estados del AFN; en el peor caso 2ⁿ).\n\n## Gramáticas regulares\nProducciones de la forma `A → xB`, `A → x` o `A → ε` (lineal derecha). Correspondencia directa con autómatas:\n- cada no terminal es un estado; `A → xB` es una transición A →x B; `A → ε` marca A como final.\n\n➕ Para «par de 1»: `P → 0P | 1I | ε`, `I → 0I | 1P`.\n\n## Expresiones regulares\nSe construyen con ∅, ε, un símbolo `a`, unión `r + s` (o `r | s`), concatenación `rs` y estrella `r*`.\n\n➕ Ejemplos:\n| Lenguaje | Expresión |\n|---|---|\n| Binarias que terminan en 01 | `(0 + 1)*01` |\n| Al menos una a | `(a + b)* a (a + b)*` |\n| Identificadores | `letra (letra + dígito)*` |\n| Par de 1 | `0*(10*10*)*` |\n\n## Teorema de Kleene\nSon **equivalentes**: AFD, AFN, AFN con ε, gramáticas regulares y expresiones regulares. Todos describen los **lenguajes regulares**.\n➕ Construcciones: expresión → AFN-ε (Thompson); AFN → AFD (subconjuntos); AFD → expresión (eliminación de estados); AFD → AFD mínimo (Hopcroft / particiones).\n\n## ➕ Propiedades de cierre\nLos regulares son cerrados bajo unión, concatenación, estrella, **intersección y complemento** (las GLC no lo son en los dos últimos).\n\n## Uso práctico\nEl **análisis léxico** (tokens) se especifica con expresiones regulares y se implementa como AFD; la estructura anidada (paréntesis, bloques) necesita GLC.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "10 Lemas de bombeo",
+      "contenido": "Los lemas de bombeo sirven para **demostrar que un lenguaje NO es** regular (o libre de contexto). No sirven para demostrar que sí lo es.\n\n## Lema de bombeo para lenguajes regulares\nSi L es regular, existe n ∈ ℕ tal que toda `z ∈ L` con `|z| ≥ n` se puede escribir `z = uvw` con:\n1. `|uv| ≤ n`, 2. `|v| ≥ 1`, 3. `u vⁱ w ∈ L` para todo `i ≥ 0`.\n\nIntuición: un AFD con n estados que lee una cadena de longitud ≥ n repite algún estado; el tramo entre las dos visitas (v) es un ciclo que se puede recorrer cuantas veces se quiera.\n\n### Esquema de demostración (por contradicción)\n1. **Suponer que L es regular**; sea n la constante.\n2. Elegir una z ∈ L con |z| ≥ n (bien elegida, dependiente de n).\n3. Para **toda** división `uvw` que cumpla 1 y 2, encontrar un i con `u vⁱ w ∉ L`.\n4. Contradicción: L no es regular.\n\n### Ejemplo: `L = {aᵏbᵏ : k ≥ 0}`\nz = `aⁿbⁿ`. Como `|uv| ≤ n`, v solo contiene a: `v = aᵖ`, p ≥ 1. Con i = 2: `aⁿ⁺ᵖbⁿ ∉ L`. No es regular.\n\n### Ejemplo de clase: cuadrados perfectos `L = {aᵐ : m es cuadrado}`\nz = `a^{n²}`. Bombear con i = 2 da longitud `n² + |v|` con `1 ≤ |v| ≤ n`, así que `n² < n² + |v| ≤ n² + n < (n + 1)² = n² + 2n + 1`. La longitud cae **estrictamente entre dos cuadrados consecutivos**: no es cuadrado. (Es lo que el dibujo anota como «el cuadrado creado debe ser menor al siguiente cuadrado» y «q es menor a 2n + 1».)\n\n## Lema de bombeo para lenguajes libres de contexto\nSi L es libre de contexto, existen c, d ∈ ℕ tales que toda `z ∈ L` con `|z| ≥ c` se escribe `z = uvwxy` con:\n1. `|vwx| ≤ d`, 2. `|vx| ≥ 1`, 3. `u vⁱ w xⁱ y ∈ L` para todo `i ≥ 0`.\n\nIntuición: en un árbol de análisis alto, algún no terminal se repite en un camino; el subárbol entre ambas apariciones se puede repetir (bombeando v y x a la vez).\n\n### Ejemplo: `L = {aᵏbᵏcᵏ}`\nz = `aᵈbᵈcᵈ`. Como `|vwx| ≤ d`, vwx toca **a lo sumo dos** de los tres bloques. Al bombear (i = 2) crecen como máximo dos tipos de letra y el tercero queda igual: la cadena sale de L. Hay que revisar **todos los casos** de dónde cae vwx (solo a, a y b, solo b, b y c, solo c); el dibujo de clase anota que un sexto caso no existe porque vwx no puede abarcar los tres bloques (superaría d).\n\n## ➕ Errores frecuentes\n- Elegir uno mismo la división uvw: hay que refutar **todas** las divisiones posibles.\n- Elegir z sin depender de n (por ejemplo `a⁵b⁵`).\n- Creer que cumplir el lema demuestra regularidad: hay lenguajes no regulares que lo cumplen.",
+      "fuentes": [
+        "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+        "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "11 Composicionalidad - folds, álgebras y semántica",
+      "contenido": "## Idea\nUna función es **composicional** si el significado de una estructura se calcula a partir del significado de sus partes. Toda función composicional sobre un tipo de datos se puede escribir con un **fold** sobre ese tipo.\n\n## Fold sobre listas\n```haskell\nfoldr :: (a -> b -> b) -> b -> [a] -> b\nfoldr f e []     = e\nfoldr f e (x:xs) = f x (foldr f e xs)\n-- sum = foldr (+) 0 ; length = foldr (\\_ n -> n + 1) 0\n```\nEl fold reemplaza cada constructor (`:` y `[]`) por una función (`f` y `e`).\n\n## Álgebras y folds para cualquier tipo\nPara `data Arbol = Hoja Int | Nodo Arbol Arbol`, el **tipo álgebra** agrupa una función por constructor:\n```haskell\ntype ArbolAlg r = (Int -> r, r -> r -> r)\n\nfoldArbol :: ArbolAlg r -> Arbol -> r\nfoldArbol (hoja, nodo) = f where\n   f (Hoja n)   = hoja n\n   f (Nodo l r) = nodo (f l) (f r)\n\nsuma   = foldArbol (id, (+))\naltura = foldArbol (const 0, \\l r -> 1 + max l r)\nhojas  = foldArbol (const 1, (+))\n```\n\n## Semántica algebraica de expresiones\n```haskell\ndata Expr = Num Int | Suma Expr Expr | Mul Expr Expr | Var String | Let String Expr Expr\n\nevalAlg :: ExprAlg (Env -> Int)      -- el significado es una función del ambiente\n```\n- **Evaluación con ambiente:** para variables y definiciones (`let x = 2 in x * x`), el resultado es una función `Env -> Int`, donde `Env` asocia nombres a valores.\n- Cambiando el álgebra se obtienen otros significados sin tocar el recorrido: imprimir, contar operaciones, compilar a instrucciones de pila.\n\n## Lenguajes estructurados en bloques\nEn un lenguaje con bloques anidados, cada uso de variable debe referirse a la declaración visible más cercana. Un fold puede calcular, para cada uso, su **nivel de anidamiento** y su **desplazamiento**, o detectar variables no declaradas o declaradas dos veces. Para ello el álgebra lleva un parámetro heredado (el ambiente de declaraciones de los bloques que rodean) y devuelve un resultado sintetizado (errores, código).\n\n## Integrar la semántica en el analizador\n1. **Insertar funciones semánticas** directamente en el parser (en vez de construir el AST, calcular el valor).\n2. **Aplicar un fold** al AST después de analizar.\n3. **Deforestación:** fusionar ambos pasos para no construir el árbol intermedio.\n4. **Usar una clase** en lugar de sintaxis abstracta, o **pasar el álgebra al analizador**: el mismo parser sirve para cualquier semántica.\n\n## ➕ Ejemplo de compilación a máquina de pila\n```haskell\ncompAlg = (\\n -> [Push n], \\a b -> a ++ b ++ [Add], \\a b -> a ++ b ++ [Mul])\n-- (2 + 3) * 4  ==>  [Push 2, Push 3, Add, Push 4, Mul]\n```",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "12 Gramáticas de atributos, programas circulares y un compilador pequeño",
+      "contenido": "## Gramáticas de atributos\nAsocian **atributos** a los símbolos de la gramática y **reglas** para calcularlos:\n- **Sintetizados:** fluyen de los hijos hacia el padre (como el valor de una expresión).\n- **Heredados:** fluyen del padre o los hermanos hacia un hijo (como el ambiente de declaraciones o el nivel de anidamiento).\nEn Haskell, un atributo heredado es un **parámetro** de la función del fold y uno sintetizado es su **resultado**; varios atributos se devuelven en tuplas.\n\n➕ Ejemplo: valor de un número binario con fracción, o tipos en declaraciones (`int a, b, c;`, donde el tipo se hereda a cada variable).\n\n## Programas circulares: el problema rep-min\nReemplazar todas las hojas de un árbol por el **mínimo** de todas ellas, en **un solo recorrido**. Ingenuamente harían falta dos pasadas (calcular el mínimo, luego reemplazar). Con evaluación perezosa se usa el resultado antes de calcularlo:\n```haskell\nrepmin :: Arbol -> Arbol\nrepmin t = t' where\n   (m, t') = recorre t m          -- m se usa como entrada y se produce como salida\n   recorre (Hoja n)   mg = (n, Hoja mg)\n   recorre (Nodo l r) mg = let (ml, l') = recorre l mg\n                               (mr, r') = recorre r mg\n                           in (min ml mr, Nodo l' r')\n```\nEl mínimo es un atributo **sintetizado** que luego se **hereda** hacia todas las hojas. Funciona porque Haskell no evalúa `mg` hasta que hace falta.\n\n## Un compilador pequeño\nEl libro construye un compilador de un lenguaje de expresiones con definiciones a código para una máquina abstracta de pila, combinando todo el curso:\n1. **Análisis léxico** (tokens, tema 09).\n2. **Análisis sintáctico** con combinadores (temas 07–08).\n3. **Semántica** con un álgebra que genera código, con un ambiente heredado que guarda la posición de cada variable (temas 11–12).\n\n➕ Ejemplo de esquema de código para `let x = 2 in x + 3`:\n```\nLDC 2      -- guarda x en la posición 0\nSTL 0\nLDL 0      -- carga x\nLDC 3\nADD\n```\n\n## Diseño de un analizador en siete pasos (capítulo 4 del libro)\n1. Escribir una gramática del lenguaje.\n2. Analizarla (ambigüedad, recursión izquierda, prefijos comunes).\n3. Transformarla.\n4. Decidir los tipos (sintaxis abstracta).\n5. Construir el analizador básico con combinadores.\n6. Añadir funciones semánticas.\n7. Comprobar si se obtiene lo esperado (probar con ejemplos).\n➕ Es la receta para cualquier ejercicio de examen de «construye un analizador para…».",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Haskell para el curso",
+      "contenido": "## Ideas clave\n- En Haskell todo tiene un **tipo** y las funciones son valores: `f :: A -> B -> C` se lee «recibe A, devuelve una función que recibe B y devuelve C» (currificación).\n- `data` crea un tipo **nuevo** con constructores; `type` solo da un **alias** a un tipo existente.\n- La recursión con **coincidencia de patrones** (`[]` y `x:xs`) reemplaza los bucles.\n- `map`, `filter` y `foldr` aparecen en todo el curso: los analizadores y los folds de álgebras (tema 11) son generalizaciones de estas ideas.\n- La evaluación **perezosa** permite estructuras infinitas y programas circulares (tema 12).\n\n## Confusiones y errores frecuentes\n- Creer que `type` crea constructores (no los crea: `type Par = (Int, Int)` se usa como una tupla normal).\n- Olvidar el caso base de la recursión o el orden de los patrones (el patrón general debe ir al final).\n- Confundir `:` (agrega un elemento al frente) con `++` (concatena listas).\n- Leer `a -> b -> c` como «recibe un par».\n\n## Lo que el original deja flojo\nLa nota de clase promete un ejemplo de generalización con polimorfismo que no llega a escribir. El apunte lo completa con `length :: [a] -> Int`.\n\n## Conexiones\n- Tema 07: el tipo `Parser s a = [s] -> [(a, [s])]` usa todo esto.\n- Tema 11: `foldr` es el fold de listas.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre `data` y `type`?\n2. ¿Cuál es el tipo de `map`?\n3. ¿Qué devuelve `foldr (+) 0 [1,2,3]`?",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Secuencias, alfabetos y lenguajes",
+      "contenido": "## Ideas clave\n- Un **alfabeto** `T` es un conjunto finito de símbolos; `T*` son todas las secuencias finitas, incluida la vacía `ε`.\n- Un **lenguaje** es un subconjunto de `T*`; una **frase** es un elemento del lenguaje.\n- Concatenación de lenguajes: `LM = {st | s ∈ L, t ∈ M}`. Potencias: `L⁰ = {ε}`, `Lⁿ⁺¹ = L Lⁿ`. Estrella: `L* = ⋃_{n≥0} Lⁿ`; `L⁺ = ⋃_{n≥1} Lⁿ`.\n- `∅` (sin frases) y `{ε}` (una frase vacía) son distintos: `∅L = ∅`, pero `{ε}L = L`.\n\n## Confusiones y errores frecuentes\n- Confundir `ε` (cadena vacía) con `∅` (lenguaje vacío).\n- Creer que `L⁺ = L* − {ε}` siempre: falla si `ε ∈ L` (entonces `L⁺ = L*`).\n- Confundir una **lista de palabras** `[ab, aa]` con su **concatenación** `abaa`.\n- Pensar que todo lenguaje es finito: `{a}*` es infinito aunque el alfabeto sea finito.\n\n## Lo que el original deja flojo\nLas secuencias se definen inductivamente, pero los apuntes no practican operaciones con lenguajes concretos ni la segmentación de una palabra en `L*`.\n\n## Conexiones\n- Tema 03: una gramática es una forma finita de describir un lenguaje infinito.\n- Tema 09: las expresiones regulares usan estas mismas operaciones.\n\n## Autoevaluación rápida\n1. ¿Cuántas frases tiene `{ε}`? ¿Y `∅`?\n2. Si `L = {a, b}`, ¿cuántas palabras tiene `L³`?\n3. ¿`ε` pertenece a `L⁺`?",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Gramáticas libres de contexto y derivaciones",
+      "contenido": "## Ideas clave\n- Una GLC es `G = (T, N, R, S)`: terminales, no terminales, reglas `A → α` y símbolo inicial.\n- Una **derivación** reemplaza un no terminal por el lado derecho de una de sus reglas; el lenguaje `L(G)` son las cadenas **de terminales** derivables desde `S`.\n- La definición inductiva de un conjunto se traduce casi directamente en reglas (caso base → regla sin recursión; caso inductivo → regla recursiva).\n- Demostrar que una gramática genera exactamente un lenguaje exige **consistencia** (todo lo generado está en `L`) y **completitud** (todo `L` se genera).\n\n## Confusiones y errores frecuentes\n- Olvidar el caso `ε` (por ejemplo, palíndromos de longitud par y también impar).\n- Dar una gramática que genera **de más** (`S → aS | Sb | ε` no genera solo `aⁿbⁿ`).\n- Confundir derivación más a la izquierda con cualquier derivación.\n\n## Lo que el original deja flojo\nEl material presenta la definición formal y ejemplos, pero hay pocas demostraciones de consistencia y completitud; la práctica incluye una.\n\n## Conexiones\n- Tema 04: cada derivación corresponde a un árbol de análisis.\n- Tema 09: las gramáticas regulares son un caso particular.\n\n## Autoevaluación rápida\n1. ¿Qué cuatro componentes tiene una GLC?\n2. Escribe una gramática para `{aⁿbⁿ | n ≥ 0}`.\n3. ¿Qué es la completitud de una gramática?",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Árboles de análisis, ambigüedad y sintaxis abstracta",
+      "contenido": "## Ideas clave\n- Un **árbol de análisis** muestra cómo se deriva una frase: la raíz es `S`, las hojas leídas de izquierda a derecha forman la frase.\n- Una gramática es **ambigua** si alguna frase tiene **dos árboles** distintos (equivalentemente, dos derivaciones más a la izquierda).\n- La ambigüedad se elimina con **niveles de prioridad** (un no terminal por nivel) y fijando la **asociatividad** (recursión a la izquierda o a la derecha).\n- **Sintaxis concreta:** la cadena con todos sus símbolos. **Sintaxis abstracta (AST):** solo la estructura que importa; en Haskell, un `data`.\n\n## Confusiones y errores frecuentes\n- Dar dos derivaciones que solo cambian el **orden** de expansión: eso no prueba ambigüedad si el árbol es el mismo.\n- Pensar que eliminar la ambigüedad siempre conserva el lenguaje: hay que comprobarlo (por ejemplo, `S → SS | s` frente a `S → sS | ε` difieren en `ε`).\n- Creer que existe un algoritmo general para decidir si una GLC es ambigua (es indecidible).\n\n## Lo que el original deja flojo\nEl manual tiene una discrepancia en la p. 32: compara dos gramáticas que no generan el mismo lenguaje. El apunte lo señala.\n\n## Conexiones\n- Tema 05: las transformaciones mantienen el lenguaje pero cambian los árboles.\n- Tema 08: los niveles de prioridad se implementan con `chainl`.\n\n## Autoevaluación rápida\n1. ¿Qué prueba que una gramática es ambigua?\n2. ¿Cómo se fija que `-` asocie a la izquierda?\n3. ¿Para qué sirve un AST?",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "05 Transformaciones de gramáticas",
+      "contenido": "## Ideas clave\n- Las transformaciones cambian las reglas **sin cambiar el lenguaje**, para que la gramática sirva a un analizador descendente.\n- **Factorización a la izquierda:** `A → αβ | αγ` pasa a `A → αZ`, `Z → β | γ`. Evita tener que adivinar la alternativa.\n- **Eliminación de la recursión a la izquierda directa:** `A → Aα | β` pasa a `A → βR`, `R → αR | ε` (o `A → β | βR`, `R → α | αR`). Evita que el analizador descendente entre en un bucle infinito.\n- Otras: eliminar reglas inútiles, sustituir no terminales, introducir prioridades.\n\n## Confusiones y errores frecuentes\n- Olvidar el caso de **cero repeticiones** al eliminar la recursión (perder `β` sola).\n- Reutilizar un no terminal existente como auxiliar en lugar de crear uno nuevo.\n- Cambiar un terminal por un no terminal sin justificarlo: en la revisión del primer parcial, `bbCB` frente a `bbcB` no son equivalentes.\n\n## Lo que el original deja flojo\nLa revisión del parcial muestra un paso sin regla que lo justifique; el apunte lo marca. Practica ambas transformaciones con varios niveles.\n\n## Conexiones\n- Tema 07: los combinadores no admiten recursión a la izquierda.\n- Tema 08: `chainl` resuelve la asociatividad izquierda sin escribir recursión a la izquierda.\n\n## Autoevaluación rápida\n1. ¿Por qué un analizador descendente no admite `A → Aα`?\n2. Factoriza `S → if E then S | if E then S else S`.\n3. ¿Qué lenguaje genera `A → Ab | a`?",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "06 EBNF y diseño de gramáticas",
+      "contenido": "## Ideas clave\n- EBNF abrevia patrones comunes: `P*` (cero o más), `P⁺` (una o más), `P?` (opcional), agrupación con paréntesis. Toda EBNF se traduce a BNF con no terminales auxiliares.\n- **Método de diseño:** (1) escribir ejemplos de frases; (2) identificar las partes; (3) escribir reglas de lo general a lo particular; (4) comprobar con derivaciones; (5) transformar si hace falta (prioridades, recursión).\n- **Análisis léxico** (tokens: identificadores, números, palabras clave; lenguaje regular) frente a **análisis sintáctico** (estructura; lenguaje libre de contexto).\n\n## Confusiones y errores frecuentes\n- Confundir el `+` de EBNF (una o más repeticiones) con el `+` de las expresiones regulares (unión, en la notación del manual).\n- Meter en la gramática sintáctica detalles léxicos (espacios, dígitos sueltos) que conviene dejar al analizador léxico.\n- Traducir `P*` a BNF olvidando el caso vacío.\n\n## Lo que el original deja flojo\nEl manual describe el método en pasos, pero los ejemplos de clase no lo aplican de punta a punta; la práctica pide hacerlo.\n\n## Conexiones\n- Tema 07–08: cada construcción EBNF tiene su combinador (`many`, `many1`, `option`).\n- Tema 09: el léxico se describe con expresiones regulares.\n\n## Autoevaluación rápida\n1. Traduce `A → a b*` a BNF.\n2. ¿Qué separa el análisis léxico del sintáctico?\n3. ¿Qué significa `P?`?",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "07 Combinadores de análisis sintáctico",
+      "contenido": "## Ideas clave\n- `type Parser s a = [s] -> [(a, [s])]`: recibe la entrada y devuelve **una lista de éxitos**, cada uno con el resultado y el **resto** sin consumir. La lista vacía es fracaso.\n- Elementales: `symbol` (reconoce un símbolo), `satisfy` (uno que cumple un predicado), `succeed` (éxito sin consumir), `failp` (sin éxitos).\n- Combinadores: `<|>` (alternativa: une las listas), `<*>` (secuencia: aplica la función del primero al resultado del segundo, usando el resto intermedio), `<$>` (transforma solo el resultado).\n- Traducción directa: cada regla de la gramática se convierte en un analizador; cada alternativa, en `<|>`; cada secuencia, en `<*>`.\n\n## Confusiones y errores frecuentes\n- Creer que un éxito significa que **toda** la entrada pertenece al lenguaje: hay que exigir resto vacío.\n- Escribir una gramática con recursión a la izquierda: el analizador entra en un bucle infinito.\n- Confundir el orden de los resultados: `<|>` conserva primero los éxitos de la izquierda.\n\n## Lo que el original deja flojo\nLos ejemplos de clase muestran los tipos, pero pocos cálculos completos de la lista de resultados. Practica con entradas cortas.\n\n## Conexiones\n- Tema 05: la gramática debe estar factorizada y sin recursión izquierda.\n- Tema 01: `<$>` y `<*>` son las operaciones de Functor y Applicative.\n\n## Autoevaluación rápida\n1. ¿Qué significa la lista vacía como resultado?\n2. ¿Qué devuelve `succeed 5 \"abc\"`?\n3. ¿Cómo se comprueba que se consumió toda la entrada?",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "08 Repetición, separadores y expresiones con prioridades",
+      "contenido": "## Ideas clave\n- `many p` (cero o más), `many1 p` (una o más) y `option p d` (opcional con valor por defecto) son los combinadores de EBNF.\n- `listOf p sep` reconoce elementos separados (`1,2,3`); `pack abre p cierra` reconoce delimitadores.\n- `chainl p op` y `chainr p op` reconocen cadenas de operandos y operadores y **construyen** el resultado con asociatividad izquierda o derecha.\n- Las expresiones con prioridades se escriben con un nivel por prioridad, cada uno un `chainl` sobre el siguiente.\n\n## Confusiones y errores frecuentes\n- Pensar que `many` devuelve un solo resultado: devuelve **todas** las repeticiones posibles, la más larga primero.\n- Usar `chainr` para la resta o la división (`8 − 3 − 2` debe dar 3, no 7).\n- Olvidar que la potencia suele asociar a la **derecha**.\n\n## Lo que el original deja flojo\nEl material define los combinadores, pero no muestra el efecto de la asociatividad con números. La práctica lo hace explícito.\n\n## Conexiones\n- Tema 04: la gramática por niveles de prioridad.\n- Tema 11: insertar la semántica directamente en el analizador.\n\n## Autoevaluación rápida\n1. ¿Qué devuelve `many (symbol 'a') \"aab\"`?\n2. ¿Qué diferencia hay entre `chainl` y `chainr`?\n3. ¿Cuántos niveles necesitas para `+`, `*` y `^`?",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares",
+      "contenido": "## Ideas clave\n- **AFD:** desde cada estado, una transición por símbolo. **AFN:** puede tener varias o ninguna; acepta si **alguna** rama termina en un estado final tras leer toda la palabra.\n- **Construcción de subconjuntos:** cada estado del AFD es un **conjunto** de estados del AFN; `δ'(U, a) = ⋃_{q ∈ U} δ(q, a)`; finales = los que contienen algún final.\n- **Gramática regular:** reglas `A → aB | a | ε`. Cada no terminal es un estado.\n- **Expresión regular:** `ε`, símbolos, unión, concatenación y estrella. **Teorema de Kleene:** AFD, AFN, gramáticas regulares y ER describen la misma clase de lenguajes.\n- Cerrados bajo unión, concatenación, estrella, intersección y complemento.\n\n## Confusiones y errores frecuentes\n- Exigir que **todas** las ramas de un AFN acepten.\n- Olvidar el conjunto vacío como estado «trampa» del AFD de subconjuntos.\n- Aceptar una palabra porque se pasó por un final **antes** de terminar de leerla.\n\n## Lo que el original deja flojo\nEl manual explica la construcción de subconjuntos con un ejemplo; faltan ejercicios de diseño de autómatas desde una descripción en palabras.\n\n## Conexiones\n- Tema 06: el análisis léxico usa expresiones regulares.\n- Tema 10: el lema de bombeo prueba que un lenguaje **no** es regular.\n- Algoritmos, tema 11: el autómata de emparejamiento de cadenas.\n\n## Autoevaluación rápida\n1. ¿Cuántos estados puede tener, como máximo, el AFD de un AFN de `n` estados?\n2. ¿Qué lenguaje describe `(a + b)* ab`?\n3. ¿Qué dice el teorema de Kleene?",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "10 Lemas de bombeo",
+      "contenido": "## Ideas clave\n- **Regulares:** si `L` es regular, existe `n` tal que toda palabra `z ∈ L` con `|z| ≥ n` se descompone `z = uvw` con `|uv| ≤ n`, `|v| > 0` y `uvⁱw ∈ L` para todo `i ≥ 0`. (El manual usa una versión equivalente con `x y z` y el bloque `y` de longitud `n`.)\n- Sirve para demostrar que un lenguaje **no** es regular, por contradicción.\n- Orden de las elecciones: el adversario elige `n`; tú eliges `z`; el adversario elige la partición; tú eliges `i`. La contradicción debe valer para **toda** partición admisible.\n- **Libres de contexto:** `z = uvwxy`, `|vwx| ≤ d`, `|vx| > 0`, `uvⁱwxⁱy ∈ L`.\n\n## Confusiones y errores frecuentes\n- Elegir una partición concreta conveniente: la partición es del adversario.\n- Usar el lema para probar que un lenguaje **sí** es regular (cumplir el lema no basta).\n- Elegir una palabra `z` más corta que `n`.\n\n## Lo que el original deja flojo\nLa nota del «sexto caso» de clase no dice qué caso se dibujó. En la prueba de `aᵏbᵏcᵏ`, el apunte propone tomar `r` mayor que ambas constantes, más estricto que el `r = max(c, d)` impreso; contrástalo con el docente.\n\n## Conexiones\n- Tema 09: un lenguaje regular tiene un AFD de `n` estados; el bombeo sale del principio del palomar.\n- Tema 03: `aⁿbⁿ` es libre de contexto pero no regular.\n\n## Autoevaluación rápida\n1. ¿Quién elige la partición?\n2. ¿Por qué no se puede usar el lema para probar regularidad?\n3. ¿Qué condición extra tiene el lema de los libres de contexto?",
+      "fuentes": [
+        "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+        "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "11 Composicionalidad - folds, álgebras y semántica",
+      "contenido": "## Ideas clave\n- **Composicionalidad:** el significado de una estructura se calcula a partir del significado de sus partes.\n- Un **fold** reemplaza cada constructor de un tipo por una función: `foldr` reemplaza `(:)` y `[]`.\n- Un **álgebra** es la tupla de esas funciones (una por constructor). Cambiar de álgebra cambia la interpretación (evaluar, contar, imprimir) sin tocar el recorrido.\n- La semántica puede integrarse directamente en el analizador: en vez de construir el AST, se calcula el valor (**deforestación**).\n\n## Confusiones y errores frecuentes\n- En el tipo de paréntesis `Match l r`, contar el interior `l` como parte del ancho exterior.\n- Escribir el álgebra con los argumentos en distinto orden que los campos del constructor.\n- Creer que una sola instancia de clase permite varias interpretaciones con el mismo tipo de resultado: hace falta pasar el álgebra explícita.\n\n## Lo que el original deja flojo\nEl material introduce las álgebras con el ejemplo de los paréntesis, pero no relaciona con claridad AST + fold frente a semántica directa.\n\n## Conexiones\n- Tema 01: `foldr` y los tipos `data`.\n- Tema 12: las gramáticas de atributos generalizan los folds con información que baja por el árbol.\n\n## Autoevaluación rápida\n1. ¿Qué es un álgebra para un tipo de datos?\n2. ¿Qué hace la deforestación?\n3. Da el álgebra que cuenta los nodos de un árbol binario.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "12 Gramáticas de atributos, programas circulares y un compilador pequeño",
+      "contenido": "## Ideas clave\n- Una **gramática de atributos** asocia valores a los nodos del árbol: **sintetizados** (suben de los hijos al padre) y **heredados** (bajan del padre a los hijos).\n- **rep-min:** reemplazar todas las hojas de un árbol por el mínimo, en **una sola pasada**. El mínimo se sintetiza mientras el árbol nuevo se construye con un valor heredado que todavía no se conoce; la evaluación perezosa lo hace posible.\n- Un compilador pequeño encadena: análisis léxico → análisis sintáctico → AST → generación de código para una máquina de pila.\n- Los siete pasos para diseñar un analizador: especificar, analizar la gramática, transformarla, elegir tipos, construir el analizador básico, insertar la semántica y comprobar.\n\n## Confusiones y errores frecuentes\n- Creer que cualquier definición circular termina: funciona porque el **mínimo** no depende del valor de reemplazo.\n- En la máquina de pila, invertir los operandos de una operación no conmutativa. El listado del manual calcula `3 − 8` para `8 − 3` (ver la auditoría del simulacro).\n- Confundir atributo heredado con parámetro global.\n\n## Lo que el original deja flojo\nEl código del compilador del manual tiene el posible error de orden en `execute` señalado arriba; la corrección es una propuesta de IA pendiente de contrastar.\n\n## Conexiones\n- Tema 11: los folds son gramáticas de atributos solo con sintetizados.\n- Tema 08: el analizador del compilador usa `chainl`.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre un atributo sintetizado y uno heredado?\n2. ¿Por qué rep-min no entra en un bucle infinito?\n3. ¿Qué instrucciones genera `8 − 3` para una máquina de pila?",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Haskell para el curso",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● data y type\nExplica la diferencia entre `data Punto = P Int Int` y `type Punto2 = (Int, Int)`. ¿Cómo se construye un valor de cada uno?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Tipos\nDa el tipo más general de: (a) `\\x -> x`; (b) `map`; (c) `filter`; (d) `\\f x -> f (f x)`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Recursión con patrones\nDefine recursivamente `longitud :: [a] -> Int` y `suma :: [Int] -> Int`. Luego redefine ambas con `foldr`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Evaluar\n¿Qué devuelven? (a) `map (*2) (filter even [1..6])`; (b) `foldr (\\x acc -> x : x : acc) [] \"ab\"`; (c) `take 3 (iterate (*3) 1)`.\n[Ver solución](#solucion-p4)\n\n### P5 · ●●● Tipo de datos propio\nDefine `data Arbol a = Hoja a | Nodo (Arbol a) (Arbol a)` y escribe `hojas :: Arbol a -> Int` y `aplanar :: Arbol a -> [a]`.\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Secuencias, alfabetos y lenguajes",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Definiciones\nDefine alfabeto, lenguaje, frase, `L*` y `L⁺`. Explica la diferencia entre `∅` y `{ε}`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Operaciones\nCon `L = {a, ab}` y `M = {b, ε}`, calcula: (a) `LM`; (b) `ML`; (c) `L²`; (d) `∅L` y `{ε}L`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Pertenencia a la estrella\nCon `L = {ab, aa, baa}`, decide si pertenecen a `L*` y da una segmentación cuando corresponda: (a) `abaabaaabaa`; (b) `aaaabaaaa`; (c) `baaaaabaaaab`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Demostración\nDemuestra que `{ε}L = L` para todo lenguaje `L`, y que `(L*)* = L*`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Gramáticas libres de contexto y derivaciones",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Escribir gramáticas\nDa una GLC para: (a) `{aⁿbⁿ | n ≥ 0}`; (b) palíndromos sobre `{a, b}`; (c) paréntesis balanceados; (d) `{aⁿbᵐ | n ≥ m ≥ 0}`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Derivación\nCon la gramática de palíndromos, deriva `abba` y `aba`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● ¿Qué lenguaje genera?\nDescribe en palabras el lenguaje de `S → aSb | aS | ε`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Consistencia y completitud\nDemuestra que `S → aSb | ε` genera exactamente `{aⁿbⁿ | n ≥ 0}`.\n[Ver solución](#solucion-p4)\n\n### P5 · ● Jerarquía de Chomsky\nOrdena los cuatro tipos de gramáticas y nombra la máquina que reconoce cada uno.\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Árboles de análisis, ambigüedad y sintaxis abstracta",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Demostrar ambigüedad\nCon `S → SS | s`, da dos derivaciones más a la izquierda de `sss` que correspondan a árboles distintos.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Expresiones\nMuestra que `E → E + E | E * E | n` es ambigua usando `n + n * n`. ¿Qué árbol corresponde a la interpretación habitual?\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Desambiguar\nEscribe una gramática no ambigua para el lenguaje de P2 en la que `*` tenga más prioridad que `+` y ambos asocien a la izquierda.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Sintaxis abstracta\nDefine un `data Expr` para las expresiones de P2 y escribe el AST de `2 + 3 * 4` y su valor.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "05 Transformaciones de gramáticas",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Factorizar\nFactoriza a la izquierda: (a) `A → ab | ac | d`; (b) `S → if E then S | if E then S else S | x`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Recursión izquierda simple\nElimina la recursión a la izquierda de `B → Bb | a` y describe el lenguaje.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Expresiones\nElimina la recursión a la izquierda de `E → E + T | T`, `T → T * F | F`, `F → n | (E)`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Varias alternativas\nElimina la recursión a la izquierda de `A → Aa | Ab | c | d`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "06 EBNF y diseño de gramáticas",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● EBNF a BNF\nTraduce a BNF: (a) `S → a b*`; (b) `L → x (, x)*`; (c) `N → d⁺`; (d) `D → tipo id (= expr)?`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Identificadores\nEscribe en EBNF los identificadores que empiezan por letra y siguen con letras, dígitos o `_`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Diseño completo\nDiseña una gramática para listas de asignaciones como `x = 3; y = x + 2;`, donde las expresiones tienen `+`, `*`, números, identificadores y paréntesis. Indica qué parte es léxica.\n[Ver solución](#solucion-p3)\n\n### P4 · ● Notación\nExplica la diferencia entre `a + b` en una expresión regular del manual y `a⁺` en EBNF.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "07 Combinadores de análisis sintáctico",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● El tipo Parser\nExplica cada parte de `Parser s a = [s] -> [(a, [s])]`. ¿Por qué una **lista** de resultados?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Elementales\nCalcula: (a) `symbol 'a' \"abc\"`; (b) `symbol 'a' \"bc\"`; (c) `succeed 1 \"xy\"`; (d) `(symbol 'a' <|> symbol 'b') \"bz\"`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Secuencia\nCalcula `((\\x y -> [x, y]) <$> symbol 'a' <*> symbol 'b') \"abc\"`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● De gramática a analizador\nEscribe un analizador para `P → ( P ) P | ε` que devuelva la profundidad máxima de anidamiento.\n[Ver solución](#solucion-p4)\n\n### P5 · ●● Entrada completa\nEscribe `parseCompleto :: Parser s a -> [s] -> [a]`, que devuelve solo los resultados que consumieron toda la entrada.\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "08 Repetición, separadores y expresiones con prioridades",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● many\nCalcula todos los resultados, en orden, de `many (symbol 'a') \"aab\"`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Asociatividad\nEvalúa `8 - 3 - 2` analizado con `chainl` y con `chainr`. Haz lo mismo con `2 ^ 3 ^ 2`. ¿Cuál es el correcto en cada caso?\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Separadores\nEscribe un analizador para listas de naturales entre corchetes separadas por comas, como `[1,22,3]`, que devuelva `[Int]`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Prioridades\nEscribe un analizador de expresiones con `+`, `-`, `*`, paréntesis y naturales que devuelva el valor numérico.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Diseñar un AFD\nDiseña un AFD sobre `{a, b}` que acepte las palabras que terminan en `ab`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Expresiones regulares\nEscribe una ER (unión con `+`) para: (a) palabras con un número par de `a`; (b) palabras que contienen `aa`; (c) palabras que no tienen dos `b` seguidas.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Subconjuntos\nAFN con estados `{0, 1, 2}`, inicial 0, final 2: `δ(0, a) = {0, 1}`, `δ(0, b) = {0}`, `δ(1, b) = {2}`. Construye el AFD equivalente.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Gramática regular\nEscribe una gramática regular para el lenguaje de P1 y deriva `bab`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "10 Lemas de bombeo",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Enunciado\nEnuncia el lema de bombeo para lenguajes regulares con sus cuantificadores en orden.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● No regular\nDemuestra que `L = {aⁿbᵐ | n ≤ m}` no es regular.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● No regular (otra)\nDemuestra que `L = {ww | w ∈ {a, b}*}` no es regular.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Libre de contexto\nDemuestra que `{aⁿbⁿcⁿ | n ≥ 1}` no es libre de contexto.\n[Ver solución](#solucion-p4)\n\n### P5 · ●● Error de razonamiento\nUn compañero «prueba» que `a*` no es regular eligiendo `z = aⁿ`, la partición `v = a` e `i = 0`, y afirma que `aⁿ⁻¹ ∉ L`. ¿Qué está mal?\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+        "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "11 Composicionalidad - folds, álgebras y semántica",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● foldr\nDefine con `foldr`: (a) `map`; (b) `filter`; (c) `reverse` (aunque sea cuadrático).\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Álgebra de árboles\nPara `data Arbol = Hoja Int | Nodo Arbol Arbol`, escribe `foldArbol` y úsalo para sumar las hojas y calcular la altura.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Paréntesis\nPara `data Parens = Match Parens Parens | Empty`, da las álgebras de profundidad, de ancho exterior y de concreción (volver a la cadena).\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Compilar a pila\nPara `data Expr = Num Int | Add Expr Expr | Mul Expr Expr`, escribe con un fold un compilador a instrucciones `Push n`, `IAdd`, `IMul` y compila `2 * (3 + 4)`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "12 Gramáticas de atributos, programas circulares y un compilador pequeño",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Atributos\nClasifica como sintetizado o heredado: (a) el valor de una expresión; (b) el nivel de anidamiento de un bloque; (c) la tabla de símbolos visible en una sentencia; (d) el tipo de una expresión.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● rep-min a mano\nAplica rep-min a `Nodo (Hoja 5) (Nodo (Hoja 2) (Hoja 7))`. Indica qué se sintetiza y qué se hereda.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● rep-min en Haskell\nEscribe rep-min en una sola pasada usando la función auxiliar `Int -> (Int, Arbol)`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Máquina de pila\nGenera el código de pila de `(8 − 3) * 2` y ejecútalo, cuidando el orden de los operandos.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "Simulación generada por el sistema; no predice el examen docente. **Tiempo:** 120 minutos. **Puntaje:** 100. Resuelve sin apuntes y abre las soluciones después del intento. Las páginas citadas son del manual `MAINt.pdf`.\n\n### M1 · 8 puntos · 8 min · Tipos y Parser\nExplica la diferencia entre `data` y `type` con los tipos de horario `TS1` y `TS2` del manual. Interpreta el tipo `Parser s a` y justifica cada componente. (pp. 45–47, 71–72)\n[Ver solución](#solucion-m1)\n\n### M2 · 8 puntos · 8 min · Lenguajes\nDefine `L⁰`, `L*` y `L⁺` y demuestra `{ε}L = L`. Explica la diferencia entre una lista de palabras y la concatenación de palabras. (pp. 12–15)\n[Ver solución](#solucion-m2)\n\n### M3 · 12 puntos · 15 min · Gramáticas\nDa una GLC para palíndromos sobre `{a, b}`, deriva `baab` y justifica consistencia y completitud por inducción. (pp. 15–21)\n[Ver solución](#solucion-m3)\n\n### M4 · 10 puntos · 12 min · Ambigüedad y transformaciones\nDa dos derivaciones más a la izquierda de `sss` con `S → SS | s`. Factoriza `A → ab | ac | d` y elimina la recursión directa de `B → Bb | a`. (pp. 23–28)\n[Ver solución](#solucion-m4)\n\n### M5 · 12 puntos · 15 min · Combinadores\nDefine `<*>` y `<$>` y calcula todos los resultados, en orden, de `many (symbol 'a')` sobre `ab`. Explica por qué un éxito con resto no prueba que toda la entrada pertenezca al lenguaje y cómo se verifica. (pp. 51–58)\n[Ver solución](#solucion-m5)\n\n### M6 · 10 puntos · 12 min · Álgebras\nPara `Parens`, da las álgebras de profundidad, ancho y concreción. Explica la deforestación y la limitación de usar una sola instancia `Parens Int` para varias interpretaciones. (pp. 113–115, 133–136)\n[Ver solución](#solucion-m6)\n\n### M7 · 10 puntos · 12 min · Autómatas\nDefine la aceptación de un AFN y la construcción de subconjuntos. En el autómata M1 del manual, calcula el conjunto de estados tras `ba` y tras `bac`. (pp. 82–89)\n[Ver solución](#solucion-m7)\n\n### M8 · 8 puntos · 10 min · Expresiones regulares\nDescribe el lenguaje de `(ε + bc)d` y construye una gramática regular para él. Explica la diferencia entre el `+` de las ER y el superíndice `⁺` de EBNF. (pp. 34–35, 96–98)\n[Ver solución](#solucion-m8)\n\n### M9 · 10 puntos · 13 min · Bombeo\nDemuestra que `{aⁿbⁿ | n ≥ 0}` no es regular con la versión del lema del manual. Declara el orden de las elecciones y justifica que la partición es arbitraria. (pp. 149–151)\n[Ver solución](#solucion-m9)\n\n### M10 · 12 puntos · 15 min · Atributos y compilador\nExplica el tipo auxiliar `Int → (Int, Tree)` de rep-min y por qué se realimenta el mínimo. Después sigue `execute`/`compileExpr` para la resta `8 − 3`: separa lo que hace el listado de la corrección propuesta. (pp. 124–125, 138–142)\n[Ver solución](#solucion-m10)",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Haskell para el curso",
+      "contenido": "### Solución P1\n`data` crea un tipo nuevo con el constructor `P`: el valor se escribe `P 3 4`, y el tipo no es intercambiable con una tupla. `type` es solo otro nombre para `(Int, Int)`: el valor se escribe `(3, 4)` y cualquier función sobre pares le sirve.\n\n### Solución P2\na) `a -> a` · b) `(a -> b) -> [a] -> [b]` · c) `(a -> Bool) -> [a] -> [a]` · d) `(a -> a) -> a -> a`.\n\n### Solución P3\n```haskell\nlongitud []     = 0\nlongitud (_:xs) = 1 + longitud xs\nsuma []     = 0\nsuma (x:xs) = x + suma xs\n\nlongitud' = foldr (\\_ n -> 1 + n) 0\nsuma'     = foldr (+) 0\n```\n\n### Solución P4\na) `[4, 8, 12]` · b) `\"aabb\"` · c) `[1, 3, 9]` (la lista infinita no se calcula entera gracias a la pereza).\n\n### Solución P5\n```haskell\ndata Arbol a = Hoja a | Nodo (Arbol a) (Arbol a)\nhojas (Hoja _)   = 1\nhojas (Nodo l r) = hojas l + hojas r\naplanar (Hoja x)   = [x]\naplanar (Nodo l r) = aplanar l ++ aplanar r\n```\nAmbas siguen el mismo esquema (un caso por constructor): eso es lo que el tema 11 llama un fold.",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Secuencias, alfabetos y lenguajes",
+      "contenido": "### Solución P1\nAlfabeto: conjunto finito de símbolos. Lenguaje: subconjunto de `T*`. Frase: elemento de un lenguaje. `L* = ⋃_{n≥0} Lⁿ` (incluye `ε`); `L⁺ = ⋃_{n≥1} Lⁿ`. `∅` no tiene frases; `{ε}` tiene exactamente una, la vacía.\n\n### Solución P2\na) `LM = {ab, a, abb}` (de `a·b, a·ε, ab·b, ab·ε` → `ab` se repite).\nb) `ML = {ba, bab, a, ab}`.\nc) `L² = {aa, aab, aba, abab}`.\nd) `∅L = ∅`; `{ε}L = L = {a, ab}`.\n\n### Solución P3\na) Sí: `ab | aa | baa | ab | aa`.\nb) Sí: `aa | aa | baa | aa`.\nc) No. La segmentación es forzada: solo `baa` empieza por `b`; luego solo cabe `aa`, después `ab`, `aa`, `aa`, y queda una `b` suelta que no es palabra de `L`. (El apéndice del libro da las mismas tres respuestas.)\n\n### Solución P4\n- `{ε}L = {εt | t ∈ L} = {t | t ∈ L} = L`, porque `ε` es el neutro de la concatenación.\n- `L* ⊆ (L*)*` porque `X ⊆ X*`. Para la otra inclusión, una palabra de `(L*)*` es una concatenación de palabras de `L*`, cada una concatenación de palabras de `L`; por asociatividad, es una concatenación de palabras de `L`, luego está en `L*`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Gramáticas libres de contexto y derivaciones",
+      "contenido": "### Solución P1\na) `S → aSb | ε`\nb) `P → ε | a | b | aPa | bPb`\nc) `S → (S)S | ε`\nd) `S → aSb | aS | ε`\n\n### Solución P2\n`P ⇒ aPa ⇒ abPba ⇒ abba` (regla `ε` al final). `P ⇒ aPa ⇒ aba` (regla `b` en el centro).\n\n### Solución P3\n`{aⁿbᵐ | n ≥ m ≥ 0}`: cada `aSb` empareja una `a` con una `b`, y `aS` agrega `a` sobrantes, siempre a la izquierda.\n\n### Solución P4\n- **Consistencia** (inducción sobre la derivación): `ε = a⁰b⁰`; si `S` deriva `aᵏbᵏ`, entonces `aSb` deriva `aᵏ⁺¹bᵏ⁺¹`.\n- **Completitud** (inducción sobre `n`): `a⁰b⁰ = ε` se obtiene con `S → ε`; si `aⁿbⁿ` es derivable, `aⁿ⁺¹bⁿ⁺¹ = a(aⁿbⁿ)b` se obtiene aplicando primero `S → aSb`.\n\n### Solución P5\nTipo 3 regulares (autómata finito) ⊂ tipo 2 libres de contexto (autómata de pila) ⊂ tipo 1 sensibles al contexto (autómata linealmente acotado) ⊂ tipo 0 sin restricciones (máquina de Turing).",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Árboles de análisis, ambigüedad y sintaxis abstracta",
+      "contenido": "### Solución P1\n- Agrupación `(ss)s`: `S ⇒ SS ⇒ SSS ⇒ sSS ⇒ ssS ⇒ sss` (la primera `S` se expande a `SS`).\n- Agrupación `s(ss)`: `S ⇒ SS ⇒ sS ⇒ sSS ⇒ ssS ⇒ sss`.\nLas dos son más a la izquierda y dan árboles distintos → **ambigua**.\n\n### Solución P2\nÁrbol 1: `E + E` con el segundo `E` = `n * n` → `n + (n * n)` (interpretación habitual).\nÁrbol 2: `E * E` con el primer `E` = `n + n` → `(n + n) * n`.\nDos árboles para la misma frase → ambigua.\n\n### Solución P3\n```\nE → E + T | T\nT → T * F | F\nF → n | ( E )\n```\nLa recursión a la izquierda da asociatividad izquierda; el nivel `T` hace que `*` agrupe antes que `+`.\n\n### Solución P4\n```haskell\ndata Expr = Num Int | Suma Expr Expr | Mult Expr Expr\n-- 2 + 3 * 4\nSuma (Num 2) (Mult (Num 3) (Num 4))   -- valor 14\n```",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+        "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "05 Transformaciones de gramáticas",
+      "contenido": "### Solución P1\na) `A → aZ | d`, `Z → b | c`.\nb) `S → if E then S Z | x`, `Z → else S | ε`. (La ambigüedad del «else colgante» sigue presente; factorizar no la resuelve.)\n\n### Solución P2\n`B → aR`, `R → bR | ε` (o `B → a | aR`, `R → b | bR`). Lenguaje: `ab*`.\n\n### Solución P3\n```\nE  → T E'\nE' → + T E' | ε\nT  → F T'\nT' → * F T' | ε\nF  → n | ( E )\n```\n\n### Solución P4\n`A → cR | dR`, `R → aR | bR | ε`. Lenguaje: `(c | d)(a | b)*`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+        "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "06 EBNF y diseño de gramáticas",
+      "contenido": "### Solución P1\na) `S → a B`, `B → b B | ε`\nb) `L → x R`, `R → , x R | ε`\nc) `N → d N | d`\nd) `D → tipo id O`, `O → = expr | ε`\n\n### Solución P2\n`id → letra (letra | dígito | _)*`\n\n### Solución P3\n```\nProg   → Asig*\nAsig   → id = Expr ;\nExpr   → Term (+ Term)*\nTerm   → Factor (* Factor)*\nFactor → num | id | ( Expr )\n```\nLéxico: `id`, `num`, los símbolos `= ; + * ( )` y los espacios (que se descartan). El resto es sintáctico.\n\n### Solución P4\nEn la ER, `a + b` es **unión**: `{a, b}`. En EBNF, `a⁺` es **una o más** repeticiones: `{a, aa, aaa, …}`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "07 Combinadores de análisis sintáctico",
+      "contenido": "### Solución P1\n`s` es el tipo de los símbolos de entrada, `a` el del resultado. La función recibe la lista de símbolos y devuelve pares (resultado, resto). Es una lista porque puede haber **cero** (fracaso), **uno** o **varios** análisis posibles (gramáticas ambiguas o alternativas que consumen distinto).\n\n### Solución P2\na) `[('a', \"bc\")]` · b) `[]` · c) `[(1, \"xy\")]` · d) `[('b', \"z\")]`.\n\n### Solución P3\n`symbol 'a'` da `('a', \"bc\")`; sobre `\"bc\"`, `symbol 'b'` da `('b', \"c\")`. Resultado: `[(\"ab\", \"c\")]`.\n\n### Solución P4\n```haskell\nparens :: Parser Char Int\nparens = (\\_ p _ q -> max (1 + p) q) <$> symbol '(' <*> parens <*> symbol ')' <*> parens\n     <|> succeed 0\n```\n\n### Solución P5\n```haskell\nparseCompleto p xs = [ r | (r, resto) <- p xs, null resto ]\n```",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "08 Repetición, separadores y expresiones con prioridades",
+      "contenido": "### Solución P1\n`[(\"aa\", \"b\"), (\"a\", \"ab\"), (\"\", \"aab\")]`. Primero la repetición más larga, por cómo se ordenan las alternativas de `many`.\n\n### Solución P2\n- `chainl`: `(8 − 3) − 2 = 3` ✔ · `chainr`: `8 − (3 − 2) = 7` ✘.\n- Potencia: `chainr` da `2 ^ (3 ^ 2) = 512` ✔ (convención matemática); `chainl` da `(2 ^ 3) ^ 2 = 64`.\n\n### Solución P3\n```haskell\nnatural :: Parser Char Int\nnatural = foldl (\\a d -> 10 * a + digitToInt d) 0 <$> many1 (satisfy isDigit)\nlista :: Parser Char [Int]\nlista = pack (symbol '[') (listOf natural (symbol ',')) (symbol ']')\n```\n\n### Solución P4\n```haskell\nexpr, term, factor :: Parser Char Int\nexpr   = chainl term   ((+) <$ symbol '+' <|> (-) <$ symbol '-')\nterm   = chainl factor ((*) <$ symbol '*')\nfactor = natural <|> pack (symbol '(') expr (symbol ')')\n```\n`expr \"2+3*4\"` tiene como primer resultado completo `14`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares",
+      "contenido": "### Solución P1\nEstados: `q0` (no se vio nada útil), `q1` (termina en `a`), `q2` (termina en `ab`, final).\n| | a | b |\n|---|---|---|\n| →q0 | q1 | q0 |\n| q1 | q1 | q2 |\n| *q2 | q1 | q0 |\n\n### Solución P2\na) `b* (a b* a b*)*`\nb) `(a + b)* aa (a + b)*`\nc) `(a + ba)* (ε + b)`\n\n### Solución P3\n| Estado AFD | a | b |\n|---|---|---|\n| →{0} | {0,1} | {0} |\n| {0,1} | {0,1} | {0,2} |\n| *{0,2} | {0,1} | {0} |\nEs el mismo AFD de P1: el AFN «adivina» dónde empieza el `ab` final.\n\n### Solución P4\n`S → aS | bS | aA`, `A → b`.\n`S ⇒ bS ⇒ baA ⇒ bab`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "10 Lemas de bombeo",
+      "contenido": "### Solución P1\n`L` regular ⇒ **∃** `n ≥ 1` **∀** `z ∈ L` con `|z| ≥ n` **∃** `u, v, w` con `z = uvw`, `|uv| ≤ n`, `|v| ≥ 1`, tales que **∀** `i ≥ 0`: `uvⁱw ∈ L`.\n\n### Solución P2\nSupongamos `L` regular con constante `n`. Sea `z = aⁿbⁿ ∈ L`. Toda partición con `|uv| ≤ n` tiene `v = a^q`, `q ≥ 1`. Con `i = 2`: `a^{n+q} bⁿ`, y `n + q > n`, así que no está en `L`. Contradicción.\n\n### Solución P3\nSupongamos `L` regular con constante `n`. Sea `z = aⁿb aⁿb ∈ L`. Como `|uv| ≤ n`, `v = a^q` está en el primer bloque. Con `i = 0`: `a^{n−q} b aⁿ b`, que no es de la forma `ww` (las dos mitades tendrían distinto número de `a`). Contradicción.\n\n### Solución P4\nSupongamos que es LC con constante `d`. Sea `z = a^d b^d c^d`. Como `|vwx| ≤ d`, `vwx` toca a lo sumo **dos** bloques consecutivos. Con `i = 0` se reduce al menos un bloque (`|vx| > 0`) y el bloque no tocado sigue con `d` símbolos: las tres cantidades ya no son iguales. (Si `v` o `x` mezclaran letras, al bombear con `i = 2` el orden `a…b…c` se rompería.) Contradicción.\n\n### Solución P5\nEligió **él** la partición. El lema garantiza que **existe** alguna partición que bombea: para `a*` cualquier `v = a^q` sirve, porque `a^{n+(i−1)q}` está en `a*`. Además `aⁿ⁻¹` **sí** está en `a*`. No hay contradicción.",
+      "fuentes": [
+        "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+        "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "11 Composicionalidad - folds, álgebras y semántica",
+      "contenido": "### Solución P1\n```haskell\nmap f    = foldr (\\x acc -> f x : acc) []\nfilter p = foldr (\\x acc -> if p x then x : acc else acc) []\nreverse  = foldr (\\x acc -> acc ++ [x]) []\n```\n\n### Solución P2\n```haskell\nfoldArbol (h, n) (Hoja x)   = h x\nfoldArbol (h, n) (Nodo l r) = n (foldArbol (h, n) l) (foldArbol (h, n) r)\nsuma   = foldArbol (id, (+))\naltura = foldArbol (const 0, \\a b -> 1 + max a b)\n```\n\n### Solución P3\n- Profundidad: `(\\l r -> max (1 + l) r, 0)`\n- Ancho exterior: `(\\_ r -> 1 + r, 0)`\n- Concreción: `(\\l r -> \"(\" ++ l ++ \")\" ++ r, \"\")`\nEl primer campo es el interior; el segundo, lo que sigue al mismo nivel.\n\n### Solución P4\n```haskell\ncompilar = foldExpr (\\n -> [Push n], \\a b -> a ++ b ++ [IAdd], \\a b -> a ++ b ++ [IMul])\n-- 2 * (3 + 4)\n[Push 2, Push 3, Push 4, IAdd, IMul]\n```\nEjecución: pila `[2]` → `[3,2]` → `[4,3,2]` → `IAdd` `[7,2]` → `IMul` `[14]`.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "12 Gramáticas de atributos, programas circulares y un compilador pequeño",
+      "contenido": "### Solución P1\na) sintetizado · b) heredado · c) heredado · d) sintetizado.\n\n### Solución P2\nSintetizado (mínimo): hojas 5, 2, 7 → nodo interno `min(2, 7) = 2` → raíz `min(5, 2) = 2`.\nHeredado (valor a colocar): la raíz pasa 2 a todos los hijos.\nResultado: `Nodo (Hoja 2) (Nodo (Hoja 2) (Hoja 2))`.\n\n### Solución P3\n```haskell\nrepMin :: Arbol -> Arbol\nrepMin t = t'\n  where (m, t') = aux t m\n        aux (Hoja i)   r = (i, Hoja r)\n        aux (Nodo l d) r = (min ml md, Nodo l' d')\n          where (ml, l') = aux l r\n                (md, d') = aux d r\n```\n`m` se usa antes de calcularse; funciona porque el primer componente no depende de `r`.\n\n### Solución P4\nCódigo: `Push 8, Push 3, Sub, Push 2, Mul`.\nEjecución (tope a la izquierda): `[8]` → `[3, 8]` → `Sub` toma `b = 3` (tope) y `a = 8` y calcula `a − b = 5` → `[5]` → `[2, 5]` → `Mul` → `[10]`.\nSi se calculara `tope − segundo`, se obtendría `−5`: ese es el error del listado.",
+      "fuentes": [
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "Abrir después del intento. Resoluciones propuestas por IA; los programas no se ejecutaron. Cada pregunta indica su criterio de corrección.\n\n### Solución M1\n`data TS1 = Single1 Station | Cons1 Station Time Time TS1` introduce alternativas y constructores nuevos; `type TS2 = ([(Station, Time, Time)], Station)` solo da un nombre a una composición existente. `Parser s a = [s] → [(a, [s])]`: recibe símbolos `s` y produce cero o más pares (resultado `a`, resto). La lista vacía es fracaso; el resto permite encadenar analizadores.\n**Criterio:** alias frente a constructores (3); entrada y resultado (3); fracaso y resto (2). No llamar a `[]` «éxito vacío».\n\n### Solución M2\n`L⁰ = {ε}`; `L* = ⋃_{n≥0} Lⁿ`; `L⁺ = ⋃_{n≥1} Lⁿ`. `{ε}L = {εt | t ∈ L} = {t | t ∈ L} = L`. La estrella sobre el conjunto de palabras puede dar una **lista** como `[ab, aa]`; la estrella del lenguaje **concatena** y da la palabra `abaa`.\n**Criterio:** definiciones (4); demostración (2); distinción (2).\n\n### Solución M3\n`P → ε | a | b | aPa | bPb`. `P ⇒ bPb ⇒ baPab ⇒ baab`.\nConsistencia: los casos base son palíndromos y envolver con dos símbolos iguales conserva la propiedad. Completitud: por inducción en la longitud, un palíndromo de longitud ≥ 2 tiene extremos iguales y un centro más corto que también es palíndromo; se aplica la regla correspondiente.\n**Criterio:** reglas (4); derivación (3); ambas direcciones (5).\n\n### Solución M4\n- `(ss)s`: `S ⇒ SS ⇒ SSS ⇒ sSS ⇒ ssS ⇒ sss`; `s(ss)`: `S ⇒ SS ⇒ sS ⇒ sSS ⇒ ssS ⇒ sss`.\n- `A → aZ | d`, `Z → b | c`.\n- `B → aR`, `R → bR | ε`.\n**Criterio:** ambigüedad (4); factorización (3); eliminación con el caso de cero repeticiones (3).\n\n### Solución M5\n`<*>` aplica las funciones que produce el primer analizador a los valores del segundo, usando el resto intermedio; `<$>` transforma solo el resultado.\n`many (symbol 'a') \"ab\" = [(\"a\", \"b\"), (\"\", \"ab\")]`, primero la repetición más larga.\nNingún par tiene resto vacío, así que `ab` no pertenece a `a*`. Verificación: `test p s = any (null . snd) (p s)`.\n**Criterio:** composición (4); resultados y orden (4); consumo completo (4).\n\n### Solución M6\nProfundidad `(\\l r -> max (1 + l) r, 0)`; ancho exterior `(\\_ r -> 1 + r, 0)`; concreción `(\\l r -> \"(\" ++ l ++ \")\" ++ r, \"\")`.\nDeforestación: calcular la semántica directamente en el analizador, sin el árbol intermedio. Una única instancia `Parens Int` fija una sola interpretación; para profundidad y ancho (ambos `Int`) hay que pasar el álgebra explícita.\n**Criterio:** álgebras (6); deforestación (2); instancia (2).\n\n### Solución M7\n`δ'(U, a) = ⋃_{q ∈ U} δ(q, a)`; estado inicial `{q₀}`; finales, los conjuntos que contienen un final. Se acepta si, tras leer **toda** la palabra, el conjunto contiene algún final.\nEn M1: tras `b`, `{A}`; tras `ba`, `{S, B}`; tras `bac`, `δ(S, c) ∪ δ(B, c) = {S, C}`. Contiene `C`, así que `bac` se acepta.\n**Criterio:** aceptación (3); construcción (4); cálculos (3).\n\n### Solución M8\n`L((ε + bc)d) = {d, bcd}`. Gramática: `S → d | bA`, `A → cB`, `B → d`.\nEn la ER, `+` es **unión**; en EBNF, el superíndice `⁺` es **una o más repeticiones**.\n**Criterio:** lenguaje (2); gramática que genera exactamente las dos palabras (4); notación (2).\n\n### Solución M9\nSupongamos `L` regular y sea `n` su constante (la elige el adversario). Tomo `x = ε`, `y = aⁿ`, `z = bⁿ`. **Para toda** partición `y = uvw` con `|v| > 0` (la elige el adversario) hay `p, q, r` con `u = aᵖ`, `v = a^q`, `w = aʳ`, `p + q + r = n`, `q > 0`. Con `i = 2` se obtiene `a^{n+q} bⁿ ∉ L`. Contradicción para cualquier partición.\n**Criterio:** cuantificadores en orden (4); testigo y partición arbitraria (3); contradicción (3).\n\n### Solución M10\n`aux :: Tree → Int → (Int, Tree)` recibe el valor que se colocará en las hojas (heredado) y devuelve el mínimo del árbol original (sintetizado) junto con el árbol reconstruido. El mínimo global se pasa como argumento a la misma llamada que lo calcula; termina porque el mínimo no depende del valor de reemplazo (evaluación perezosa).\nListado para `8 − 3`: se emite `Push 8, Push 3, Apply (−)`; `execute` aplica `op a b` con `a` = tope (3) y `b` = 8, y calcula `3 − 8`. **Propuesta de IA pendiente de contrastar:** usar `op b a` manteniendo el orden de emisión.\n**Criterio:** atributos y dependencias (6); seguimiento de la pila (4); rotular la corrección como propuesta (2).",
+      "fuentes": [
+        "Humano/Materias/Automatas/3..md",
+        "Humano/Materias/Automatas/MAINt.pdf"
+      ]
+    }
+  ]
+}

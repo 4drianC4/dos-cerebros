@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:22:17.429714+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo con las diez notas de IHC; se señalan notas incompletas y erratas. Heurísticas de Nielsen, ISO 9241-210 y color marcados como propuesta de IA. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/ihc/Apuntes/curso-integrado.md",
+    "Humano/Estudio/ihc/Observaciones/curso-integrado.md",
+    "Humano/Estudio/ihc/Practicas/curso-integrado.md",
+    "Humano/Estudio/ihc/Simulacros/curso-integrado.md",
+    "Humano/Estudio/ihc/Soluciones/curso-integrado.md"
+  ]
+}

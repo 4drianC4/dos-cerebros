@@ -1,0 +1,53 @@
+LP ^rLeXvn9S
+
+Procedurales ^OBj6yeTu
+
+Declarativos ^k62TAZNM
+
+Funcional ^73H0CKVP
+
+Lógica
+Prolog ^Pq7k7OT2
+
+Lenguajes de programación formal ^b2XFd00I
+
+Pascal
+C
+Fortran
+Algol
+
+
+
+
+
+Imperativos ^wtVa9SEe
+
+Eiffel
+Smalltalk
+Simula
+
+
+
+
+
+
+O.O ^jQL4jukp
+
+F#
+Haskell
+M
+Gofer
+Miranda
+
+
+
+
+Funcional ^slK4CC49
+
+prolog
+
+
+
+
+
+Lógico ^5xLyAv0V

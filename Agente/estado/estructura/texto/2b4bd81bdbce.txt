@@ -1,0 +1,198 @@
+ESTRUCTURA Y SEMÁNTICA
+    DE LENGUAJES DE
+    PROGRAMACIÓN
+
+CAP. 2. NOMBRE, ENLACES Y
+         AMBIENTES
+           UMSS
+ Nombre (Identificador)
+• El término identificador a menudo se usa indistintamente con nombre.
+
+Problemas de diseño
+• Los siguientes son los principales problemas de diseño para los nombres:
+
+• ¿Los nombres distinguen entre mayúsculas y minúsculas?
+
+• ¿Las palabras especiales del lenguajes son palabras reservadas o palabras clave?
+
+• Los nombres en la mayoría de los lenguajes de programación tienen la misma
+
+forma: una letra seguida de una cadena que consta de letras, dígitos y caracteres de
+subrayado.
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   2
+Nombres
+Todos los nombres de variables en PHP deben comenzar con un signo
+de dólar.
+En Perl, el carácter especial al principio del nombre de una variable, $,
+@, o %, especifica su tipo (aunque en un sentido diferente que en otros
+lenguajes).
+En Ruby, los caracteres especiales al principio del nombre de una
+variable, @ o @@, indican que la variable es una instancia o una
+variable de clase
+                         UMSS - Ing. Informática - Patricia Elizabeth Romero R.   3
+ Variable
+• Una   variable de programa es una abstracción de una celda de
+ memoria de computadora o colección de celdas.
+
+• Una variable se puede caracterizar como un séxtuple de atributos:
+
+        (nombre, dirección, valor, tipo, duración y alcance).
+
+Aunque esto puede parecer demasiado complicado para un concepto
+aparentemente tan simple, proporciona la forma más clara de explicar
+los diversos aspectos de las variables.
+                            UMSS - Ing. Informática - Patricia Elizabeth Romero R.   4
+ENLACES Y AMBIENTES
+La interpretación de cada parte de un programa depende de lo que
+los identificadores significan dentro de un contexto o ambiente.
+
+
+• Un enlace es una asociación entre el identificador y la entidad que
+ éste denota.
+
+
+• Un ambiente es una correspondencia parcial de identificadores
+ hacia entidades que ellos denotan, un ambiente es un conjunto
+ de enlaces.
+
+                        UMSS - Ing. Informática - Patricia Elizabeth Romero R.   5
+UMSS - Ing. Informática - Patricia Elizabeth Romero R.   6
+BLOQUE
+• Un bloque es cualquier frase de programa que delimita el
+ alcance de cualquier declaración que éste pueda contener.
+• Un programa puede dividirse en varias partes, cada una de estas
+ partes está delimitada por ciertos símbolos: En C++ y Java por { },
+ en Pascal y Ada por begin y end, en Python los espacios a la
+ izquierda, etc., los bloques determinan la interpretación y el
+ tiempo de vida de las variables, por lo tanto es importante
+ definirlo.
+
+
+                       UMSS - Ing. Informática - Patricia Elizabeth Romero R.   7
+BLOQUE
+
+
+
+
+         UMSS - Ing. Informática - Patricia Elizabeth Romero R.   8
+ALCANCE O
+ÁMBITO
+Cada enlace tiene un cierto
+alcance, el cual es la porción de
+texto de programa donde cada
+declaración es efectiva, los
+alcances de los identificadores
+están directamente relacionados
+a los bloques en los programas.
+
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   9
+Contextos de los identificadores
+• Ocurrencia de enlace, es la ocurrencia de identificador en el punto donde
+ este fue declarado, por ejemplo:
+                                            int a;
+
+
+• Ocurrencia aplicada, es la ocurrencia del identificador donde éste denota
+ una entidad, por ejemplo:
+                                       cout << a;
+
+
+
+                          UMSS - Ing. Informática - Patricia Elizabeth Romero R.   10
+REGLAS SOBRE LOS ALCANCES
+
+
+
+
+          UMSS - Ing. Informática - Patricia Elizabeth Romero R.   11
+REGLAS SOBRE LOS ALCANCES
+• Enlace estático o ámbito estático. El cuerpo de la función es evaluado en el
+ ambiente de la definición de la función. En el ejemplo anterior, en este punto
+ s denota 2, de manera que escala(h) siempre devolverá el valor de h doblado,
+ sin importar de donde sea llamada la función.
+
+• Enlace dinámico o ambiente dinámico. El cuerpo de la función es evaluada
+ en el ambiente de la llamada de la función. Por lo tanto, la llamada a la
+ función escala(h) en el punto (1) devuelve el valor por 2, puesto que s denota
+ 2 en ese punto. Por otro lado, la llamada de la función escala(h) en el punto
+ (2) retorna el valor de h triplicado, puesto que s denota 3 en ese punto.
+
+
+                           UMSS - Ing. Informática - Patricia Elizabeth Romero R.   12
+REGLAS SOBRE LOS ALCANCES
+
+
+
+
+          UMSS - Ing. Informática - Patricia Elizabeth Romero R.   13
+ DECLARACIÓN
+• Una declaración es una frase de programa que será elaborada para producir
+ enlaces.
+• Tipos de declaraciones:
+  • Definiciones, es una declaración simple cuyo único efecto es producir enlaces.
+
+
+
+
+   • Declaraciones de variables y tipos
+
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero R.   14
+ TIPOS DE DECLARACIONES
+• Declaraciones colaterales, en una declaración colateral, “D1 and D2”, las sub-
+  declaraciones D1 y D2 son independientes una de la otra, es decir, no pueden
+  utilizar un enlace producido de la otra sub-declaración.
+
+
+
+
+                            UMSS - Ing. Informática - Patricia Elizabeth Romero R.   15
+ TIPOS DE DECLARACIONES
+• Una declaración secuencial está escrita de la forma “D1;D2”. Su efecto es
+
+ elaborar sub-declaraciones D1 seguidas de las sub-declaraciones D2,
+ permitiendo a los enlaces producidos por D1 ser usados en D2.
+
+
+
+
+                            UMSS - Ing. Informática - Patricia Elizabeth Romero R.   16
+  TIPOS DE DECLARACIONES
+• Declaraciones recursivas, es una que usa los mismos enlaces que produce.
+
+
+
+
+                            UMSS - Ing. Informática - Patricia Elizabeth Romero R.   17
+CLASES DE BLOQUES SEGÚN SU
+CONTENIDO
+Tiene sentido permitir a las declaraciones ser locales para la ejecución de un
+comando, igualmente tiene sentido permitir a las declaraciones ser locales a
+la evaluación de una expresión.
+• Un bloque comando contiene una declaración y un comando, los enlaces
+  producidos por la declaración. Son usados solamente para la ejecución del
+  comando.
+                                                    {DC}
+En Ada:
+D; begin C; end;
+if m>n then begin var aux:integer; aux:=m; m:=n; n:=aux; end;
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero R.   18
+CLASES DE BLOQUES SEGÚN SU
+CONTENIDO
+Un bloque expresión, contiene una declaración y una expresión, los enlaces
+producidos por la declaración son solamente utilizados para evaluar esa
+expresión.
+
+    Bloque expresión
+                   let D in E
+
+
+
+
+                                UMSS - Ing. Informática - Patricia Elizabeth Romero R.   19
+

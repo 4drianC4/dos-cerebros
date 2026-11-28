@@ -1,0 +1,171 @@
+{
+  "id": "20261126T134832-bc30aba2",
+  "materia": "ihc",
+  "fecha_utc": "2026-11-26T13:48:32.820628+00:00",
+  "primaria": "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "0869d6989c5a",
+      "ruta": "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md",
+      "sha256": "22ba5ba28be4da5aab9d4a5717104995dcb2c1b32871fde4e61f6b3117a1c9c5",
+      "bytes": 25,
+      "estado": "texto_markdown",
+      "caracteres": 24,
+      "extraccion": "Agente/estado/ihc/texto/0869d6989c5a.txt"
+    },
+    {
+      "id": "9b8780da1f47",
+      "ruta": "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+      "sha256": "56cdbb9b553036bd91820cc60a9b898e578fab51673914178e88c35be747de81",
+      "bytes": 665,
+      "estado": "texto_markdown",
+      "caracteres": 655,
+      "extraccion": "Agente/estado/ihc/texto/9b8780da1f47.txt"
+    },
+    {
+      "id": "bf068cc6b70f",
+      "ruta": "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+      "sha256": "fc17c2169cde1ca41701d4d5f1c8c603da48b04c1ef07662f88577471004a9d4",
+      "bytes": 1809,
+      "estado": "texto_markdown",
+      "caracteres": 1788,
+      "extraccion": "Agente/estado/ihc/texto/bf068cc6b70f.txt"
+    },
+    {
+      "id": "ea9e1c21b015",
+      "ruta": "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md",
+      "sha256": "ffa461d29e592b696183b3edc19f4a6bddbb4b81845cc6784f4444c2f32cdb5c",
+      "bytes": 971,
+      "estado": "texto_markdown",
+      "caracteres": 959,
+      "extraccion": "Agente/estado/ihc/texto/ea9e1c21b015.txt"
+    },
+    {
+      "id": "9cba5024d33e",
+      "ruta": "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+      "sha256": "dda77b89601c542e286bc80e3deabe06f035df010f005d5f806c1c6b1f51dd18",
+      "bytes": 3041,
+      "estado": "texto_markdown",
+      "caracteres": 3000,
+      "extraccion": "Agente/estado/ihc/texto/9cba5024d33e.txt"
+    },
+    {
+      "id": "7462d98f8b7f",
+      "ruta": "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md",
+      "sha256": "e2a895cfdc48c0b5a6f8f8d2d72d7ade11aad2a69cc0d9c9b6446ca97e1f5bb8",
+      "bytes": 301,
+      "estado": "texto_markdown",
+      "caracteres": 297,
+      "extraccion": "Agente/estado/ihc/texto/7462d98f8b7f.txt"
+    },
+    {
+      "id": "ceb94d510373",
+      "ruta": "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+      "sha256": "20ed5b8f7d8014f6a0b51662faa571ff5e51c4939f1f77ca183a27f31eb48d45",
+      "bytes": 701,
+      "estado": "texto_markdown",
+      "caracteres": 693,
+      "extraccion": "Agente/estado/ihc/texto/ceb94d510373.txt"
+    },
+    {
+      "id": "62b4496bd86b",
+      "ruta": "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md",
+      "sha256": "335fe12781b297f9d1b3e58bd0c04896aaed4a2040b3d369e75e1147073b7b5f",
+      "bytes": 248,
+      "estado": "texto_markdown",
+      "caracteres": 245,
+      "extraccion": "Agente/estado/ihc/texto/62b4496bd86b.txt"
+    },
+    {
+      "id": "992ef0d6845a",
+      "ruta": "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+      "sha256": "8e8db3d6438432dd3fee9167d464b7df34b4a242ebc470a0665e82f6afbd1fd8",
+      "bytes": 465,
+      "estado": "texto_markdown",
+      "caracteres": 460,
+      "extraccion": "Agente/estado/ihc/texto/992ef0d6845a.txt"
+    },
+    {
+      "id": "e6a66c28e706",
+      "ruta": "Humano/Materias/Interacción Humano Computador/introducción.md",
+      "sha256": "8ba81f96d1fca428f14a8910b4ecab71d8aeedda97fb04e9ad85f8f82c23ec06",
+      "bytes": 850,
+      "estado": "texto_markdown",
+      "caracteres": 832,
+      "extraccion": "Agente/estado/ihc/texto/e6a66c28e706.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 01 Introducción a la IHC.md",
+      "sha256": "b18f15c069d4dafb8bcee3a87834bbfc080d929d471d8be86608395519116b20",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 02 El factor humano y la psicología cognitiva.md",
+      "sha256": "2eb3b82f6952be63b0cdca74c0a12c646834fbf061f9260d0ee4b2539d280936",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad.md",
+      "sha256": "cc6fa1eff66f148123b76b9c4895b85ebbe0fafcb8b8eea3cf4500478d6dee4c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 04 Percepción visual, color y principios de la Gestalt.md",
+      "sha256": "d5eb6af3b559ab96dc9e54023f4a66e07dacb94019dd148cd30fcd7db43f078b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 05 Diseño centrado en el usuario y evaluación.md",
+      "sha256": "51eb671e91a50922f8f28face3cbc9474b68b6bf4a081165fa7c024e17c67dc9",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ihc/Apuntes/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda.md",
+      "sha256": "7d2c26d15f3d4883b36e5cc551795335145f98c66f02899692b134a2ee133315",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/ihc/Observaciones/IHC - Observaciones.md",
+      "sha256": "9f7f697afe0f5554e747e6245e0c90ef75244f0cf981b0add5e42720aaa2e938",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/ihc/Practicas/IHC - Práctica.md",
+      "sha256": "798de69567f0fa0531c4a0f37f26a21cf36f42e1813d123e05ffb4225ca34f52",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/ihc/Simulacros/IHC - Simulacro.md",
+      "sha256": "8ae142ba409c402c2beb9c6c259165a43e3cd6b4a6a02ab12967d7e555821045",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/ihc/Soluciones/IHC - Soluciones.md",
+      "sha256": "472b36a79bf7ba8b709f5bea09b723478b7dd9fc4a491654028cb9deab41a134",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

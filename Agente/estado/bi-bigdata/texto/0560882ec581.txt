@@ -1,0 +1,4 @@
+1. Enriquecimiento de datos: La minería de datos puede proporcionar conocimiento adicionalqque se incorpore a los informes y paneles BI. 
+2. Predicción y Optimización: La DM ayuda a identificar patrones que predicen comportamientos. 
+3. Descubrimiento de Datos: DM puede descubrir relaciones inesperadas o tendencias emergentes en los datos para guiar la BI. 
+4. Segmentación de clientes: La DM identifics segmentos de clientes basados en comportamientos u carscteristicas comunes útiles para estrategias de marketing. 

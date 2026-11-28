@@ -1,0 +1,48 @@
+{
+  "id": "20261120T181712-430c6f92",
+  "materia": "npl",
+  "fecha_utc": "2026-11-20T18:17:12.689521+00:00",
+  "primaria": "Humano/Materias/NPL/Teoría.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "ec87fb23a237",
+      "ruta": "Humano/Materias/NPL/Teoría.md",
+      "sha256": "459767e38993cf0a3295c52341da7534fa733c2bcc0b2fc7e8aafcd116fe1d09",
+      "bytes": 1114,
+      "estado": "texto_markdown",
+      "caracteres": 1095,
+      "extraccion": "Agente/estado/npl/texto/ec87fb23a237.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/npl/Observaciones/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/npl/Practicas/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/npl/Simulacros/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/npl/Soluciones/curso-integrado.md",
+      "sha256": null
+    }
+  ],
+  "comentario": null,
+  "criterios_sha256": "d0ddd09e90bb8671d82c42dca5d3cf9b344164fe05f930271f2ab432e75bfdc0",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,17 @@
+En matemáticas
+fac n = n * fac(n-1) ^LpCM2wpo
+
+ecuación 1 ^eSr5bQ8k
+
+calculo lambda ^NCXYpWwh
+
+pero no tenemos el macro fac,
+además las funciones no tienen nombre ^hLKxdJmw
+
+Ecuación 2 ^uBMPMZAS
+
+Comprobar ^PyTKI2Pp
+
+por ecuación 1 ^fSn84nty
+
+por ecuación 2 ^VtvCJl2o

@@ -1,0 +1,196 @@
+{
+  "materia": "automatas",
+  "fecha_utc": "2026-11-20T18:16:27.011003+00:00",
+  "fuentes": [
+    {
+      "id": "88a5d9b640c1",
+      "ruta": "Humano/Materias/Automatas/3..md",
+      "sha256": "53e28d6252b5f373c2a62e4088959c9f5238de7d5a4056aafcdf9ece989a17ef",
+      "bytes": 287,
+      "estado": "texto_markdown",
+      "caracteres": 287,
+      "extraccion": "Agente/estado/automatas/texto/88a5d9b640c1.txt"
+    },
+    {
+      "id": "44a35e04fc33",
+      "ruta": "Humano/Materias/Automatas/CamScanner 17-07-2025 16.51.pdf",
+      "sha256": "2b98303e8b0457be12e1c72d532746b5df70500f59fd816505331014e0f0c720",
+      "bytes": 20870139,
+      "estado": "pendiente_ocr",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/44a35e04fc33.txt"
+    },
+    {
+      "id": "88d8e79588a1",
+      "ruta": "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+      "sha256": "bfc3baad1a8cade9134eaf2801c48c926ac482b733f7e14bb1060cc9c3499359",
+      "bytes": 469447,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 434,
+      "extraccion": "Agente/estado/automatas/texto/88d8e79588a1.txt"
+    },
+    {
+      "id": "1d1849a0ea2a",
+      "ruta": "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+      "sha256": "132317a2cffffda8164b4c7f95b19eeefd54c57da9890cb4bde0dedfb3d7e359",
+      "bytes": 3160,
+      "estado": "texto_markdown",
+      "caracteres": 3108,
+      "extraccion": "Agente/estado/automatas/texto/1d1849a0ea2a.txt"
+    },
+    {
+      "id": "136fbf59a5c6",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20250710195543_213.png",
+      "sha256": "956817906629bdb9a6d3ee51739b1380de63f6551418b09b0f05102fa173a4e0",
+      "bytes": 31837,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/136fbf59a5c6.txt"
+    },
+    {
+      "id": "cd40e63f8e27",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20250710200052_079.png",
+      "sha256": "d863e33968fad7fdaa366cfab16e11e54a29cb73a7be31ff556b7fd62d8fa3b1",
+      "bytes": 14372,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/cd40e63f8e27.txt"
+    },
+    {
+      "id": "3dd01d9ba944",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20250711153652_335.png",
+      "sha256": "22a1e015d1e342a60723d92165706d10edc14c74501db1496806e289d045b7db",
+      "bytes": 26534,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/3dd01d9ba944.txt"
+    },
+    {
+      "id": "4117fc5bc4dd",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20250711153805_740.png",
+      "sha256": "a5221ebd41db2e0c08a360a6331cd196e0b4984985d438520b6bf2e41555e3ed",
+      "bytes": 35503,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/4117fc5bc4dd.txt"
+    },
+    {
+      "id": "700ecb371121",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20250711153926_337.png",
+      "sha256": "052aa234b46b8670473b4dc8f1f0fbed85f18b2276b4285d0cef024518f42379",
+      "bytes": 49043,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/700ecb371121.txt"
+    },
+    {
+      "id": "7289fb6ff362",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20251118100027_240.png",
+      "sha256": "ee2dd17e1ef3340ab088b324971378f6f36e000785c577f4492928b945b059b5",
+      "bytes": 22139,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/7289fb6ff362.txt"
+    },
+    {
+      "id": "bbae966a345a",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20251118101849_719.png",
+      "sha256": "2334d1b0d1b3d812fd1753f1393a45ad1a256306e7be952cb81e51d927865bff",
+      "bytes": 22014,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/bbae966a345a.txt"
+    },
+    {
+      "id": "79f57d085d91",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted Image 20251118102940_365.png",
+      "sha256": "d7ae69780cab894b4ab9ba1b61859c4389d4b3832f446b4366a34f054520863b",
+      "bytes": 8992,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/79f57d085d91.txt"
+    },
+    {
+      "id": "e93b6d50e4b8",
+      "ruta": "Humano/Materias/Automatas/Imagenes/Pasted image 20250712165449.png",
+      "sha256": "f24d73bdd88509f247f2bf3ca2e844176eff05ca191f7ec53e5d83d0459ceb56",
+      "bytes": 6189,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/automatas/texto/e93b6d50e4b8.txt"
+    },
+    {
+      "id": "a0f18060b3e8",
+      "ruta": "Humano/Materias/Automatas/MAINt.pdf",
+      "sha256": "369ceaab9ed1bbf8ac22f737464d508871a7e2a00547b2d036ca8b6f87d71813",
+      "bytes": 924300,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 448640,
+      "extraccion": "Agente/estado/automatas/texto/a0f18060b3e8.txt"
+    },
+    {
+      "id": "ccde20d13131",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+      "sha256": "ef4f56f6e97fc3506f740624ba420ceaf1e2bfe83fb6927f6b6667c533a8cb82",
+      "bytes": 90130,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 60,
+      "extraccion": "Agente/estado/automatas/texto/ccde20d13131.txt"
+    },
+    {
+      "id": "8e43ed7c139b",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+      "sha256": "a9275802b58330b1af4d428d85870ce785dc215d5aef368eddfafcfcae88cdfd",
+      "bytes": 199173,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 271,
+      "extraccion": "Agente/estado/automatas/texto/8e43ed7c139b.txt"
+    },
+    {
+      "id": "77a8a8f751fc",
+      "ruta": "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+      "sha256": "ebf3c22eaeb43ea0219fc32c119fa9e4085922abcac83e4a89175786a9c9a8b4",
+      "bytes": 82645,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/77a8a8f751fc.txt"
+    },
+    {
+      "id": "eae9722f7ab1",
+      "ruta": "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+      "sha256": "9686a4b02dd7fd912b33b49df98cd6f1c625a135affa8e57c9f306f921436dfe",
+      "bytes": 397435,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 65,
+      "extraccion": "Agente/estado/automatas/texto/eae9722f7ab1.txt"
+    },
+    {
+      "id": "982aa09cb525",
+      "ruta": "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+      "sha256": "a43651587a16279ea1848e23b75551107b4364e64cb88326bd6607f89299f759",
+      "bytes": 107885,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/982aa09cb525.txt"
+    },
+    {
+      "id": "24a563f93666",
+      "ruta": "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+      "sha256": "81809f1a8dbd69754df30d398819a1b61359ed80a19d792921e3549df4230247",
+      "bytes": 11562,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1211,
+      "extraccion": "Agente/estado/automatas/texto/24a563f93666.txt"
+    },
+    {
+      "id": "445984d6c70f",
+      "ruta": "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+      "sha256": "d718f1da8eda3f012a01674ad474b4b0aaf32638d671b23a3883bb7d55c32191",
+      "bytes": 248237,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/445984d6c70f.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

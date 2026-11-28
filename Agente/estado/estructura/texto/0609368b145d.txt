@@ -1,0 +1,31 @@
+asignaciones, tienen la forma V=E o V:=E ^oCcBzrld
+
+esta es la comparación
+en c++ o java "==" ^yCbAE4CI
+
+def fac(n)
+    f=1 ^tRe9o3IE
+
+asignacion simultanea: ^8mo6JNXU
+
+asignacion multiple: V1=V2=0 ^zYRoepJF
+
+los comandos colaterales como: ^v1Wshkbe
+
+antes de esto n=0 ^vnDyQj1c
+
+se dan 2 opciones
+n=7    n + 1 -> 7 + 1
+n=0    n + 1 -> 0 + 1 ^QxXPajVx
+
+puede que al tener comandos colaterales no sabremos el orden pero 
+saldran resultados
+si se puede predecir una secuencia de pasos se tiene una computacion
+deterministica si no es no deterministica
+
+una CDN puede tener una efecto neto predecible
+no sabes los pasos , pero si puedes predecir el resultado
+
+ejemplo:
+            comando colateral  n = 7, n = n + 1 no sabemos el efecto
+                                    a = 8, b = 0 si podemos predecir el resultado ^YmcLoDDS

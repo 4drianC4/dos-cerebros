@@ -1,0 +1,39 @@
+- a
+- b
+- c ^NhXXtNGX
+
+- 1
+- 2 ^HqrvCVru
+
+# S = 3 ^WnNEAFAk
+
+Sea S un tipo ^ZWgiNeD1
+
+Sea T un tipo ^ueb6NecL
+
+La cardinalidad de S es igual a 3 ^es5YbW1m
+
+# T = 2 ^RzD7I2b6
+
+SxT ^noir4kzf
+
+#(SxT)=6
+#(SxT)= #S*#T ^fW1S2sjU
+
+Tipo Compuesto ^D78RTqg0
+
+{....,(Joel, Castro, 21, 70702666),(Jose, Perez, 20,69333176),...} ^fO88n170
+
+SxT={(x,y)|x E S and y E T} ^mjvpc5cw
+
+(a 1) ^TickOKbD
+
+a 2 ^cMJHH9Ht
+
+b 1 ^AJ6l2usM
+
+b 2 ^CNIqdVNA
+
+c 1 ^nTLiugi1
+
+c2 ^GCAZEzQq

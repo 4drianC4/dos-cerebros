@@ -1,0 +1,2 @@
+Ayuda a las organizaciones a comprender tendencias, patrones y perspectivas de mercado, lo que les permite tomar decisiones estrategicamente fundamentadas. 
+Esta tecnología abarca procesos como la extracción, transformación y carga de datos, así también como el análisis, la visualización y generación de informes para proporcionar una visión integrsl de los datos empresariales.

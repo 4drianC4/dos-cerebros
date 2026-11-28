@@ -1,0 +1,70 @@
+{
+  "materia": "robotica",
+  "fecha_utc": "2026-11-20T18:16:28.138812+00:00",
+  "fuentes": [
+    {
+      "id": "7198f1748db2",
+      "ruta": "Humano/Materias/Robótica/Capítulo 1.md",
+      "sha256": "51faf88122fc51cf7781c960c3d6fab04c2ebc97712b5eae3ccc76e38d819916",
+      "bytes": 12278,
+      "estado": "texto_markdown",
+      "caracteres": 12047,
+      "extraccion": "Agente/estado/robotica/texto/7198f1748db2.txt"
+    },
+    {
+      "id": "f0ef0bb7d46a",
+      "ruta": "Humano/Materias/Robótica/Capítulo 2.md",
+      "sha256": "548745b9f775d4d40196da379bdedc94d7ce2309ebe3fb18df2fff5f6a3f06b9",
+      "bytes": 12222,
+      "estado": "texto_markdown",
+      "caracteres": 12028,
+      "extraccion": "Agente/estado/robotica/texto/f0ef0bb7d46a.txt"
+    },
+    {
+      "id": "dde08190f933",
+      "ruta": "Humano/Materias/Robótica/DRONES.md",
+      "sha256": "bbed60a1e5d798e9f5ecffdfd1fadd3eb8a00e125b40b9a5e2d5857344e54e93",
+      "bytes": 19866,
+      "estado": "texto_markdown",
+      "caracteres": 19532,
+      "extraccion": "Agente/estado/robotica/texto/dde08190f933.txt"
+    },
+    {
+      "id": "bfb55073c054",
+      "ruta": "Humano/Materias/Robótica/Exoesqueletos.md",
+      "sha256": "559ba8bccc13a1f95ebc5212d48eeb0b3f7dc4ae924d6b2fdf8cba9998f179f8",
+      "bytes": 31875,
+      "estado": "texto_markdown",
+      "caracteres": 31436,
+      "extraccion": "Agente/estado/robotica/texto/bfb55073c054.txt"
+    },
+    {
+      "id": "193e200ab748",
+      "ruta": "Humano/Materias/Robótica/Nanorobótica.md",
+      "sha256": "3e35c3b827400fcbdb626e83cdb651fb9d2230cc4742643e702047bc497eae98",
+      "bytes": 41420,
+      "estado": "texto_markdown",
+      "caracteres": 40502,
+      "extraccion": "Agente/estado/robotica/texto/193e200ab748.txt"
+    },
+    {
+      "id": "15b1dd31fbdb",
+      "ruta": "Humano/Materias/Robótica/Robots militares.md",
+      "sha256": "a0d530dbef8ab0b64c120982571e56d8e17cdacdf5d87e9bd35af548a08662e6",
+      "bytes": 32723,
+      "estado": "texto_markdown",
+      "caracteres": 32103,
+      "extraccion": "Agente/estado/robotica/texto/15b1dd31fbdb.txt"
+    },
+    {
+      "id": "bc19edb72204",
+      "ruta": "Humano/Materias/Robótica/TAREAS.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/robotica/texto/bc19edb72204.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

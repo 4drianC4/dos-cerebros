@@ -1,0 +1,739 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema (12 temas) y simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "## Estructura y semántica\n- **Estructura (sintaxis):** la forma de los programas, qué frases son válidas.\n- **Semántica:** el significado, cómo se comporta el programa al ejecutarse.\n\n## Lenguaje de programación\nConjunto de notaciones para describir instrucciones de forma legible **para la computadora y para otras personas**.\n\n## Traductores\n| Concepto | Qué es |\n|---|---|\n| Código fuente | texto en lenguaje de alto nivel escrito por el programador |\n| Código objeto | resultado binario o de máquina de traducir el fuente (aún sin enlazar) |\n| Código ejecutable | código final, enlazado, que la máquina ejecuta |\n\n- **Compilador:** traduce **todo** el programa antes de ejecutarlo; detecta muchos errores antes de correr y produce código rápido (C, Rust, Go).\n- **Intérprete:** traduce y ejecuta **sentencia por sentencia** (Python, Ruby clásicos, Bash). Más flexible, generalmente más lento.\n- **Transpilador:** traduce de un lenguaje de alto nivel a **otro de alto nivel** (TypeScript → JavaScript, Babel de JS moderno a JS antiguo).\n- ➕ **Enfoques mixtos:** Java compila a *bytecode* que ejecuta la JVM con compilación JIT; C# usa .NET CLR.\n\n**Entorno de programación:** editor, compilador, enlazador, depurador… (un IDE los integra).\n\n## Por qué estudiar conceptos de lenguajes\n1. Elegir el lenguaje adecuado para cada problema.\n2. Aprender lenguajes nuevos más rápido (los conceptos se repiten).\n3. Expresar mejor las ideas: el lenguaje que conocemos limita cómo pensamos las soluciones.\n4. Comunicarse con precisión con otros profesionales.\n5. Entender el diseño (sintaxis y semántica) y poder diseñar lenguajes.\n6. Mantenerse actualizado: los conceptos sobreviven a las tecnologías.\n\n## Paradigmas\n| Paradigma | Idea | Conceptos | Lenguajes |\n|---|---|---|---|\n| Imperativo | secuencia de comandos que **cambian el estado** | variables, asignación, ciclos | C, Pascal |\n| Orientado a objetos | objetos que encapsulan estado y operaciones y se comunican por **mensajes** | clases, herencia, polimorfismo, encapsulación | Java, C#, Smalltalk |\n| Funcional | computar es **evaluar funciones** matemáticas, sin cambiar datos | funciones de primera clase, recursión, cálculo λ | Haskell, ML, Scheme |\n| Lógico | describir **hechos y reglas**; un motor de inferencia responde consultas | cláusulas de Horn, unificación | Prolog, Datalog |\n| Multiparadigma | combina varios | | Kotlin (POO + funcional), Python, Scala, Ruby |\n\n➕ Los paradigmas imperativo y OO son **imperativos** (dicen *cómo*); funcional y lógico son **declarativos** (dicen *qué*).\n\n## ➕ Otras formas de clasificar lenguajes\n- Por nivel: bajo (ensamblador) / alto.\n- Por generación: 1GL (máquina) … 4GL (SQL) … 5GL (lógicos).\n- Por tipado: estático/dinámico; fuerte/débil.\n- Por ejecución: compilados / interpretados / híbridos.\n- Por propósito: general / dominio específico (SQL, HTML, LaTeX). También no-code, low-code y code (pregunta de examen): no-code y low-code aceleran el desarrollo para casos estándar pero limitan la personalización y generan dependencia de la plataforma.\n\n## La crítica de Dijkstra (charla de clase)\nDijkstra criticó enseñar con lenguajes muy básicos (BASIC, con `GOTO`): crean hábitos que dificultan entender estructuras, reutilización y optimización. Defendió la **programación estructurada**.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/TiposDeClasificacion.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/paradigmasLP.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/LenguajesDeProgramacion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Valores y tipos compuestos",
+      "contenido": "## Valor y tipo\n- **Valor:** entidad que existe durante el cómputo: se puede **evaluar**, **almacenar**, pasar como **parámetro**, devolver y ser **componente** de una estructura.\n- **Tipo:** conjunto de valores **con operaciones** que se aplican uniformemente a ellos. Ejemplos: `Bool = {true, false}`; enteros pequeños `{−10, …, 10}`.\n- `{true, 'a', 1, 2}` no es un tipo primitivo, pero puede verse como un valor de un tipo **compuesto** (por ejemplo, una unión).\n\n**Cardinalidad** `#T`: cuántos valores tiene el tipo. Sirve para razonar sobre los tipos compuestos.\n\n## Tipos primitivos\nSus valores **no se pueden descomponer**: enteros, reales, booleanos, caracteres, enumeraciones (`{lun, mar, …}`). En SNOBOL las cadenas son primitivas.\n\n## Tipos compuestos\nSe construyen a partir de otros con unos pocos constructores:\n\n| Constructor | Notación | Cardinalidad | En los lenguajes |\n|---|---|---|---|\n| Producto cartesiano | `S × T` | `#S · #T` | registros, `struct`, tuplas |\n| Unión disyunta | `S + T` | `#S + #T` | registros variantes (Ada), `union` etiquetada, `data` de Haskell/ML |\n| Mapeo | `S → T` | `(#T)^(#S)` | arreglos, funciones |\n| Conjunto potencia | `℘(S)` | `2^(#S)` | `set` de Pascal |\n| Recursivo | `L = Unit + (T × L)` | infinita | listas, árboles (tema 03) |\n\n### Producto cartesiano\n```c\nstruct Empleado { int codigo; char* nombre; float salario; };\n```\nFormalmente `Entero × Cadena × Real`. Un valor: `(10102, \"Juan Morales\", 2300.5)`. **Tuplas homogéneas:** `Sⁿ`, con `#(Sⁿ) = (#S)ⁿ`. La tupla cero `S⁰ = Unit` tiene **un** único valor `()`.\n\n### Unión disyunta (suma etiquetada)\nUn valor es **o** de S **o** de T, y se sabe de cuál (lleva una etiqueta):\n```haskell\ndata Numero = Ent Int | Real Float          -- Entero + Real\n```\n➕ La `union` de C **no** es disyunta: no guarda etiqueta y permite leer un campo con el tipo equivocado. Por eso Ada usa registros variantes con discriminante.\n\n### Mapeo\nUn arreglo `a : array [0..9] of Bool` es un mapeo `{0..9} → Bool`: hay `2¹⁰ = 1024` arreglos posibles. Una función `par : Entero → Bool` es otro mapeo.\n\n### Conjunto potencia\n`set of {rojo, verde, azul}` tiene `2³ = 8` valores (desde `{}` hasta `{rojo, verde, azul}`).\n\n## Ejercicio tipo examen\n```c\nenum Tipo {EMAIL, TELEFONO};\nstruct Contacto { enum Tipo t; Tipo dato; union { char* cad; int num; } v; };\n```\nRepresentación formal: `{EMAIL, TELEFONO} × Tipo × (Cadena + Entero)` (opción d del examen): la `union` es una suma, el `struct` un producto.\n\n## ➕ Cálculo de cardinalidades\n`Bool = {V, F}`, `Dia = {lun, mar, mie}`:\n- `#(Bool × Dia) = 6`, `#(Bool + Dia) = 5`, `#(Dia → Bool) = 2³ = 8`, `#(Bool → Dia) = 3² = 9`, `#℘(Dia) = 8`.\n\n## ➕ Polimorfismo (politipos)\nUna **familia de tipos** se escribe con variables de tipo (letras griegas): `id : α → α`, `length : [α] → Int`. Es **polimorfismo paramétrico**: la misma función sirve para todos los tipos, pero no puede hacer operaciones que dependan del tipo concreto (pregunta de examen). El **polimorfismo ad hoc** (sobrecarga) da comportamientos distintos según el tipo (`+` para enteros y reales).",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap2p1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/productoCartesiano.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Union Disyunta.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Division de tipos.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ResolPractica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Tipos recursivos, cadenas y verificación de tipos",
+      "contenido": "## Tipos recursivos\nSe definen en términos de sí mismos, como los fractales. Una **lista de enteros** es vacía o un entero seguido de una lista:\n`ListaEnt = Unit + (Entero × ListaEnt)`\n```haskell\ndata Lista a = Vacia | Cons a (Lista a)\ndata Arbol a = Hoja | Nodo (Arbol a) a (Arbol a)\n```\nSu cardinalidad es infinita (aunque cada valor es finito). En lenguajes imperativos se implementan con **punteros** (`struct Nodo { int v; struct Nodo* sig; }`).\n\n## Cadenas\n¿Primitivas o compuestas? Depende del lenguaje:\n| Lenguaje | Cadena |\n|---|---|\n| SNOBOL, ML | primitiva |\n| Ada, C | arreglo de caracteres (C: terminado en `'\\0'`) |\n| Prolog, Haskell | lista de caracteres |\n| Java, C# | objeto de una clase (`String`, inmutable) |\n| Python | secuencia inmutable |\n\nOperaciones típicas: igualdad, concatenación, selección de caracteres o subcadenas, orden lexicográfico. ➕ Diseño: longitud fija (Pascal antiguo), limitada o dinámica.\n\n## Arreglo frente a lista\n- **Arreglo:** acceso por **índice** en O(1); tamaño normalmente fijo.\n- **Lista:** se recorre desde el inicio (O(n) para llegar al elemento i); crece y se reduce fácilmente.\n\n## Verificación de tipos\nComprobar que cada operación recibe operandos del tipo correcto.\n\n| | Tipado estático | Tipado dinámico |\n|---|---|---|\n| Cuándo | en compilación | en ejecución |\n| Ventaja | errores detectados antes, código más eficiente | flexibilidad y rapidez de desarrollo (respuesta del examen) |\n| Ejemplos | Java, C, Haskell, Rust | Python, Ruby, JavaScript, Smalltalk |\n\n- **Tipado fuerte:** no permite usar un valor como si fuera de otro tipo sin conversión explícita (Python, Haskell). **Débil:** conversiones implícitas permisivas (C, JavaScript: `\"5\" * 2 = 10`).\n- ➕ **Inferencia de tipos:** el compilador deduce los tipos sin anotaciones (Haskell, ML, `var` en C#/Java).\n- ➕ **Equivalencia de tipos:** **estructural** (mismo contenido) frente a **nominal** (mismo nombre declarado).\n\n## ➕ Ejemplo de error de tipos\n```python\n\"edad: \" + 20        # Python: TypeError en ejecución (fuerte, dinámico)\n```\n```java\nString s = \"edad: \" + 20;   // Java: válido, conversión explícita definida por el lenguaje\nint x = \"20\";               // Java: error en compilación (estático)\n```",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposRecursivos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Ejemplo cadena.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/VerificacionDeTipos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Nombres, enlaces, ambientes y alcance",
+      "contenido": "## Nombres (identificadores)\nCuestiones de diseño:\n- ¿Distingue mayúsculas y minúsculas? (C y Java sí; Pascal y SQL no).\n- ¿Palabras **reservadas** (no se pueden usar como nombre) o solo palabras **clave**?\n- Longitud máxima, caracteres permitidos.\n- Algunos lenguajes marcan el tipo en el nombre: Perl (`$escalar`, `@arreglo`, `%hash`), Ruby (`@atributo`, `$global`).\n\n## Enlaces y ambientes\n- **Enlace (binding):** asociación entre un **identificador** y una **entidad** (valor, variable, tipo, función).\n- **Ambiente:** conjunto de enlaces vigentes en un punto del programa. Ejemplo: `{n → 3, pi → 3.1416, f → función}`.\n- ➕ **Momento de enlace:** diseño del lenguaje (`+` es suma), compilación (tipo de una variable estática), carga, ejecución (valor de una variable).\n\n## Ocurrencias de un identificador\n- **De enlace (declaración):** donde se introduce: `int a;`.\n- **Aplicada (uso):** donde se usa: `a + 1`, `cout << a`.\n\n## Bloques y alcance\nUn **bloque** es una construcción que delimita el alcance de sus declaraciones. El **alcance** de una declaración es la parte del programa donde su identificador es visible. Una declaración interna **oculta** a otra con el mismo nombre de un bloque externo.\n\n## Alcance estático y dinámico\n- **Estático (léxico):** el cuerpo de una función se evalúa en el **ambiente de su definición**. Se determina leyendo el texto. Casi todos los lenguajes (C, Java, Python, Haskell).\n- **Dinámico:** el cuerpo se evalúa en el **ambiente de la llamada**. Depende de la secuencia de llamadas (Lisp antiguo, Bash, Emacs Lisp).\n\n### Ejercicio de examen\n```c\nconst int s = 2;\nint f(int x)  { return s * x; }        // (1)\nvoid p(int y) { print(f(y)); }         // (2)\nvoid q(int z) { const int s = 3; print(f(z)); }   // (3)\nint main()    { q(3); p(2); }\n```\n- **Estático:** `f` siempre ve la `s` global = 2. `q(3)` imprime `f(3) = 6`; `p(2)` imprime `4`.\n- **Dinámico:** dentro de `q`, la `s` más reciente en la pila de llamadas es 3, así que `q(3)` imprime `9`; `p(2)` imprime `4` (solo ve la global).\n\n## ➕ Tiempo de vida frente a alcance\nEl **alcance** es una propiedad del texto (dónde se ve el nombre); el **tiempo de vida** es una propiedad de la ejecución (cuándo existe la variable). Una variable `static` local en C tiene alcance local pero vive todo el programa.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Identificador.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/EnlacesYAmbientes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Alcance.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/ReglasdeAlcances.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "05 Declaraciones y bloques",
+      "contenido": "## Declaración\nFrase del programa que se **elabora** para **producir enlaces** (a diferencia de una expresión, que se evalúa para dar un valor, o un comando, que se ejecuta para cambiar el almacén).\n\n## Tipos de declaraciones simples\n- **Definición:** solo enlaza un nombre a un valor existente: `public const int MESES = 12;` Se usa para constantes y nombres de funciones.\n- **Declaración de tipo:** `type Vector = array[1..3] of Real;`\n- **Declaración de variable:** crea una variable y la enlaza: `var n = 3;` (C# infiere `int`), `var dosPi = 2 * Math.PI;` (infiere `double`).\n\n## Declaraciones compuestas\n### Colateral: `D1 and D2`\nSe elaboran **independientemente**: ninguna puede usar los enlaces de la otra. El ambiente resultante es la unión.\n```ml\nval a = 2 and b = 3        (* b no puede usar a *)\n```\n### Secuencial: `D1 ; D2`\nLos enlaces producidos por D1 **sí** se pueden usar en D2.\n```ml\nval a = 2; val b = a + 1   (* b = 3 *)\n```\n### Recursiva\nLa declaración usa los **mismos enlaces que produce**: necesaria para funciones recursivas.\n```ml\nfun fact n = if n = 0 then 1 else n * fact (n - 1)\n```\n➕ En ML `let rec`/`fun`; en Haskell todas las declaraciones de un `let` son mutuamente recursivas.\n\n> [!note] «Colateral» aparece en varios sentidos en el curso: declaración colateral (independiente), comando colateral (orden de ejecución no especificado), expresión colateral y efecto colateral (cambio de estado, tema 09). No confundirlos.\n\n## Bloques según su contenido\n- **Bloque comando** `let D in C`: contiene una declaración y un **comando**; su efecto es **modificar el almacén**.\n```c\n{ int a = 0; a++; }\n```\n- **Bloque expresión** `let D in E`: contiene una declaración y una **expresión**; produce un **valor**.\n```haskell\nlet r = 10.8; pi = 3.1416 in pi * r * r\n```\nLas declaraciones de un bloque son **locales** a él; las del bloque exterior, **globales** respecto a él.\n\n## ➕ Ejemplo de ambiente\n```pascal\nvar x: integer;           { ambiente global: x, p }\nprocedure p;\n  var y: integer;         { dentro de p: x (global), y (local), p }\nbegin ... end;\n```",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/declaracionColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionSecuencial.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionesRecursivas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/BloqueComando.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/bloqueExpresion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "06 Expresiones",
+      "contenido": "## Qué es una expresión\nFrase del programa que se **evalúa** para **producir un valor**. Su significado depende del **orden de evaluación** de operadores y operandos y de las reglas de **precedencia** y **asociatividad**.\n\nComponentes de una expresión aritmética: operadores, operandos, paréntesis y llamadas a funciones. Operadores **unarios** (`-x`, `!b`), **binarios** (`a + b`) y **ternarios** (`c ? x : y`). Notación: **infija** (`a + b`), **prefija** (`(+ a b)` en Lisp/Scheme), **posfija** (`x++`). En C, `++` y `--` son prefijos o posfijos con distinto valor: `x++` devuelve el valor anterior, `++x` el nuevo.\n\n## Cuestiones de diseño\n1. Reglas de **precedencia**: ¿qué operador se aplica primero? `(pp + sp) / 2` necesita paréntesis.\n2. Reglas de **asociatividad**: entre operadores de igual precedencia.\n3. **Orden de evaluación de los operandos.**\n4. ¿Se permiten **efectos secundarios** en operandos?\n5. ¿Hay **sobrecarga** de operadores definida por el usuario?\n6. ¿Qué **mezcla de tipos** se permite (conversiones implícitas)?\n\n## Precedencia y asociatividad\nPrecedencia habitual (de mayor a menor): `**` > `*  /  %` > `+  −` > comparaciones > `not` > `and` > `or`.\n\n- **Asociatividad izquierda:** `a − b + c − d = ((a − b) + c) − d`.\n- **Asociatividad derecha:** potencia: `2 ** 3 ** 2 = 2 ** 9 = 512` (en Python y Ruby); asignación en C: `a = b = 0`.\n\n➕ Ejemplo: `((e + 3) * a / b) / (b * 6)` con e = 1, a = 4, b = 2 → `(4 * 4 / 2) / 12 = 8 / 12 ≈ 0.667`.\n\n## Tipos de expresiones\n- **Literales** (`3`, `'a'`) y **accesos** a constantes y variables.\n- **Construcciones** (de registros o listas): `(1, \"a\")`, `[1, 2]`.\n- **Aplicaciones de función**: un operador es la denotación de una función: `a + b ≡ +(a, b)`.\n- **Condicionales:** `if x > y then y else x` (expresión, produce valor); en C, `x > y ? y : x`.\n- **Expresiones de bloque** (tema 05).\n\n## Expresión comando\nUna expresión que **además modifica el almacén** (tiene efecto colateral):\n```c\na = pi * r * r     // en C la asignación es una expresión: devuelve el valor asignado\nx++                // devuelve x y lo incrementa\n```\nPor eso en C se puede escribir `while ((c = getchar()) != EOF)`.\n\n## ➕ Evaluación en cortocircuito\nEn `a && b`, si `a` es falso no se evalúa `b`. Permite `if (p != NULL && p->v > 0)` sin error. Pascal original evaluaba ambos operandos.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/expresiones.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/ExpresionComando.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "07 Variables, almacén y comandos",
+      "contenido": "## Variable\nObjeto que **contiene un valor** que puede **inspeccionarse y modificarse**. Modela un estado del mundo real que cambia: la población actual de Cochabamba, el estado civil de María, el salario del portero. Es característica de los lenguajes **imperativos** (en los funcionales puros no existe).\n\n## Modelo abstracto de almacenamiento\n- Un **almacén** es una colección de **celdas**.\n- Cada celda está **libre** o **asignada**.\n- Una celda asignada tiene un **contenido**: un valor almacenable o *indefinido*.\n- **Tiempo de vida:** una variable local está viva mientras su bloque está activo; al salir, su celda se libera.\n\n## Tipos de variables según su tiempo de vida\n| Tipo | Se crea | Se destruye | Ejemplo |\n|---|---|---|---|\n| Global | al iniciar el programa | al terminar | variable de módulo |\n| Local (de pila) | al entrar al bloque | al salir | variable de función |\n| De montículo (heap) | explícitamente (`new`, `malloc`) | explícitamente (`delete`, `free`) o por recolector de basura | nodos de lista |\n| ➕ Persistente | sobrevive al programa | — | archivos, bases de datos |\n\n> [!warning] Corrección\n> El apunte original llama a las de montículo «variables pila o variables de montón». Son cosas distintas: las **de pila** (stack) son las locales automáticas; las **de montón** (heap) se crean y eliminan en cualquier momento y se acceden **por punteros**.\n\n## Variables compuestas y arreglos\nUna variable compuesta tiene componentes que se actualizan por separado (`v[2] := 5`). ➕ Arreglos **estáticos** (tamaño fijo en compilación), **dinámicos** (tamaño fijado al crearse) y **flexibles** (cambian de tamaño, como `ArrayList` o listas de Python).\n\n## Referencias colgantes\nUn puntero que apunta a una celda **ya liberada**. Usarla es un error grave: resultado indefinido o caída del programa (pregunta de examen).\n```c\nint* p() { int x = 10; return &x; }   // x muere al salir: puntero colgante\nint* q = malloc(sizeof(int)); free(q); *q = 5;   // uso después de liberar\n```\n➕ Lo contrario es la **fuga de memoria**: memoria asignada que ya nadie puede alcanzar y nunca se libera. Soluciones: recolector de basura (Java, Python), propiedad y préstamos (Rust), punteros inteligentes (C++).\n\n## Comandos\nFrase que se **ejecuta** para **actualizar variables** (el almacén):\n- **Salto** (`skip`), **asignación** (`x := e`; múltiple `a, b := b, a`), **llamada a procedimiento**.\n- **Secuencial** `C1; C2`; **colateral** `C1, C2` (orden no especificado; si comparten variables el resultado es no determinista); **condicional** (`if`, `case`); **iterativo** (`while`, `for`, `repeat`).\n\n➕ **Comando colateral y no determinismo:** `x := 1, x := 2` puede dejar x en 1 o 2: es «computación efectivamente no determinística».\n\n## Expresión comando\nUna expresión con efecto colateral (tema 06): `a = pi * r * r` en C es a la vez expresión (vale el área) y comando (modifica a).",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Arreglos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Comandos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/referencias-colgantes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "08 Subprogramas y paso de parámetros",
+      "contenido": "## Abstracción y subprogramas\n*Divide et impera*. Un **subprograma** encapsula un algoritmo: su **definición** describe la interfaz (nombre, parámetros) y las acciones; una **llamada** pide ejecutarlo. Abstraer es quedarse con la información relevante.\n\nCaracterísticas:\n1. Un **único punto de entrada**.\n2. Quien llama se **suspende** mientras el subprograma se ejecuta (un solo subprograma activo a la vez).\n3. Al terminar, el control **vuelve** al punto de la llamada.\n\n## Función y procedimiento\n- **Función (abstracción de expresión):** su cuerpo es una expresión; se llama para obtener un **valor** (que puede ser otra función).\n- **Procedimiento (abstracción de comando):** su cuerpo es un comando; se llama para **actualizar el almacén**.\n➕ Otras abstracciones (Watt): de **selector** (devuelve una variable para acceder a un componente, como el índice de un arreglo o `operator[]` en C++), de **tipo** y **genéricas**.\n\n## Parámetros formales y actuales\n- **Formales:** los declarados en la cabecera (`x` en `f(int x)`); son marcadores de posición.\n- **Actuales (argumentos):** los valores o expresiones de la llamada (`f(3 + 1)`).\n\n## Mecanismos de paso de parámetros\n\n### Por copia\n| Mecanismo | Entrada | Salida | Lenguaje |\n|---|---|---|---|\n| **Valor** (`in`) | copia el valor del actual al formal | — | C, Java (primitivos), Ada `in` |\n| **Resultado** (`out`) | — | al terminar copia el formal al actual | Ada `out` |\n| **Valor-resultado** (`in out`) | copia al entrar | copia al salir | Ada `in out`, Fortran |\n\n### Por definición (por enlace)\nEl formal se **enlaza** directamente a la entidad del actual (no se copia):\n- **Constante:** enlazado al valor (como valor, pero sin poder modificarlo).\n- **Variable / referencia:** enlazado a la **misma variable**: los cambios se ven fuera de inmediato (`&` en C++, `var` en Pascal, `ref` en C#).\n- **Procedimental / funcional:** se pasa un subprograma como argumento.\n\n➕ **Por nombre** (Algol 60): el argumento se re-evalúa cada vez que se usa (relacionado con el orden normal, tema 09).\n\n### Diferencia entre valor-resultado y referencia\nSolo se nota con **alias**: si el mismo actual se pasa dos veces, o el subprograma accede a la variable global que se pasó.\n```\nprocedure p(x, y)  { x := x + 1; y := y + 1 }\na := 0; p(a, a)\n-- referencia: a = 2   (ambos formales son la misma variable)\n-- valor-resultado: a = 1   (cada formal copia 0, suma 1, y se copia 1 de vuelta)\n```\n\n## Ejercicio de examen (pseudo-Pascal)\n```\nadicionar(valor v, w: Vector; resultado sum: Vector)   -- sum[i] := v[i] + w[i]\nnormal(valor_resultado u: Vector)                      -- divide cada u[i] entre la suma\nprincipal: a[i] := i; b[i] := i + 1; c[i] := 0  (i = 1..3)\n           adicionar(a, b, c); normal(c)\n```\n- Antes: `a = [1, 2, 3]`, `b = [2, 3, 4]`, `c = [0, 0, 0]`.\n- Tras `adicionar`: `sum` es de resultado, se copia a c al terminar: `c = [3, 5, 7]`; a y b no cambian (valor).\n- Tras `normal(c)`: s = 15; `u = [0.2, 0.333…, 0.467]` y se copia a c al salir: `c = [0.2, 0.333, 0.467]`.\n- **Ambiente** dentro de `normal`: `{u → copia local de c, i, s}` más los enlaces globales visibles (`Vector`, `a`, `b`, `c`, `adicionar`, `normal`).\n\n## Parámetros con valores predeterminados\n`def saludar(nombre, saludo=\"Hola\")` (Python, C++, Kotlin): si se omite el argumento, se usa el valor por defecto. ➕ Parámetros con nombre: `saludar(saludo=\"Buenas\", nombre=\"Ana\")`.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/introduccion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/funcion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/ParametrosyArgumentos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Mecanismodepasodeparametros.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/PasoDeParametrosPorDefinicion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ExamenPP1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Drawing 2025-09-29 11.40.02.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "09 Orden de evaluación y efectos colaterales",
+      "contenido": "## ¿Cuándo se evalúa el parámetro actual?\nCon `sqr(n) = n * n` y la llamada `sqr(2 + 3)`:\n\n| Orden | Cuándo se evalúa el argumento | `sqr(2+3)` |\n|---|---|---|\n| **Voraz (aplicativo, estricto)** | **una vez, antes** de entrar a la función | `sqr(5) = 5 * 5 = 25` |\n| **Normal** | **cada vez que se usa**, sin guardar | `(2+3) * (2+3)`: se evalúa dos veces |\n| **Perezoso (lazy)** | **cuando se necesita, una sola vez**, y se guarda | `(2+3)` se evalúa una vez al primer uso |\n\nPregunta de examen: «se evalúa cuando se necesita y **cada vez** que se necesita» = **orden normal**. El perezoso es el normal con memoria: evita la ineficiencia de evaluar el mismo argumento varias veces.\n\n## Propiedad de Church-Rosser\nSi una expresión se puede reducir de dos maneras distintas y ambas terminan, llegan al **mismo resultado** (la forma normal es única). Por eso, **sin efectos colaterales, el orden de evaluación no cambia el resultado**; solo puede cambiar **si termina** y **cuánto cuesta** (respuesta c del examen).\n\n## Funciones estrictas\nUna función es **estricta** en un parámetro si **necesita** evaluarlo para dar el resultado; si el argumento es indefinido (error o ciclo infinito), la función también lo es.\n- `sqr n = n * n` es estricta.\n- `second x y = y` **no** es estricta en x: `second (1/0) 5 = 5` con evaluación perezosa.\n\n### Ejercicio de examen (Haskell)\n```haskell\ninc x = x + 1.0\nf x y = x + (4.0 * x)       -- y no se usa\nf (inc 5.0) (7.0 / 0.0)\n```\n- **Perezoso:** `y = 7.0/0.0` nunca se evalúa; `x = inc 5.0 = 6.0` se evalúa una vez y se reutiliza: `6.0 + 4.0 * 6.0 = 30.0`.\n- **Voraz:** se evalúan ambos argumentos antes de entrar: `7.0 / 0.0`. En un lenguaje que trata la división por cero como error, la llamada **falla** sin llegar a calcular nada. (➕ Con aritmética IEEE 754, `7.0/0.0 = Infinity` y no hay error; el resultado sería 30.0. El examen espera la respuesta conceptual: voraz evalúa y puede fallar, perezoso no lo necesita.)\n\n## Efectos colaterales\nUn **efecto colateral** ocurre cuando evaluar una expresión **además** modifica el estado (variables globales, parámetros por referencia, entrada/salida). Con efectos colaterales:\n- el **orden** de evaluación importa: `f(x) + x` puede dar resultados distintos si `f` cambia `x`;\n- se pierde la **transparencia referencial** (poder reemplazar una expresión por su valor).\n\n➕ Ejemplo:\n```c\nint x = 1;\nint f() { x = 10; return 1; }\nint r = x + f();   // 2 si se evalúa x primero, 11 si se evalúa f() primero (C no lo especifica)\n```\nLos lenguajes funcionales puros evitan los efectos colaterales y por eso pueden usar evaluación perezosa con seguridad.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/OrdenDeEvaluacion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/efectoColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Preguntas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "10 Programación funcional",
+      "contenido": "## Idea\nUn programa es una **función**: recibe parámetros y produce un resultado. Rasgos:\n1. El elemento clave son las **funciones parametrizadas** (`función parámetros = expresión`).\n2. **No hay variables ni asignaciones**: los parámetros ocupan su lugar.\n3. **No hay ciclos**: se usa **recursión**.\n4. **Transparencia referencial:** el valor de una función depende solo de sus parámetros, no de la historia de ejecución.\n5. Las funciones son **valores de primera clase**: se pasan como argumentos y se devuelven.\n\nConceptos clave: expresiones, funciones, **polimorfismo paramétrico** (`id x = x` sirve para cualquier tipo), abstracción de datos y **evaluación perezosa**.\n\n| Ventajas | Desventajas |\n|---|---|\n| Fácil de probar y razonar | Curva de aprendizaje alta |\n| Evita errores de mutabilidad | Menos bibliotecas en algunos casos |\n| Se adapta a concurrencia y paralelismo | Puede ser difícil de depurar |\n| Favorece la composición | Menor adopción industrial; a veces menos eficiente |\n\n## Imperativo frente a funcional\n```c\nint suma = 0;                         // imperativo: estado que cambia\nfor (int i = 1; i <= n; i++) suma += i*i*i;\n```\n```haskell\nsumaCubos n = sum [i^3 | i <- [1..n]]             -- funcional: describe el resultado\nsumaCubos' 0 = 0\nsumaCubos' n = n^3 + sumaCubos' (n - 1)           -- recursión\n```\n\n## Funciones de orden superior (examen)\nReciben o devuelven funciones. Ventaja: **reutilizar** un patrón de recorrido cambiando solo la operación.\n```haskell\nmap (*2) [1,2,3]          -- [2,4,6]\nfilter even [1..10]       -- [2,4,6,8,10]\nfoldr (+) 0 [1,2,3]       -- 6\naplicaDos f x = f (f x)   -- aplicaDos (+3) 1 = 7\n```\nEn Ruby: `(1..5).map { |x| x * 2 }` → `[2, 4, 6, 8, 10]` (examen).\n\n## ML y Scheme\n**Suma de una lista (ejercicio de examen):**\n```scheme\n(define (sum-list lst)\n  (if (null? lst) 0 (+ (car lst) (sum-list (cdr lst)))))\n```\n```sml\nfun suma [] = 0\n  | suma (x::xs) = x + suma xs;\n```\n- **Scheme** (dialecto de Lisp): notación prefija con paréntesis, tipado dinámico, `car` (cabeza), `cdr` (cola), `cons`.\n- **ML**: tipado estático con **inferencia** (Hindley-Milner), coincidencia de patrones, `datatype` para uniones disyuntas.\n\n## Recursión\n- **Caso base** y **caso recursivo** que se acerca al base.\n- ➕ **Recursión de cola:** la llamada recursiva es la última operación; el compilador la convierte en ciclo (sin crecer la pila).\n```haskell\nsumaAcc acc []     = acc\nsumaAcc acc (x:xs) = sumaAcc (acc + x) xs\n```\n- ➕ Máximo común divisor (Euclides): `mcd x 0 = x`; `mcd x y = mcd y (x mod y)`. `mcd 12 18 → mcd 18 12 → mcd 12 6 → mcd 6 0 = 6`.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Programación imperativa - Programación funcional.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ML.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "11 Cálculo lambda",
+      "contenido": "## Qué es\nFormalismo creado por **Alonzo Church** (años 30) para expresar el cómputo **solo con funciones**. Es **universal**: toda función computable se puede expresar en él (equivale a la máquina de Turing). Es la base teórica de los lenguajes funcionales: aporta una sintaxis mínima, una semántica de función como transformación de argumentos y una forma de definir primitivas.\n\n## Sintaxis\nSolo tres formas de **término**:\n```\ne ::= x            variable\n    | λx. e        abstracción (función de parámetro x y cuerpo e)\n    | e1 e2        aplicación\n```\nConvenciones: la aplicación asocia a la izquierda (`f a b = (f a) b`); el cuerpo de λ se extiende lo más posible; `λx y. e = λx. λy. e` (currificación).\n\n## Variables libres y ligadas (ocurrencia de un término)\nEn `λx. x y`, x está **ligada** (por el λ) e y está **libre**. `FV(e)` es el conjunto de variables libres:\n`FV(x) = {x}`, `FV(λx. e) = FV(e) − {x}`, `FV(e1 e2) = FV(e1) ∪ FV(e2)`.\n\n## Operaciones\n- **Renombre α:** cambiar el nombre de una variable ligada por otra que no aparezca libre: `λx. x ≡ λy. y`. Los términos son **α-equivalentes**.\n- **Reducción β:** un **redex** es `(λv. e) e'`; se reduce sustituyendo las ocurrencias libres de v en e por e': `(λx. x + 1) 3 → 3 + 1`. Antes de sustituir, renombrar si hay captura de variables.\n- ➕ **Reducción η:** `λx. f x → f` si x no es libre en f.\n\n## Forma normal\nUn término **sin redex**. Es **única** si existe (Church-Rosser), pero no todo término la tiene: `Ω = (λx. x x)(λx. x x)` se reduce a sí mismo para siempre.\n- **Orden normal** (reducir el redex más externo y a la izquierda primero) **siempre** encuentra la forma normal si existe.\n- **Orden aplicativo** (argumentos primero) puede no terminar: `(λx. y) Ω` en orden normal da `y`; en aplicativo se cuelga.\n\n### Ejemplo de examen\n`(λx. λy. (λz. + x z)) 3 4 → (λy. (λz. + 3 z)) 4 → λz. + 3 z`. Forma normal: **`λz. + 3 z`** (y no aparece en el cuerpo, así que se descarta; el resultado sigue siendo una función).\n\n## Codificación de Church\n**Booleanos:** `true = λx y. x`, `false = λx y. y`, `if = λb t e. b t e`, `and = λp q. p q p`, `not = λp. p false true`.\n\n**Números:** `n = λf x. fⁿ x` → `0 = λf x. x`, `1 = λf x. f x`, `2 = λf x. f (f x)`.\n- `succ = λn f x. f (n f x)`\n- `suma = λm n f x. m f (n f x)`\n- `mult = λm n f. m (n f)`\n- `pred = λn f x. n (λg h. h (g f)) (λu. x) (λu. u)`\n- `resta = λm n. n pred m`\n- `esCero = λn. n (λx. false) true`\n\n➕ Comprobación: `suma 1 2 = λf x. 1 f (2 f x) = λf x. f (f (f x)) = 3`.\n\n## Recursión: el combinador Y\nEl cálculo λ no tiene nombres para llamarse a sí mismo; la recursión se logra con un **combinador de punto fijo**:\n`Y = λf. (λx. f (x x)) (λx. f (x x))`, que cumple `Y g = g (Y g)`.\n\n### Ejercicio de examen: multiplicación por sumas sucesivas\n`mult = Y (λr m n. if (esCero n) 0 (suma m (r m (pred n))))`\nComprobar `3 × 2`:\n```\nmult 3 2 → suma 3 (mult 3 1)\n         → suma 3 (suma 3 (mult 3 0))\n         → suma 3 (suma 3 0) = suma 3 3 = 6\n```\n### Ejercicio de examen: mcd\n`mcd = Y (λr x y. if (esCero y) x (r y (mod x y)))`. Con `mcd 2 3 → mcd 3 2 → mcd 2 1 → mcd 1 0 = 1`.\n\n## Lógica y cálculo λ\nEl dibujo «Lógica» del capítulo relaciona los conectivos con sus codificaciones; con `true`, `false`, `and`, `or = λp q. p p q` y `not` se construyen las tablas de verdad por reducción.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/expresionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/AplicacionDeFuncionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/OcurrenciaDeUnTermino.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ReduccionLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/FormaNormal.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Logica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EX_SEG.pdf"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "12 Programación lógica y Prolog",
+      "contenido": "## Idea\nLos programas son **declarativos**: se describe **qué** se quiere (hechos y reglas lógicas) y un motor de inferencia busca **cómo** obtenerlo respondiendo consultas.\n\n**Usos:** sistemas expertos (si a > b y b > c entonces a > c), diagnóstico, planificación, procesamiento de lenguaje natural.\n**Lenguajes:** Prolog, Visual Prolog, Datalog (consultas sobre bases de datos), Mercury (lógico-funcional, tipado), Oz (multiparadigma).\n\n## Lógica proposicional y de predicados ➕\nProposiciones verdaderas o falsas, conectivos (∧, ∨, ¬, →). Prolog usa **cláusulas de Horn**: `cabeza :- cuerpo1, cuerpo2.` significa `cuerpo1 ∧ cuerpo2 → cabeza`.\n\n## Elementos de Prolog\n- **Hechos:** `mujer(ana). varon(juan). ave(gallina).`\n- **Reglas:** `pareja(X, Y) :- mujer(X), varon(Y).` (la coma es «y»; varias reglas para la misma cabeza son «o»).\n- **Consultas:** `?- pareja(ana, X).` → `X = juan`.\n- **Variables** empiezan con mayúscula o `_`; **átomos** con minúscula.\n\n> [!warning] Corrección\n> El apunte escribe `mujer (Ana)` y `pareja (x,y)`. En Prolog, `Ana` con mayúscula es una **variable** (el hecho diría «toda cosa es mujer») y `x, y` minúsculas son **constantes**. Debe ser `mujer(ana).` y `pareja(X, Y) :- …`, sin espacio antes del paréntesis.\n\n## Cómo resuelve Prolog\n1. **Unificación:** hacer iguales dos términos asignando variables (`padre(X, juan) = padre(pedro, Y)` → X = pedro, Y = juan).\n2. **Resolución SLD:** toma la primera meta y busca, **en orden**, una cláusula cuya cabeza unifique; la reemplaza por su cuerpo.\n3. **Backtracking:** si una meta falla, vuelve a la última elección y prueba la siguiente cláusula. Así aparecen soluciones alternativas (`;`).\n\n## Ejercicio de examen: diagnóstico médico\n```prolog\npadece(pedro, gripe).      padece(pedro, hepatitis).\npadece(juan, hepatitis).   padece(maria, gripe).\npadece(carlos, intoxicacion).\nsintoma(fiebre, gripe).    sintoma(cansancio, hepatitis).\nsintoma(diarrea, intoxicacion).  sintoma(cansancio, gripe).\nsuprime(aspirina, fiebre). suprime(lomotil, diarrea).\n\nalivia(F, E) :- sintoma(S, E), suprime(F, S).\ndeberia_tomar(P, F) :- padece(P, E), alivia(F, E).\ntiene_sintoma(P, S) :- padece(P, E), sintoma(S, E).\n```\nConsultas:\n- `?- padece(pedro, E).` → gripe; hepatitis.\n- `?- padece(X, gripe).` → pedro; maria.\n- `?- tiene_sintoma(pedro, S).` → fiebre; cansancio; cansancio.\n- `?- tiene_sintoma(X, diarrea).` → carlos.\n- `?- deberia_tomar(pedro, F).` → aspirina.\n- `?- tiene_sintoma(juan, S), tiene_sintoma(maria, S).` → cansancio.\n\n## Recursión y listas\n```prolog\nmiembro(X, [X|_]).\nmiembro(X, [_|T]) :- miembro(X, T).\n\nsuma([], 0).\nsuma([H|T], S) :- suma(T, S1), S is H + S1.\n\nmcd(X, 0, X) :- X > 0.\nmcd(X, Y, R) :- Y > 0, Z is X mod Y, mcd(Y, Z, R).\n```\n`is` evalúa aritmética; `=` solo unifica (`X = 2 + 3` deja X como el término `2+3`).\n\n## Forzar el backtracking (examen)\n`fail` obliga a seguir buscando:\n```prolog\n?- member(X, [1, 2, 3]), write(X), fail.\n% imprime 123 y luego responde false: todas las soluciones se recorren y al final falla\n```\n➕ Otro ejemplo: listar todos los pacientes con `padece(P, _), write(P), nl, fail.` El **corte** `!` hace lo contrario: impide volver atrás más allá de él.\n\n➕ `member(X, [1, _, 3, _])` devuelve `X = 1 ; true ; X = 3 ; true` (las posiciones anónimas unifican con X sin darle valor).\n\n## Divisibilidad (examen)\n```prolog\ndivide(2, 6). divide(2, 12). divide(3, 6). divide(3, 12).\ndivide(6, N) :- divide(2, N), divide(3, N).\n% ?- divide(2, X).  ?- divide(D, 6).  ?- divide(6, X). → 6; 12\n```",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap7/cap8. Prolog.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-06 11.38.14.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-10 11.48.21.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "## Ideas clave\n- **Sintaxis** (estructura): qué programas están bien formados. **Semántica**: qué significan.\n- **Compilador:** traduce todo el programa a código objeto antes de ejecutar. **Intérprete:** ejecuta instrucción por instrucción. **Híbrido:** compila a un código intermedio (bytecode) que interpreta una máquina virtual (Java, Python).\n- **Paradigmas:** imperativo (estado y asignación), orientado a objetos, funcional (funciones sin efectos), lógico (hechos y reglas), y otros (concurrente, scripting, consulta).\n- Criterios para evaluar lenguajes: legibilidad, facilidad de escritura, fiabilidad y costo.\n\n## Confusiones y errores frecuentes\n- Decir que un **lenguaje** es compilado o interpretado: es una propiedad de la **implementación** (hay intérpretes de C y compiladores de Python).\n- Confundir paradigma con lenguaje: muchos lenguajes son multiparadigma (Python, Scala, JavaScript).\n- Reducir la crítica de Dijkstra a una opinión: su argumento es que las herramientas moldean la forma de pensar de quien programa.\n\n## Lo que el original deja flojo\nLos mapas de clase (`TiposDeClasificacion.canvas`, dibujos de paradigmas) clasifican sin ejemplos. El apunte añadió ejemplos por paradigma.\n\n## Conexiones\n- Temas 10–12: profundizan en los paradigmas funcional y lógico.\n- Autómatas: el análisis léxico y sintáctico es la primera fase del compilador.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre sintaxis y semántica?\n2. ¿Por qué Java se considera híbrido?\n3. Da un lenguaje de cada paradigma.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/TiposDeClasificacion.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/paradigmasLP.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/LenguajesDeProgramacion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Valores y tipos compuestos",
+      "contenido": "## Ideas clave\n- Un **tipo** es un conjunto de valores con sus operaciones. La **cardinalidad** `#T` es su número de valores.\n- **Producto cartesiano** `S × T` (registros, `struct`, tuplas): `#(S × T) = #S · #T`.\n- **Unión disyunta** `S + T` (`union` etiquetada, variantes, `data` con alternativas): `#(S + T) = #S + #T`.\n- **Mapeo** `S → T` (arreglos y funciones): `#(S → T) = #T^{#S}`.\n- **Conjunto potencia** `℘(S)` (`set`): `#℘(S) = 2^{#S}`.\n- **Polimorfismo:** un politipo como `∀α. α → α` describe una familia de tipos.\n\n## Confusiones y errores frecuentes\n- Invertir la base y el exponente en el mapeo: `#(Dia → Bool) = 2³`, no `3²`.\n- Tratar una `union` de C sin etiqueta como suma disyunta: sin etiqueta no se sabe qué variante está activa.\n- Olvidar que un arreglo `T[n]` es un mapeo `{0, …, n−1} → T`.\n\n## Lo que el original deja flojo\nLa clase presenta las construcciones; las cardinalidades y el polimorfismo los añadió el apunte. Practica la representación formal de declaraciones reales, que es lo que pide el examen.\n\n## Conexiones\n- Tema 03: tipos recursivos (listas, árboles) se definen con suma y producto.\n- Autómatas, tema 01: `data` de Haskell es una suma de productos.\n\n## Autoevaluación rápida\n1. ¿Qué construcción representa un `struct`? ¿Y una `union`?\n2. ¿Cuántos valores tiene `Bool × Bool × Bool`?\n3. ¿Qué tipo formal tiene `int a[5]`?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap2p1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/productoCartesiano.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Union Disyunta.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Division de tipos.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ResolPractica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Tipos recursivos, cadenas y verificación de tipos",
+      "contenido": "## Ideas clave\n- Un **tipo recursivo** se define en términos de sí mismo: `Lista = Unit + (T × Lista)`. Su cardinalidad es infinita aunque `T` sea finito.\n- Cadenas: pueden ser primitivas, arreglos de caracteres o listas; la decisión afecta a la longitud (fija o variable) y a las operaciones.\n- **Arreglo:** acceso por índice en O(1), tamaño fijo. **Lista:** crecimiento dinámico, acceso secuencial.\n- **Verificación de tipos estática** (antes de ejecutar) frente a **dinámica** (durante la ejecución). **Tipado fuerte:** no permite operaciones con tipos incompatibles sin conversión explícita.\n- Equivalencia de tipos **estructural** (misma forma) frente a **nominal** (mismo nombre).\n\n## Confusiones y errores frecuentes\n- Confundir estático/dinámico (cuándo se verifica) con fuerte/débil (cuánto se permite mezclar).\n- Pensar que tipado dinámico equivale a «sin tipos»: en Python los valores tienen tipo; las variables no.\n- Creer que dos `struct` con los mismos campos son el mismo tipo en C (C usa equivalencia nominal para estructuras).\n\n## Lo que el original deja flojo\nEl material menciona la verificación de tipos sin ejemplos de error; el apunte añadió uno. Faltan ejercicios de equivalencia estructural y nominal.\n\n## Conexiones\n- Tema 02: los recursivos se construyen con suma y producto.\n- Tema 10: las listas son el tipo recursivo central de la programación funcional.\n\n## Autoevaluación rápida\n1. Escribe la ecuación del tipo «árbol binario de enteros».\n2. ¿Python es estático o dinámico? ¿Fuerte o débil?\n3. ¿Qué es la equivalencia nominal?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposRecursivos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Ejemplo cadena.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/VerificacionDeTipos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Nombres, enlaces, ambientes y alcance",
+      "contenido": "## Ideas clave\n- Un **enlace** (binding) asocia un identificador con una entidad (valor, variable, función, tipo). Un **ambiente** es el conjunto de enlaces vigentes en un punto del programa.\n- Ocurrencias de un identificador: **de enlace** (donde se declara) y **aplicada** (donde se usa).\n- **Bloque:** construcción que delimita declaraciones. **Alcance:** región del programa donde un enlace es visible.\n- **Alcance estático (léxico):** un identificador libre se resuelve en el bloque que lo **contiene textualmente**. **Alcance dinámico:** se resuelve con la declaración más reciente en la **pila de llamadas**.\n- **Tiempo de vida** (cuándo existe la entidad) no es lo mismo que **alcance** (dónde es visible su nombre).\n\n## Confusiones y errores frecuentes\n- Resolver con alcance dinámico buscando en el bloque que llama **textualmente**: debe ser la cadena de llamadas en ejecución.\n- Pensar que una variable `static` local de C tiene alcance global: vive todo el programa, pero solo es visible en su función.\n- Olvidar que una declaración interna **oculta** a la externa del mismo nombre.\n\n## Lo que el original deja flojo\nEl ejercicio de examen está resuelto, pero el material no compara varias cadenas de llamadas. La práctica lo hace.\n\n## Conexiones\n- Tema 05: las declaraciones crean los enlaces.\n- Tema 07: el tiempo de vida depende de cómo se asigna el almacenamiento.\n- Tema 11: variables libres y ligadas en el cálculo λ siguen alcance estático.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre alcance estático y dinámico?\n2. ¿Qué es una ocurrencia de enlace?\n3. Da un ejemplo de variable con tiempo de vida largo y alcance pequeño.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Identificador.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/EnlacesYAmbientes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Alcance.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/ReglasdeAlcances.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "05 Declaraciones y bloques",
+      "contenido": "## Ideas clave\n- Una **declaración** produce enlaces (y puede crear entidades). Tipos simples: de tipo, de constante, de variable, de procedimiento o función.\n- Composición:\n  - **Colateral** `D1 and D2`: ambas se elaboran en el **mismo ambiente**; `D2` no ve lo que declara `D1`.\n  - **Secuencial** `D1 ; D2`: `D2` se elabora en el ambiente ya ampliado por `D1`.\n  - **Recursiva:** la declaración ve sus propios enlaces (necesario para funciones recursivas y mutuamente recursivas).\n- Bloques según su contenido: de comandos, de expresiones (`let … in …`), de declaraciones.\n\n## Confusiones y errores frecuentes\n- Evaluar una declaración colateral como si fuera secuencial.\n- Creer que toda declaración de función es automáticamente recursiva (en ML hace falta `fun` o `val rec`; en Scheme, `letrec`).\n- Confundir declaración (crea el enlace) con definición (además reserva memoria o da el cuerpo), distinción que importa en C.\n\n## Lo que el original deja flojo\nEl material enumera las formas de composición con poca ejemplificación; el apunte añadió un ejemplo de ambiente.\n\n## Conexiones\n- Tema 04: los enlaces que producen las declaraciones forman el ambiente.\n- Tema 10: `let`, `let*` y `letrec` de Scheme son colateral, secuencial y recursiva.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre `D1 and D2` y `D1 ; D2`?\n2. ¿Por qué una función recursiva necesita una declaración recursiva?\n3. ¿Qué es un bloque de expresión?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/declaracionColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionSecuencial.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionesRecursivas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/BloqueComando.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/bloqueExpresion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "06 Expresiones",
+      "contenido": "## Ideas clave\n- Una **expresión** se evalúa para producir un valor. Tipos: literales, agregados (construcción de registros o arreglos), llamadas a funciones, condicionales e iterativas, accesos a constantes y variables.\n- Cuestiones de diseño: **precedencia**, **asociatividad**, **orden de evaluación de los operandos**, sobrecarga y conversiones.\n- **Cortocircuito:** `&&` y `||` no evalúan el segundo operando si el primero decide el resultado.\n- Una **expresión comando** (`x++`, `a = b`) produce un valor y además cambia el estado.\n\n## Confusiones y errores frecuentes\n- Suponer un orden de evaluación de los operandos cuando el lenguaje no lo especifica (en C, `f() + g()` no tiene orden garantizado).\n- Olvidar el cortocircuito y escribir `p != NULL & p->x > 0` con `&` (evalúa ambos).\n- Confundir la asociatividad de `-` (izquierda) con la de `^` o `=` (derecha en muchos lenguajes).\n\n## Lo que el original deja flojo\nEl material enumera los tipos de expresión; faltan ejercicios de evaluación con efectos colaterales y cortocircuito.\n\n## Conexiones\n- Tema 07: las expresiones comando mezclan valor y efecto.\n- Tema 09: orden de evaluación y efectos colaterales en llamadas.\n- Autómatas, temas 04 y 08: precedencia en la gramática y en el analizador.\n\n## Autoevaluación rápida\n1. ¿Qué es el cortocircuito?\n2. ¿Cómo asocia `a - b - c`?\n3. ¿Por qué `x = x++ + 1` es problemático en C?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/expresiones.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/ExpresionComando.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "07 Variables, almacén y comandos",
+      "contenido": "## Ideas clave\n- Una **variable** es una entidad que contiene un valor que puede cambiar. Modelo abstracto: el **almacén** es una colección de celdas con estado (asignada/no asignada) y contenido.\n- Por **tiempo de vida**: estáticas (todo el programa), de pila (una activación), de montículo explícitas (`new`/`malloc` hasta `delete`/`free`) y de montículo implícitas (recolector de basura).\n- **Referencia colgante:** puntero a una celda ya liberada. **Basura:** celda asignada que ya no es accesible.\n- **Comandos:** asignación, llamada a procedimiento, secuencia, colateral, condicional, iterativo (definido e indefinido).\n\n## Confusiones y errores frecuentes\n- Devolver un puntero a una variable local de una función (queda colgante al terminar la activación).\n- Confundir el **l-valor** (la ubicación, lado izquierdo de `=`) con el **r-valor** (el contenido).\n- Pensar que un recolector de basura evita todas las fugas: los objetos alcanzables pero inútiles siguen ocupando memoria.\n\n## Lo que el original deja flojo\nLos apuntes de clase clasifican variables y comandos sin código; la práctica pide reconocer cada caso en programas.\n\n## Conexiones\n- Tema 04: tiempo de vida frente a alcance.\n- Tema 08: el paso por referencia comparte celdas del almacén.\n\n## Autoevaluación rápida\n1. ¿Qué es una referencia colgante?\n2. ¿Qué diferencia hay entre l-valor y r-valor?\n3. Da un ejemplo de comando iterativo definido e indefinido.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Arreglos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Comandos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/referencias-colgantes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "08 Subprogramas y paso de parámetros",
+      "contenido": "## Ideas clave\n- **Función:** abstracción de una expresión (devuelve un valor). **Procedimiento:** abstracción de un comando (cambia el estado).\n- **Parámetro formal:** el nombre en la declaración. **Actual (argumento):** la expresión en la llamada.\n- Mecanismos **por copia:** valor (copia de entrada), resultado (copia de salida al terminar), valor-resultado (ambas).\n- Mecanismos **por enlace (definición):** referencia (el formal es un alias de la variable actual), nombre (el argumento se reevalúa cada vez que se usa).\n- Valor-resultado y referencia dan el mismo resultado **salvo con alias** (la misma variable pasada dos veces, o accedida como global).\n\n## Confusiones y errores frecuentes\n- Pensar que pasar un puntero por valor es paso por referencia: se copia el puntero; el efecto es parecido pero el mecanismo es valor.\n- Olvidar en qué momento se copia de vuelta en valor-resultado (y a qué dirección, si el índice cambió).\n- Confundir paso por nombre con paso por referencia: el nombre reevalúa la expresión (`a[i]` puede referirse a otro elemento si `i` cambia).\n\n## Lo que el original deja flojo\nEl ejercicio de examen (`adicionar`/`normal`) está resuelto; faltan ejemplos con alias que distingan referencia de valor-resultado.\n\n## Conexiones\n- Tema 07: referencia y alias comparten celdas del almacén.\n- Tema 09: el paso por nombre corresponde a la evaluación perezosa sin memoria.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre función y procedimiento?\n2. ¿Cuándo dan resultados distintos referencia y valor-resultado?\n3. ¿Qué mecanismo usa Java para los objetos?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/introduccion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/funcion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/ParametrosyArgumentos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Mecanismodepasodeparametros.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/PasoDeParametrosPorDefinicion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ExamenPP1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Drawing 2025-09-29 11.40.02.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "09 Orden de evaluación y efectos colaterales",
+      "contenido": "## Ideas clave\n- **Evaluación voraz (aplicativa, estricta):** los argumentos se evalúan antes de entrar a la función.\n- **Evaluación normal:** el argumento se evalúa cuando se usa (cada vez). **Perezosa:** se evalúa la primera vez que se usa y se recuerda.\n- **Church-Rosser:** si una expresión **sin efectos colaterales** tiene forma normal, todos los órdenes que terminan llegan al mismo resultado. La normal termina siempre que exista resultado.\n- Una función es **estricta** en un argumento si necesita evaluarlo siempre (si el argumento no termina, la función no termina).\n- Los **efectos colaterales** hacen que el resultado dependa del orden y del número de evaluaciones.\n\n## Confusiones y errores frecuentes\n- Creer que perezosa y normal son iguales en costo: la normal puede repetir la evaluación; la perezosa no.\n- Aplicar Church-Rosser a programas con efectos colaterales.\n- Pensar que la evaluación perezosa evita errores en argumentos que **sí** se usan.\n\n## Lo que el original deja flojo\nEl ejercicio de examen de Haskell (`7.0 / 0.0`) depende de la aritmética IEEE 754; el apunte lo aclara. Revisa con el docente qué respuesta espera.\n\n## Conexiones\n- Tema 08: el paso por nombre es evaluación normal.\n- Tema 11: orden normal y aplicativo en el cálculo λ.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre evaluación normal y perezosa?\n2. ¿Qué garantiza Church-Rosser?\n3. ¿`(&&)` es estricta en su segundo argumento?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/OrdenDeEvaluacion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/efectoColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Preguntas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "10 Programación funcional",
+      "contenido": "## Ideas clave\n- Un programa es un conjunto de **definiciones de funciones**; se ejecuta **evaluando expresiones**. No hay asignación destructiva: los valores son **inmutables**.\n- **Transparencia referencial:** una expresión puede reemplazarse por su valor sin cambiar el programa.\n- **Funciones de orden superior:** reciben o devuelven funciones (`map`, `filter`, `fold`, composición).\n- La iteración se expresa con **recursión**; la **recursión de cola** puede compilarse como un bucle.\n- ML (tipado estático con inferencia) y Scheme (dinámico, sintaxis de listas) son los lenguajes de referencia del curso.\n\n## Confusiones y errores frecuentes\n- Pensar que la recursión siempre es más lenta: con recursión de cola no consume pila.\n- Confundir `map` (transforma cada elemento) con `fold` (combina todos en un valor).\n- Escribir `(f x y)` en Scheme como `f(x y)`.\n\n## Lo que el original deja flojo\nLa comparación imperativo/funcional está bien, pero hay pocos ejercicios con orden superior en Scheme; la práctica incluye ambos lenguajes.\n\n## Conexiones\n- Tema 09: evaluación perezosa y estricta. Tema 11: el cálculo λ es la base teórica.\n- Autómatas, tema 01: Haskell.\n\n## Autoevaluación rápida\n1. ¿Qué es la transparencia referencial?\n2. ¿Qué devuelve `(map (lambda (x) (* x x)) '(1 2 3))`?\n3. ¿Qué es la recursión de cola?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Programación imperativa - Programación funcional.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ML.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "11 Cálculo lambda",
+      "contenido": "## Ideas clave\n- Términos: variables `x`, abstracciones `λx. M` y aplicaciones `M N`. La aplicación asocia a la izquierda; el cuerpo de `λ` llega lo más a la derecha posible.\n- **Variable ligada:** está dentro del alcance de un `λ` con su nombre. **Libre:** no lo está.\n- **α-conversión:** renombrar variables ligadas. **β-reducción:** `(λx. M) N → M[x := N]`, evitando capturar variables libres de `N`.\n- **Forma normal:** no tiene más β-redexes. El **orden normal** (redex más externo a la izquierda) la encuentra si existe.\n- **Codificación de Church:** booleanos, numerales y operaciones como funciones. El **combinador Y** permite la recursión: `Y F = F (Y F)`.\n\n## Confusiones y errores frecuentes\n- Sustituir sin renombrar y **capturar** una variable libre.\n- Reducir dentro de un `λ` antes de aplicar en un orden que el ejercicio no pide.\n- Pensar que todo término tiene forma normal: `Ω = (λx. x x)(λx. x x)` no la tiene.\n\n## Lo que el original deja flojo\nLos ejercicios de examen con Y (multiplicación, mcd) se plantean, pero las reducciones largas se resumen. Practica reducciones completas cortas.\n\n## Conexiones\n- Tema 09: orden normal = evaluación normal; orden aplicativo = voraz.\n- Tema 10: el cálculo λ es el núcleo de los lenguajes funcionales.\n\n## Autoevaluación rápida\n1. ¿Qué variables son libres en `λx. x y`?\n2. Reduce `(λx. λy. x) a b`.\n3. ¿Para qué sirve el combinador Y?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/expresionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/AplicacionDeFuncionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/OcurrenciaDeUnTermino.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ReduccionLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/FormaNormal.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Logica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EX_SEG.pdf"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "12 Programación lógica y Prolog",
+      "contenido": "## Ideas clave\n- Un programa Prolog es un conjunto de **hechos** y **reglas** (cláusulas de Horn); se ejecuta haciendo **consultas**.\n- Prolog resuelve por **unificación** (hacer iguales dos términos asignando variables) y **resolución SLD** con búsqueda en profundidad y **backtracking**, probando las cláusulas en orden.\n- Las listas se escriben `[H|T]`; la recursión sobre listas tiene un caso base (lista vacía) y un caso recursivo.\n- `is` evalúa aritmética; `=` solo unifica. El **corte** `!` impide volver atrás sobre las elecciones hechas en la regla; `fail` fuerza el backtracking.\n\n## Confusiones y errores frecuentes\n- Escribir `N = M + 1` esperando un número (unifica `N` con el término `M+1`).\n- Poner el caso recursivo antes del base o la regla recursiva a la izquierda (`ancestro(X,Z) :- ancestro(Y,Z), …`) y provocar recursión infinita.\n- Usar el corte sin entender qué soluciones elimina.\n\n## Lo que el original deja flojo\nLos ejercicios de examen (diagnóstico médico, divisibilidad) están resueltos; faltan trazas de unificación y de backtracking con varias soluciones.\n\n## Conexiones\n- Tema 01: paradigma lógico. Tema 05: las reglas son declaraciones de relaciones.\n- IA 2: representación del conocimiento con reglas.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre `=` e `is`?\n2. ¿Qué hace el corte?\n3. ¿Cuántas soluciones da `append(X, Y, [1,2])`?",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap7/cap8. Prolog.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-06 11.38.14.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-10 11.48.21.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Traductores\nCompara compilador, intérprete e implementación híbrida en tiempo de traducción, velocidad de ejecución y detección de errores.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Clasificar\nIndica el paradigma principal de: C, Haskell, Prolog, Java, SQL, Scheme, Python.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Mismo problema, dos paradigmas\nEscribe la suma de los elementos de una lista en estilo imperativo y en estilo funcional. ¿Qué cambia?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Criterios\nExplica cómo afecta a la legibilidad y a la fiabilidad: (a) la sobrecarga de operadores; (b) el `goto`; (c) la verificación estática de tipos.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/TiposDeClasificacion.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/paradigmasLP.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/LenguajesDeProgramacion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Valores y tipos compuestos",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Cardinalidades\nCon `Bool = {V, F}` y `Color = {rojo, verde, azul}`, calcula: (a) `#(Bool × Color)`; (b) `#(Bool + Color)`; (c) `#(Color → Bool)`; (d) `#(Bool → Color)`; (e) `#℘(Color)`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Representación formal\nEscribe el tipo formal de:\n```c\nenum Forma {CIRCULO, RECTANGULO};\nstruct Figura { enum Forma f; union { float radio; struct { float b, h; } rect; } d; };\n```\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Arreglos como mapeos\n¿Qué mapeo representa `bool m[3][2]`? ¿Cuántos valores posibles tiene?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Diseño con tipos\nModela en Haskell (con `data`) una figura que puede ser círculo (radio) o rectángulo (base, altura) y escribe `area`. Relaciónalo con P2: ¿qué ventaja tiene la suma etiquetada frente a la `union` de C?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap2p1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/productoCartesiano.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Union Disyunta.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Division de tipos.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ResolPractica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Tipos recursivos, cadenas y verificación de tipos",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Ecuaciones de tipos\nEscribe la ecuación de tipo de: (a) lista de enteros; (b) árbol binario con enteros en los nodos; (c) números naturales de Peano.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Clasificar lenguajes\nClasifica como estático o dinámico y fuerte o débil: C, Java, Python, JavaScript, Haskell.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● ¿Error de tipos?\n¿Qué ocurre en cada caso? (a) `\"3\" + 4` en Python; (b) `\"3\" + 4` en JavaScript; (c) `int x = 3.7;` en C; (d) `1 + True` en Haskell.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Equivalencia\n```c\nstruct A { int x; int y; };\nstruct B { int x; int y; };\ntypedef struct A C;\n```\n¿Qué tipos son equivalentes con equivalencia estructural? ¿Y con nominal? ¿Cuál usa C?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposRecursivos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Ejemplo cadena.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/VerificacionDeTipos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Nombres, enlaces, ambientes y alcance",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Conceptos\nDefine enlace, ambiente, bloque y alcance.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Estático y dinámico\n```c\nint x = 1;\nvoid g()     { print(x); }\nvoid f()     { int x = 2; g(); }\nvoid h()     { int x = 3; f(); }\nint main()   { g(); f(); h(); }\n```\n¿Qué imprime con alcance estático? ¿Y con dinámico?\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Ocurrencias\nEn `let x = 5 in let y = x + 1 in x * y`, marca las ocurrencias de enlace y las aplicadas, y calcula el valor.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Tiempo de vida y alcance\nExplica el tiempo de vida y el alcance de: (a) una variable local automática; (b) una `static` local; (c) una global; (d) un objeto creado con `malloc`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Identificador.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/EnlacesYAmbientes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Alcance.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/ReglasdeAlcances.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "05 Declaraciones y bloques",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Colateral y secuencial\nCon `x = 10` en el ambiente exterior, calcula el resultado de:\n(a) `let x = 2 and y = x + 1 in x + y`\n(b) `let x = 2 ; y = x + 1 in x + y`\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Scheme\nRelaciona `let`, `let*` y `letrec` con las tres formas de composición y da un ejemplo en el que `let` y `let*` den resultados distintos.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Recursión mutua\nEscribe `par` e `impar` como declaraciones mutuamente recursivas. ¿Qué forma de declaración hace falta?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Ambiente\nEscribe el ambiente que resulta de elaborar `const n = 3; var v: array[1..n] of int; function f(x: int) = x * n` (en ese orden) y explica qué enlaza cada declaración.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/declaracionColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionSecuencial.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionesRecursivas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/BloqueComando.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/bloqueExpresion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "06 Expresiones",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Precedencia y asociatividad\nEvalúa con las reglas usuales de C: (a) `2 + 3 * 4 - 1`; (b) `20 / 4 / 5`; (c) `1 < 2 == 1`; (d) en Python, `2 ** 3 ** 2`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Cortocircuito\n```c\nint i = 0;\nif (i != 0 && 10 / i > 1) printf(\"A\");\nif (i == 0 || f()) printf(\"B\");\n```\n¿Qué se imprime? ¿Se llama a `f`? ¿Qué pasaría con `&` en lugar de `&&`?\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Orden de los operandos\n```c\nint a = 1;\nint f() { a = a + 10; return 3; }\nint main() { int r = a + f(); }\n```\n¿Qué valores puede tener `r`? ¿Por qué?\n[Ver solución](#solucion-p3)\n\n### P4 · ● Tipos de expresión\nDa un ejemplo de expresión literal, agregado, condicional y llamada a función en el lenguaje que prefieras.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/expresiones.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/ExpresionComando.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "07 Variables, almacén y comandos",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Tiempo de vida\nClasifica cada variable (estática, de pila, de montículo explícita o implícita):\n```c\nint total;                       // (a)\nvoid f() { static int k; int i;  // (b) k, (c) i\n           int *p = malloc(4); } // (d) *p\n```\ny (e) un objeto creado con `new` en Java.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Referencias colgantes\n```c\nint *g() { int x = 5; return &x; }\nint main() { int *p = g(); printf(\"%d\", *p); }\n```\n¿Qué problema hay? Da otro ejemplo con `free`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● l-valor y r-valor\nEn `a[i] = a[i + 1] + x;`, indica qué se usa como l-valor y qué como r-valor.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Basura\n```c\nint *p = malloc(sizeof(int));\np = malloc(sizeof(int));\n```\n¿Qué ocurre con la primera celda? ¿Qué haría un lenguaje con recolector?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Arreglos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Comandos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/referencias-colgantes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "08 Subprogramas y paso de parámetros",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Mecanismos\nDescribe los mecanismos valor, resultado, valor-resultado, referencia y nombre.\n[Ver solución](#solucion-p1)\n\n### P2 · ●●● Cuatro mecanismos, un programa\n```\nvar i: integer; a: array[1..2] of integer\nprocedure p(x: integer)\nbegin  i := i + 1; x := x + 2  end\nbegin  i := 1; a[1] := 10; a[2] := 20; p(a[i]); print(a[1], a[2])  end\n```\n¿Qué imprime con paso por valor, referencia, valor-resultado y nombre?\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Alias\n```\nprocedure q(x, y)  begin  x := x + 1; y := y + 1  end\na := 0; q(a, a); print(a)\n```\n¿Qué imprime con referencia y con valor-resultado?\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Intercambio\n¿Funciona `swap(x, y)` con paso por valor? ¿Y por referencia? Escribe la versión de C que funciona.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/introduccion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/funcion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/ParametrosyArgumentos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Mecanismodepasodeparametros.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/PasoDeParametrosPorDefinicion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ExamenPP1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Drawing 2025-09-29 11.40.02.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "09 Orden de evaluación y efectos colaterales",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Tres órdenes\n`cuad x = x * x`. Evalúa `cuad (2 + 3)` paso a paso con evaluación voraz, normal y perezosa. ¿Cuántas sumas se hacen en cada una?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Terminación\n`primero x y = x` y `bucle = bucle`. ¿Qué ocurre con `primero 5 bucle` en evaluación voraz y en perezosa?\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Estrictez\n¿Es estricta? (a) `f x = x + 1`; (b) `g x y = if x > 0 then x else y` en `y`; (c) `const x y = x` en `y`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Efectos colaterales\n```c\nint c = 0;\nint inc() { return ++c; }\nint doble(int x) { return x + x; }\n```\nCon `doble(inc())`, ¿qué resultado da la evaluación voraz? ¿Y una evaluación normal (que reevalúe el argumento en cada uso)? ¿Qué propiedad se pierde?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/OrdenDeEvaluacion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/efectoColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Preguntas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "10 Programación funcional",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Orden superior en Haskell\nUsando `map`, `filter` y `foldr`, calcula la suma de los cuadrados de los números pares de una lista.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Scheme\nEscribe en Scheme: (a) `factorial`; (b) `longitud` de una lista; (c) evalúa `(filter odd? '(1 2 3 4 5))`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Recursión de cola\nReescribe `factorial` con recursión de cola usando un acumulador y explica por qué no crece la pila.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Funciones que devuelven funciones\nDefine `componer f g` y `sumador n` (que devuelve una función que suma `n`). Evalúa `componer (sumador 3) (*2) 5`.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Programación imperativa - Programación funcional.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ML.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "11 Cálculo lambda",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Libres y ligadas\nIndica las variables libres de: (a) `λx. x y z`; (b) `(λx. x)(λy. y x)`; (c) `λx. λy. x (λz. z y w)`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● β-reducción\nReduce a forma normal: (a) `(λx. λy. x) a b`; (b) `(λx. x x)(λy. y)`; (c) `(λf. λx. f (f x)) (λz. z + 1) 0` (con `+` como primitiva).\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Captura\nReduce `(λx. λy. x y) y` correctamente y explica qué error se comete si no se renombra.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Church\nCon `TRUE = λa. λb. a`, `FALSE = λa. λb. b`, `AND = λp. λq. p q p` y `SUCC = λn. λf. λx. f (n f x)`, reduce `AND TRUE FALSE` y `SUCC 1`, siendo `1 = λf. λx. f x`.\n[Ver solución](#solucion-p4)\n\n### P5 · ●● Orden de reducción\nReduce `(λx. y) Ω` en orden normal y en orden aplicativo, con `Ω = (λx. x x)(λx. x x)`.\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/expresionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/AplicacionDeFuncionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/OcurrenciaDeUnTermino.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ReduccionLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/FormaNormal.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Logica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EX_SEG.pdf"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "12 Programación lógica y Prolog",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Unificación\n¿Unifican? Da las sustituciones: (a) `f(X, b) = f(a, Y)`; (b) `f(X, X) = f(a, b)`; (c) `[H|T] = [1, 2, 3]`; (d) `p(X, g(Y)) = p(g(Z), X)`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Familia\nCon `padre(juan, maria). padre(maria, ana). padre(maria, luis).`, escribe `abuelo/2` y `hermano/2`, y responde `abuelo(juan, Q)`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Listas\nDefine `longitud/2`, `suma/2` y `miembro/2` para listas.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● append\nCon `append([], L, L). append([H|T], L, [H|R]) :- append(T, L, R).`, da todas las soluciones de `append(X, Y, [1, 2])` en el orden en que Prolog las encuentra.\n[Ver solución](#solucion-p4)\n\n### P5 · ●● Corte\n`max(X, Y, X) :- X >= Y, !.` y `max(_, Y, Y).` ¿Qué hace el corte? ¿Qué pasaría sin él al pedir más soluciones de `max(5, 3, M)`?\n[Ver solución](#solucion-p5)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap7/cap8. Prolog.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-06 11.38.14.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-10 11.48.21.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "# Condiciones\nSimulación del sistema, sin intención de predecir el examen docente. Tiempo sugerido: 110 minutos; total: 100 puntos. Resolver sin consultar y mostrar razonamiento. No se incluyen respuestas. Los enlaces apuntan a secciones del producto «Soluciones explicadas de práctica y simulacro»; el controlador deberá vincularlos al publicar.\n\n## S1. Fundamentos — 10 puntos, 10 minutos\nDiferencia compilador, intérprete y transpilador; distingue sintaxis/semántica y explica dos criterios para elegir lenguaje. Relaciona imperativo, OO, funcional y lógico con la organización del cómputo. Criterio: distinciones 6, ejemplos/argumento 4. Después del intento: [solución S1](#solucion-s1). [[Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos#4. Concepto de transpilador, el caso de uso en Javascript]]\n\n## S2. Tipos — 15 puntos, 15 minutos\nCon #S=3 y #T=2, calcula #(S×T), #(S+T), #(S→T) y #P(S), indicando hipótesis. Formaliza Tree a de las diapositivas y explica por qué una variable de tipo no es una variable de almacén. Criterio: cardinalidades 8, Tree 4, distinción 3. Después del intento: [solución S2](#solucion-s2). [[Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf]], página 21\n\n## S3. Enlaces y almacén — 15 puntos, 15 minutos\nPara s global 2, f(x)=s*x y q(z) con s local 3 que llama f(z), determina q(3) bajo ámbito estático/dinámico y justifica el enlace seleccionado. Distingue alcance, vida, tipado y almacenamiento. Explica referencia colgante y arreglo flexible. Criterio: traza 6, distinciones 6, ejemplos 3. Después del intento: [solución S3](#solucion-s3). [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf]]\n\n## S4. Parámetros y evaluación — 15 puntos, 15 minutos\nUn intercambio recibe i=5,j=3. Compara resultado final por referencia y valor-resultado y explica cuándo se actualizan los actuales; no hay aliasing entre i y j. Después analiza cand(false,expresión_fallida) bajo evaluación voraz y normal, indicando estrictez por argumento y los límites de inferir Church–Rosser. Criterio: intercambio/mecanismos 7, evaluación 5, límites 3. Después del intento: [solución S4](#solucion-s4). [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf]]\n\n## S5. Lambda y recursión — 15 puntos, 20 minutos\nReduce `(λx.λy.+ x ((λx.- x 3)y))5 6`, marcando beta y operaciones aritméticas. Demuestra Suc 0=1. Con MCD=YF y F=λf.λx.λy.IF(ISZERO y)x(f y(MOD x y)), traza MCD 2 3 a nivel de macros y declara qué no has expandido. Criterio: reducción 5, sucesor 5, MCD y límites 5. Después del intento: [solución S5](#solucion-s5). [[Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw]]\n\n## S6. Prolog — 20 puntos, 20 minutos\nEscribe longitud y ultimo_elemento para listas finitas propias. Explica qué ocurre con member(X,[1,2,3]),write(X),fail y el papel de !. Con hechos divide(2,6),divide(2,12),divide(3,6),divide(3,12), añade una regla que permita inferir divisibilidad por 6 y escribe consultas para sus múltiplos conocidos y los divisores conocidos de 6. Criterio: listas 8, búsqueda/salida 6, conocimiento/consultas 6. Después del intento: [solución S6](#solucion-s6). [[Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf]]\n\n## S7. Comparación y control de evidencia — 10 puntos, 15 minutos\nExplica map/select/inject con [1,2,3,4] y relaciona map con funciones como datos. Compara code/low code/no code con dos ventajas y dos limitaciones relevantes, marcando las generalizaciones del material. Decide si el paquete permite confirmar qué dijo Matz en su exposición y responder una pregunta cuyo código está solo en una imagen ausente. Criterio: operaciones 4, comparación 4, control de evidencia 2. Después del intento: [solución S7](#solucion-s7). [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf]]",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "### Solución P1\n| | Compilador | Intérprete | Híbrido |\n|---|---|---|---|\n| Traducción | Una vez, antes de ejecutar | Continua, durante la ejecución | Compila a bytecode una vez |\n| Ejecución | Rápida | Lenta | Intermedia (con JIT, cercana a compilado) |\n| Errores | Muchos se detectan antes de ejecutar | Al llegar a la línea | Sintácticos y de tipos al compilar |\n\n### Solución P2\nC imperativo · Haskell funcional · Prolog lógico · Java orientado a objetos · SQL declarativo de consulta · Scheme funcional · Python multiparadigma (imperativo, OO, con rasgos funcionales).\n\n### Solución P3\n```c\nint s = 0;\nfor (int i = 0; i < n; i++) s = s + a[i];   // estado mutable\n```\n```haskell\nsuma []     = 0\nsuma (x:xs) = x + suma xs                   -- sin asignaciones\n```\nEn el imperativo, el resultado se va construyendo modificando `s`; en el funcional se define qué es la suma, por casos, sin estado.\n\n### Solución P4\na) La sobrecarga permite escribir `a + b` para tipos propios (más legible), pero si se abusa oculta qué hace el operador (menos fiable).\nb) El `goto` rompe la estructura: el flujo es difícil de seguir (peor legibilidad) y propenso a errores. Es el centro de la crítica de Dijkstra.\nc) La verificación estática detecta errores de tipo antes de ejecutar (más fiable) y documenta las intenciones (más legible), a costa de escribir más.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/TiposDeClasificacion.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/paradigmasLP.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/LenguajesDeProgramacion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Valores y tipos compuestos",
+      "contenido": "### Solución P1\na) `2 · 3 = 6` · b) `2 + 3 = 5` · c) `2³ = 8` · d) `3² = 9` · e) `2³ = 8`.\n\n### Solución P2\n`Figura = Forma × (Real + (Real × Real))`, con `Forma = {CIRCULO, RECTANGULO}`. El `struct` es producto; la `union`, suma; el `struct` interno, otro producto.\n\n### Solución P3\n`{0, 1, 2} → ({0, 1} → Bool)`: tres filas, cada una un mapeo de dos columnas a `Bool`. Valores: `(2²)³ = 2⁶ = 64`.\n\n### Solución P4\n```haskell\ndata Figura = Circulo Float | Rectangulo Float Float\narea (Circulo r)      = pi * r * r\narea (Rectangulo b h) = b * h\n```\nEs `Real + (Real × Real)` y la etiqueta (el constructor) va **incluida**: el compilador impide leer `b` de un círculo. En C la etiqueta `f` es un campo aparte y nada impide leer `d.rect` cuando la figura es un círculo.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap2p1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/productoCartesiano.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Union Disyunta.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Division de tipos.canvas",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ResolPractica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Tipos recursivos, cadenas y verificación de tipos",
+      "contenido": "### Solución P1\na) `ListaInt = Unit + (Int × ListaInt)`\nb) `Arbol = Unit + (Arbol × Int × Arbol)`\nc) `Nat = Unit + Nat` (cero, o sucesor de un natural)\n\n### Solución P2\n| Lenguaje | Verificación | Fuerza |\n|---|---|---|\n| C | estática | débil (conversiones implícitas, punteros) |\n| Java | estática | fuerte |\n| Python | dinámica | fuerte |\n| JavaScript | dinámica | débil |\n| Haskell | estática (con inferencia) | fuerte |\n\n### Solución P3\na) `TypeError` en tiempo de ejecución (fuerte y dinámico).\nb) `\"34\"`: convierte 4 a cadena (débil).\nc) Compila con una conversión implícita: `x = 3` (pierde decimales).\nd) Error de tipos al compilar: `Bool` no es instancia de `Num`.\n\n### Solución P4\nEstructural: `A`, `B` y `C` son equivalentes (misma forma). Nominal: `A` y `C` son el mismo tipo (`C` es un alias de `A`), `B` es distinto. C usa equivalencia **nominal** para `struct`; `typedef` solo crea un alias.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Cap 2. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposRecursivos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Ejemplo cadena.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/VerificacionDeTipos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Nombres, enlaces, ambientes y alcance",
+      "contenido": "### Solución P1\n**Enlace:** asociación entre un identificador y una entidad. **Ambiente:** conjunto de enlaces vigentes en un punto. **Bloque:** construcción que agrupa declaraciones y delimita su visibilidad. **Alcance:** región del texto donde un enlace es visible.\n\n### Solución P2\n- **Estático:** `g` siempre ve la `x` global → imprime `1 1 1`.\n- **Dinámico:** `g()` desde `main` → 1; `f()` → la `x` más reciente es la de `f` → 2; `h()` llama a `f`, que declara su propia `x = 2` → 2. Imprime `1 2 2`.\n\n### Solución P3\nEnlace: la `x` de `let x` y la `y` de `let y`. Aplicadas: la `x` en `x + 1`, y la `x` y la `y` en `x * y`. Valor: `y = 6`, `5 · 6 = 30`.\n\n### Solución P4\n| | Tiempo de vida | Alcance |\n|---|---|---|\n| a) local automática | la activación de la función | su bloque |\n| b) `static` local | todo el programa | su función |\n| c) global | todo el programa | todo el archivo o programa |\n| d) `malloc` | desde `malloc` hasta `free` | no tiene nombre propio; se accede por punteros |",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Identificador.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/EnlacesYAmbientes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Alcance.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/ReglasdeAlcances.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "05 Declaraciones y bloques",
+      "contenido": "### Solución P1\na) Colateral: `y = x + 1` usa la `x` **exterior** (10) → `y = 11`; resultado `2 + 11 = 13`.\nb) Secuencial: `y` ve la `x = 2` → `y = 3`; resultado `5`.\n\n### Solución P2\n`let` = colateral, `let*` = secuencial, `letrec` = recursiva.\n```scheme\n(define x 10)\n(let  ((x 2) (y (+ x 1))) (+ x y))   ; 13\n(let* ((x 2) (y (+ x 1))) (+ x y))   ; 5\n```\n\n### Solución P3\n```haskell\npar 0 = True\npar n = impar (n - 1)\nimpar 0 = False\nimpar n = par (n - 1)\n```\nHace falta una declaración **recursiva** que abarque a las dos (cada una usa a la otra). En ML: `fun par … and impar …`.\n\n### Solución P4\n`{ n ↦ 3 (constante), v ↦ variable compuesta de 3 enteros (ubicaciones en el almacén), f ↦ función int → int que calcula x · 3 }`, más los enlaces exteriores. Como la composición es secuencial, `v` puede usar `n` para su tamaño y `f` puede usar `n` en su cuerpo.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3. Nombres, enlaces y ambientes.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/declaracionColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionSecuencial.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/DeclaracionesRecursivas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/BloqueComando.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/bloqueExpresion.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "06 Expresiones",
+      "contenido": "### Solución P1\na) `2 + 12 − 1 = 13` · b) `(20 / 4) / 5 = 1` (asociatividad izquierda) · c) `(1 < 2) == 1` → `1 == 1` → `1` · d) `2 ** (3 ** 2) = 2⁹ = 512` (asociatividad derecha).\n\n### Solución P2\nPrimer `if`: `i != 0` es falso → no evalúa `10 / i` (evita dividir por cero) → no imprime. Segundo: `i == 0` es verdadero → no llama a `f` → imprime `B`.\nCon `&` se evaluaría `10 / i`: **división por cero**.\n\n### Solución P3\nSi se evalúa primero `a`: `1 + 3 = 4`. Si primero `f()`: `a` pasa a 11 → `11 + 3 = 14`. C no especifica el orden, así que ambos resultados son posibles: el efecto colateral de `f` hace que el programa dependa del compilador.\n\n### Solución P4\nLiteral `42`; agregado `{1, 2, 3}` o `(3, \"a\")`; condicional `x > 0 ? x : -x` o `if x > 0 then x else -x`; llamada `max(a, b)`.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/expresiones.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/ExpresionComando.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "07 Variables, almacén y comandos",
+      "contenido": "### Solución P1\na) estática · b) estática (alcance local) · c) de pila · d) de montículo explícita (el puntero `p` es de pila) · e) de montículo implícita (la libera el recolector).\n\n### Solución P2\n`x` vive solo durante la activación de `g`; al volver, `p` apunta a una celda liberada: **referencia colgante** (comportamiento indefinido).\nCon `free`: `int *q = malloc(4); free(q); *q = 3;`.\n\n### Solución P3\nl-valor: `a[i]` (la ubicación donde se guarda). r-valores: `a[i + 1]`, `x` y también `i` (se usa su contenido para calcular la ubicación).\n\n### Solución P4\nLa primera celda queda **inaccesible**: es basura y produce una fuga de memoria en C. Con recolector, la celda se detecta como no alcanzable y se libera automáticamente.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4. Expresiones y sentencias de asignación - Expresiones y comandos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Arreglos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/Comandos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/referencias-colgantes.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "08 Subprogramas y paso de parámetros",
+      "contenido": "### Solución P1\n- **Valor:** el formal recibe una copia; los cambios no salen.\n- **Resultado:** el formal empieza sin valor; al terminar, su valor se copia al actual.\n- **Valor-resultado:** copia al entrar y copia de vuelta al salir.\n- **Referencia:** el formal es un alias de la variable actual; los cambios se ven de inmediato.\n- **Nombre:** el argumento se sustituye textualmente y se **reevalúa** en cada uso.\n\n### Solución P2\n| Mecanismo | Qué pasa con `x` | Imprime |\n|---|---|---|\n| Valor | copia de `a[1] = 10`; cambia solo la copia | 10 20 |\n| Referencia | alias de `a[1]` (dirección fijada al llamar) | 12 20 |\n| Valor-resultado | copia 10 → 12, se copia a `a[1]` (dirección calculada al llamar) | 12 20 |\n| Nombre | cada uso reevalúa `a[i]`; tras `i := 2`, `x` es `a[2]` | 10 22 |\n(Si la implementación de valor-resultado recalcula la dirección al salir, copia a `a[2]` y daría `10 12`; por eso se especifica cuándo se calcula.)\n\n### Solución P3\n- **Referencia:** `x` e `y` son la misma celda: `a = 1`, luego `a = 2` → imprime **2**.\n- **Valor-resultado:** `x = 1`, `y = 1` en copias; al salir se copian ambas a `a` → imprime **1**.\n\n### Solución P4\nPor valor no funciona (intercambia copias). Por referencia sí.\n```c\nvoid swap(int *x, int *y) { int t = *x; *x = *y; *y = t; }\nswap(&a, &b);   /* se pasan direcciones por valor */\n```",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/introduccion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/funcion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/ParametrosyArgumentos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Mecanismodepasodeparametros.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/PasoDeParametrosPorDefinicion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ExamenPP1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Drawing 2025-09-29 11.40.02.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "09 Orden de evaluación y efectos colaterales",
+      "contenido": "### Solución P1\n- **Voraz:** `cuad 5` → `5 * 5` → 25. **1 suma.**\n- **Normal:** `(2 + 3) * (2 + 3)` → `5 * 5` → 25. **2 sumas.**\n- **Perezosa:** `(2 + 3)` se comparte; se calcula una vez → 25. **1 suma.**\n\n### Solución P2\nVoraz: evalúa `bucle` antes de entrar → **no termina**. Perezosa: `y` no se usa → devuelve **5**.\n\n### Solución P3\na) Sí (siempre necesita `x`). b) No en `y`: si `x > 0`, `y` no se evalúa. c) No en `y`.\n\n### Solución P4\nVoraz: `inc()` una vez → `x = 1` → **2** (`c = 1`). Normal: cada uso reevalúa `inc()` → `1 + 2 = ` **3** (`c = 2`). Con efectos colaterales, el resultado depende del orden de evaluación: se pierde la **transparencia referencial** (y no aplica Church-Rosser).",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap 5. Estructuras y semántica de lenguajes de programación.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/OrdenDeEvaluacion.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/efectoColateral.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Preguntas.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/EJERCICIOS_2025.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "10 Programación funcional",
+      "contenido": "### Solución P1\n```haskell\nsumaCuadPares = foldr (+) 0 . map (^2) . filter even\n-- sumaCuadPares [1..5] = 4 + 16 = 20\n```\n\n### Solución P2\n```scheme\n(define (factorial n) (if (= n 0) 1 (* n (factorial (- n 1)))))\n(define (longitud l) (if (null? l) 0 (+ 1 (longitud (cdr l)))))\n(filter odd? '(1 2 3 4 5))   ; => (1 3 5)\n```\n\n### Solución P3\n```scheme\n(define (fact-it n acc) (if (= n 0) acc (fact-it (- n 1) (* n acc))))\n(define (factorial n) (fact-it n 1))\n```\nLa llamada recursiva es lo **último** que se hace: no queda trabajo pendiente, así que el marco actual puede reutilizarse (el intérprete de Scheme está obligado a hacerlo).\n\n### Solución P4\n```haskell\ncomponer f g = \\x -> f (g x)\nsumador n    = \\x -> x + n\ncomponer (sumador 3) (*2) 5   -- (5 * 2) + 3 = 13\n```",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Programación imperativa - Programación funcional.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ML.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "11 Cálculo lambda",
+      "contenido": "### Solución P1\na) `y, z` · b) `x` (la del segundo término; la primera `x` está ligada) · c) `w` (`y` está ligada por `λy`).\n\n### Solución P2\na) `(λy. a) b → a`.\nb) `(λy. y)(λy. y) → λy. y`.\nc) `(λx. (λz. z + 1) ((λz. z + 1) x)) 0 → (λz. z + 1) ((λz. z + 1) 0) → (λz. z + 1) 1 → 2`.\n\n### Solución P3\nLa `y` libre del argumento quedaría capturada por `λy`. Se renombra primero: `(λx. λy'. x y') y → λy'. y y'`.\nSin renombrar se obtendría `λy. y y`, que tiene otro significado (la `y` libre pasó a estar ligada).\n\n### Solución P4\n- `AND TRUE FALSE → TRUE FALSE TRUE → (λa. λb. a) FALSE TRUE → FALSE`.\n- `SUCC 1 → λf. λx. f (1 f x) → λf. λx. f ((λx. f x) x) → λf. λx. f (f x) = 2`.\n\n### Solución P5\nNormal: el redex externo se reduce primero → `y` (el argumento se descarta sin evaluarse). Aplicativo: intenta reducir `Ω`, que se reduce a sí mismo → **no termina**.",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/expresionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/AplicacionDeFuncionesLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/OcurrenciaDeUnTermino.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/ReduccionLambda.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/FormaNormal.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/Logica.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EX_SEG.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "12 Programación lógica y Prolog",
+      "contenido": "### Solución P1\na) Sí: `X = a, Y = b`. b) No: `X` no puede ser `a` y `b`. c) Sí: `H = 1, T = [2, 3]`. d) Sí: `X = g(Z)` y `g(Z) = g(Y)` → `Z = Y`; resultado `X = g(Y)`.\n\n### Solución P2\n```prolog\nabuelo(A, N)  :- padre(A, P), padre(P, N).\nhermano(X, Y) :- padre(P, X), padre(P, Y), X \\= Y.\n```\n`abuelo(juan, Q)` → `Q = ana ; Q = luis`.\n\n### Solución P3\n```prolog\nlongitud([], 0).\nlongitud([_|T], N) :- longitud(T, M), N is M + 1.\nsuma([], 0).\nsuma([H|T], S) :- suma(T, S1), S is S1 + H.\nmiembro(X, [X|_]).\nmiembro(X, [_|T]) :- miembro(X, T).\n```\n\n### Solución P4\n1. `X = [], Y = [1, 2]` (primera cláusula).\n2. `X = [1], Y = [2]`.\n3. `X = [1, 2], Y = []`.\nDespués, `false`.\n\n### Solución P5\nSi `X >= Y` se cumple, el corte descarta la segunda cláusula: `M = 5` y no hay más soluciones. Sin el corte, al pedir otra solución Prolog probaría la segunda cláusula y daría también `M = 3`, **incorrecto**. (Versión más segura: `max(X, Y, Y) :- X < Y.` como segunda cláusula.)",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap7/cap8. Prolog.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-06 11.38.14.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Drawing 2025-11-10 11.48.21.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Recursividad.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "# Solucion S1\nAplicar P1: traducción previa, ejecución paso a paso y fuente→fuente en el modelo introductorio; sintaxis es forma, semántica significado. Criterios respaldados: adecuación al problema y capacidad expresiva/aprendizaje. Paradigmas: comandos/estado, objetos/mensajes, funciones y reglas/inferencia. Rúbrica: 6 por distinciones sin confundir paradigma con ejecución; 4 por criterios y ejemplos explicados. [[Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos#4. Concepto de transpilador, el caso de uso en Javascript]]\n\n# Solucion S2\nCardinalidades: 6,5,8,8, respectivamente, bajo finitud y mapeos totales. Tree(A)=A+Tree(A)×Tree(A), con constructores distintos. La variable A varía el tipo de elementos de una familia; una variable de almacén contiene un valor durante ejecución. Rúbrica: 2 por cada cardinalidad —8—; 4 por Tree con alternativas etiquetadas; 3 por distinguir parámetros de tipo y valores. [[Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf]], página 21\n\n# Solucion S3\nq(3) imprime 6 en estático y 9 en dinámico: se selecciona s de definición o de la cadena de llamada. Alcance es disponibilidad del enlace; vida es existencia del objeto; tipado regula tipos/operaciones; almacenamiento se refiere a localizaciones y contenido. Referencia colgante accede después del fin de vida; flexible cambia rango al añadir elementos. Rúbrica: 6 por traza y enlaces; 6 por cuatro distinciones coherentes; 3 por ejemplos válidos. [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf]]\n\n# Solucion S4\nEn ambos mecanismos i termina 3 y j termina 5, porque no hay aliasing. Referencia actualiza los actuales durante las asignaciones; valor-resultado intercambia copias y las devuelve al salir. Igual resultado final no implica mismo mecanismo observable. cand(false,expresión_fallida) normal obtiene false sin exigir segundo argumento; voraz lo exige antes, con el fallo supuesto explícitamente en el enunciado. cand necesita el primero; el segundo solo en la rama verdadera. **Propuesta de IA pendiente de contrastar:** una estrategia que falla/no termina no refuta por sí sola confluencia del cálculo puro; original del curso expresa independencia de resultados con condiciones poco precisas. Rúbrica: 7 por intercambio/momentos, 5 por evaluación/estrictez y 3 por condiciones. [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf]] [[Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf]], páginas 22–24\n\n# Solucion S5\n`(λx.λy.+ x ((λx.- x 3)y))5 6 →β (λy.+5((λx.- x 3)y))6 →β +5((λx.- x 3)6) →β +5(-6 3) →δ +5 3 →δ 8`. El x interior tiene su propio enlace. Suc0→β λf.λx.f(0 f x)→β λf.λx.f x≡1. MCD2 3→MCD3 2→MCD2 1→MCD1 0→1; cada paso recursivo usa YF→F(YF) y calcula el resto correspondiente. IF, ISZERO, MOD y numerales se usan como macros; MOD no está desarrollado íntegramente en el paquete. Rúbrica: 5 por beta y ámbitos, 5 por sucesor, 5 por restos/base y límite de expansión. [[Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw]]\n\n# Solucion S6\nCódigo y condiciones de listas: los de P10. member/write/fail escribe cada solución y termina fallando; ! poda alternativas dentro de su contexto. Código y consultas de divisibilidad: los de P11; múltiplos conocidos de 6: 6,12; divisores conocidos de 6: 2,3,6. No añadir 1 sin una regla o hecho. Rúbrica: 8 por bases, recursión y listas vacías; 6 por separar impresión, soluciones y fallo final; 6 por regla, consultas y límite de conocimiento. [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf]]\n\n# Solucion S7\nMap de cuadrado: [1,4,9,16]; select par: [2,4]; inject suma: 10. Map recibe una transformación y reutiliza el recorrido. En la comparación pueden desarrollarse control/personalización frente a coste de programación, y rapidez visual frente a dependencia/limitaciones de plataforma, sin universalizar tiempos ni complejidad. La atribución a Matz queda pendiente porque falta su exposición; el código ausente también queda pendiente. Rúbrica: 4 por operaciones y alto orden, 4 por comparación contextualizada y 2 por no inventar evidencia. [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw]] [[Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf]] [[Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf]]",
+      "fuentes": [
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap1_Introduccion.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap1/Cap 1. Teoría de valores y tipos.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/TiposCompuestos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/UnionDisyuntaRep.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/Mapeos.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/ConjuntoPotencia.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/cap2/cap2_Tipos.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap3/Cap3_Nombre_Enlaces.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap4/cap4_Expresiones_Asignaciones.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap5/Cap5_Subprogramas.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap6/LP_Funcional.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/cap7/Prolog.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/Ejercicios_pp.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Examenes pasados/ejemplo_examen1.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/EJERCICIOS_SEGUNDOP.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_examen.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejemplo_segundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/ejerciciosSegundo.pdf",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo1.excalidraw.md",
+        "Humano/Materias/EstructuraYSemantica22025/Practica Segundo Parcial/spejemplo2.excalidraw.md"
+      ]
+    }
+  ]
+}

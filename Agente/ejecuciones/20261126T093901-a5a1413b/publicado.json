@@ -1,0 +1,32 @@
+{
+  "fecha_utc": "2026-11-26T09:39:01.269380+00:00",
+  "resumen": "Apuntes mejorados por tema (12) siguiendo el manual del curso y las notas de clase; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 01 Haskell para el curso.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 02 Secuencias, alfabetos y lenguajes.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 03 Gramáticas libres de contexto y derivaciones.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 04 Árboles de análisis, ambigüedad y sintaxis abstracta.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 05 Transformaciones de gramáticas.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 06 EBNF y diseño de gramáticas.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 07 Combinadores de análisis sintáctico.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 08 Repetición, separadores y expresiones con prioridades.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 09 Lenguajes regulares- autómatas, gramáticas y expresiones regulares.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 10 Lemas de bombeo.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 11 Composicionalidad- folds, álgebras y semántica.md",
+    "Humano/Estudio/automatas/Apuntes/Autómatas - 12 Gramáticas de atributos, programas circulares y un compilador pequeño.md",
+    "Humano/Estudio/automatas/Observaciones/Autómatas - Observaciones.md",
+    "Humano/Estudio/automatas/Practicas/Autómatas - Práctica.md",
+    "Humano/Estudio/automatas/Simulacros/Autómatas - Simulacro.md",
+    "Humano/Estudio/automatas/Soluciones/Autómatas - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/automatas/Apuntes/Concepto - Ambiguedad y derivaciones.md",
+    "Humano/Estudio/automatas/Apuntes/Concepto - Gramaticas libres de contexto.md",
+    "Humano/Estudio/automatas/Apuntes/Concepto - Lenguajes y alfabetos.md",
+    "Humano/Estudio/automatas/Apuntes/curso-integrado.md",
+    "Humano/Estudio/automatas/Observaciones/curso-integrado.md",
+    "Humano/Estudio/automatas/Practicas/curso-integrado.md",
+    "Humano/Estudio/automatas/Simulacros/curso-integrado.md",
+    "Humano/Estudio/automatas/Soluciones/curso-integrado.md"
+  ]
+}

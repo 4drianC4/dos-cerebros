@@ -1,0 +1,141 @@
+{
+  "id": "20261126T135531-e845d3d4",
+  "materia": "taller-grado-1",
+  "fecha_utc": "2026-11-26T13:55:31.678699+00:00",
+  "primaria": "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "ab817e8d6305",
+      "ruta": "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+      "sha256": "4e4a02e21e4bdb7e5427b992bf9d974fffa4e1b801bc50ba4a3e8ce85a72fc64",
+      "bytes": 470,
+      "estado": "texto_markdown",
+      "caracteres": 461,
+      "extraccion": "Agente/estado/taller-grado-1/texto/ab817e8d6305.txt"
+    },
+    {
+      "id": "a803e147c7a3",
+      "ruta": "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+      "sha256": "28e75d81cfc8e43d885ce817dfe5921256f0fc0e6f948298eba3ba044c914417",
+      "bytes": 1592,
+      "estado": "texto_markdown",
+      "caracteres": 1563,
+      "extraccion": "Agente/estado/taller-grado-1/texto/a803e147c7a3.txt"
+    },
+    {
+      "id": "7d018ea6f3c4",
+      "ruta": "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+      "sha256": "ccec63474162f04fd0d373773aeb4adc7310ff5cbf001659fbfc12a2497af740",
+      "bytes": 918,
+      "estado": "texto_markdown",
+      "caracteres": 904,
+      "extraccion": "Agente/estado/taller-grado-1/texto/7d018ea6f3c4.txt"
+    },
+    {
+      "id": "08ea95193ad1",
+      "ruta": "Humano/Materias/Taller de Grado 1/Informática.md",
+      "sha256": "c956915c706e1f9413018ab4ba02c36db36fd5f3bdb4ec0a384a54dfe220c8f2",
+      "bytes": 50,
+      "estado": "texto_markdown",
+      "caracteres": 50,
+      "extraccion": "Agente/estado/taller-grado-1/texto/08ea95193ad1.txt"
+    },
+    {
+      "id": "7885048b571c",
+      "ruta": "Humano/Materias/Taller de Grado 1/Introducción.md",
+      "sha256": "ec50663cd2b7cd1a0bb090e3a3571b7c1553febaa5b55ac00adea5c88d5e0a13",
+      "bytes": 994,
+      "estado": "texto_markdown",
+      "caracteres": 978,
+      "extraccion": "Agente/estado/taller-grado-1/texto/7885048b571c.txt"
+    },
+    {
+      "id": "6a94a4fbd464",
+      "ruta": "Humano/Materias/Taller de Grado 1/Investigación.md",
+      "sha256": "a1296a281c99f8d2e480895dbc421ff24d1392efec68ad0b4dd817ad736638b6",
+      "bytes": 448,
+      "estado": "texto_markdown",
+      "caracteres": 441,
+      "extraccion": "Agente/estado/taller-grado-1/texto/6a94a4fbd464.txt"
+    },
+    {
+      "id": "03b6434b623d",
+      "ruta": "Humano/Materias/Taller de Grado 1/Tips.md",
+      "sha256": "9627d0205e0c34118214aa6e36c8d49711f1f84bd81bff4b9232a3aad968d58e",
+      "bytes": 225,
+      "estado": "texto_markdown",
+      "caracteres": 225,
+      "extraccion": "Agente/estado/taller-grado-1/texto/03b6434b623d.txt"
+    },
+    {
+      "id": "5f19896d275a",
+      "ruta": "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md",
+      "sha256": "cf6385a72e2f95286dbd992a430581a52018b82adaa1e6ec50df4c5fd6c6380e",
+      "bytes": 152,
+      "estado": "texto_markdown",
+      "caracteres": 151,
+      "extraccion": "Agente/estado/taller-grado-1/texto/5f19896d275a.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-1/Apuntes/Taller de Grado 1 - 01 Modalidades de titulación y propósito de la materia.md",
+      "sha256": "4fc1c4a5efeeea40b314996f7f371b1645dbba5e78e653568627e22c7e1bcc4b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-1/Apuntes/Taller de Grado 1 - 02 Documentos científicos y redacción académica.md",
+      "sha256": "06572e2f7f9c37329656431572b3b0758fee8e4e6d8e2c3e320c4cac794f4464",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-1/Apuntes/Taller de Grado 1 - 03 Problema, árbol de problemas y objetivos.md",
+      "sha256": "42797330127bb8249ee9e19a076c12ffe633b64ff4aa13d2d586a606bbab9834",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-1/Apuntes/Taller de Grado 1 - 04 Índice tentativo y marco teórico.md",
+      "sha256": "d4bc9ce02af7cf6fd7ed007da69227f70d19e5d7404104d686b1599310793458",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/taller-grado-1/Observaciones/Taller de Grado 1 - Observaciones.md",
+      "sha256": "dd46ff5eaf0b5a17f4c48c8f55e47984d6d27894ea3a636851954ef37177fb54",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/taller-grado-1/Practicas/Taller de Grado 1 - Práctica.md",
+      "sha256": "377f62745d93dc2f77c482cb5b59781d9e0fdb3307ae5fac12db832808c753db",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/taller-grado-1/Simulacros/Taller de Grado 1 - Simulacro.md",
+      "sha256": "08aa7e7fd374085ba7ff3f6ade4baaf6ccdfe981464b86f71bcc8510a031433b",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/taller-grado-1/Soluciones/Taller de Grado 1 - Soluciones.md",
+      "sha256": "576705b639c66bfd1d9fbb080bbda1ef6a7b4662ae1a3d2530a0b7cf12b4a7a1",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

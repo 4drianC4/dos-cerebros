@@ -1,0 +1,65 @@
+0 ^5Jw6flv8
+
+1 ^2skhILtM
+
+(k+1)*3 ^pS3em4K0
+
+int num(int n){ ^d0Vzx7QA
+
+int res; ^4uVbaM1l
+
+while(n<m){ ^U3uKzMxh
+
+for(i=1; i<n; i++){ ^8VmZKZWb
+
+res = res*i; ^cARo3lra
+
+} ^mR1nIQwY
+
+n=n*2 ^T8SwdvQU
+
+} ^uOF6leW6
+
+return res; ^8N47na9Z
+
+} ^VEltc2bu
+
+n-1-1+2=n ^jVhiHpj2
+
+3 ^t0HP5F2Y
+
+3 ^GECxFAcb
+
+3(n-1) ^LknUBXmO
+
+4n-3 ^OyKlsIg7
+
+k*(4n-3+3) ^unfpn0kZ
+
+(k+1)*3 ^syGzVBTR
+
+4kn ^0bJhm0yW
+
+3*(k+1)+4kn+1 ^grGfEVBD
+
+for(i=1; i<=n; i++){ ^LyUFApsv
+
+for(j=i; j<=nx2;j++) ^IHdK8egI
+
+res = res + i x j; ^sjmT2LM1
+
+n-1+2=n+1 ^FJWcuu6F
+
+2n-i+2 ^OA7wO4r1
+
+5 ^zcnixuzk
+
+2n-i+1 ^fCdrrsR2
+
+} ^Xru9byn4
+
+(2n-i+2)+5(2n-i+1) ^SN9RDppU
+
+} ^sFdh5IZT
+
+n-1+1= n((2n-i+2)+5(2n-i+1)) ^5SEcne0C

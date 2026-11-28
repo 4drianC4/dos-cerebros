@@ -1,0 +1,16 @@
+{
+  "materia": "ia2",
+  "fecha_utc": "2026-11-20T18:16:28.102730+00:00",
+  "fuentes": [
+    {
+      "id": "f3046d955934",
+      "ruta": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+      "sha256": "b765b9cad8e213eba7fb0647d2ba41c1fce6e9532aafc0dd9b0a3443fcbe52ab",
+      "bytes": 1862,
+      "estado": "texto_markdown",
+      "caracteres": 1840,
+      "extraccion": "Agente/estado/ia2/texto/f3046d955934.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

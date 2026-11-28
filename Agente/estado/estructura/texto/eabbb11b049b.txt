@@ -1,0 +1,1 @@
+en Int_List is access Ins_Node se genera una lista de listas ^zcviekfP

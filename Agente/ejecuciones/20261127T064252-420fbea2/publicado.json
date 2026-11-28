@@ -1,0 +1,8 @@
+{
+  "fecha_utc": "2026-11-27T06:44:06.146125+00:00",
+  "resumen": "Atendí el comentario «agrega más contenido a \"aplicaciones reales\"». Solo amplié la sección 3.7; el resto del apunte (3.1–3.6) queda igual. Cambios: (1) 3.7 pasa de una línea a una sección completa marcada con ➕: tabla de dominios con casos conocidos (diagnóstico médico, spam, detección de fallas, monitoreo industrial y espacial, finanzas, localización de robots, voz y bioinformática, prueba forense), ciclo de construcción de una red (variables, estructura, tablas de probabilidad condicional, validación), aprendizaje de parámetros y de estructura a partir de datos, algoritmos de inferencia exactos y aproximados, un ejemplo resuelto de diagnóstico de fallas de un auto con efecto *explaining away* (P(Batería | NoArranca) ≈ 0,60, que baja a ≈ 0,10 al saber que no hay combustible), decisiones con riesgo mediante utilidad esperada y diagramas de influencia, un ejemplo de código en pgmpy para la red de la alarma (P(Robo | J, M) ≈ 0,284), una tabla de herramientas, limitaciones y conexiones con la unidad 4 y con el proyecto del segundo parcial. (2) Arreglo de formato: agregué una línea en blanco tras la tabla de separación-d para que la frase siguiente no se lea como parte de la tabla. (3) Agregué al aviso inicial una cita del temario. Todo lo de 3.7 viene de conocimiento propio: la fuente solo nombra el tema «3.7 práctica en aplicaciones reales». No incluí la barra de navegación ni los pies automáticos porque los agrega el controlador.",
+  "archivos": [
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 05 Razonamiento probabilístico y redes bayesianas.md"
+  ],
+  "retirados": []
+}

@@ -1,0 +1,465 @@
+CAP. 8. LENGUAJES DE
+PROGRAMACIÓN LÓGICA
+Estructura y semántica de lenguajes de
+             programación
+
+       Ing. Informática - UMSS
+Lenguajes de programación
+Mercury: es un lenguaje de programación funcional y lógico que se basa en
+Prolog. Mercury combina características de programación lógica y funcional
+para mejorar la eficiencia y la seguridad del programa.
+
+Oz: es un lenguaje de programación multiparadigma que combina
+programación lógica, funcional y concurrente. Oz utiliza una notación de
+programación lógica similar a Prolog, pero también permite la definición de
+funciones.
+Lenguajes de programación
+Visual Prolog: es un L.P. O.O. y lógico que se utiliza principalmente
+para la programación de aplicaciones empresariales. Utiliza un
+conjunto de reglas lógicas y un conjunto de objetos orientados a
+objetos para la programación.
+
+Datalog: es un L.P. lógico que se utiliza principalmente para la
+manipulación de bases de datos relacionales. Datalog se basa en
+Prolog y utiliza una notación de programación lógica para definir
+reglas y consultas de la base de datos.
+¿Para qué sirven los L.P. lógica?
+1.Sistemas expertos, son programas de computadora que utilizan
+conocimientos expertos y reglas lógicas para tomar decisiones en un
+dominio específico. Los lenguajes de programación lógica se utilizan
+para construir la base de conocimientos y las reglas que guían el
+comportamiento del sistema experto.
+2.Sistemas de diagnóstico: los LP lógica se utilizan para construir
+sistemas de diagnóstico en los que se infiere el diagnóstico de un
+paciente a partir de síntomas y resultados de pruebas.
+3.Sistemas de planificación: los LP lógica se utilizan para construir
+sistemas de planificación que pueden ayudar a planificar acciones
+en un entorno complejo y en constante cambio.
+¿Para qué sirven los lenguajes de
+programación lógica?
+4. Sistemas de procesamiento de lenguaje natural: los LP lógica
+se utilizan para construir sistemas de procesamiento de lenguaje
+natural que pueden comprender y responder preguntas en lenguaje
+natural.
+
+En general, los lenguajes de programación lógica son útiles en
+cualquier situación en la que se requiera un razonamiento lógico
+complejo para resolver problemas. Algunas de las ventajas de los
+lenguajes de programación lógica incluyen su capacidad para
+representar conocimiento complejo y su capacidad para inferir
+nuevas conclusiones a partir de hechos conocidos.
+Ejemplos de software comercial en Prolog
+XSB es un sistema de base de datos lógica. Se utiliza en
+aplicaciones comerciales para el procesamiento y análisis de grandes
+conjuntos de datos, especialmente en entornos de investigación y
+análisis de datos.
+B-Prolog es un sistema de programación lógica. Se utiliza en
+aplicaciones comerciales para el desarrollo de sistemas expertos,
+optimización de problemas y planificación de recursos.
+Ciao Prolog es un entorno de desarrollo de software. Se utiliza en
+aplicaciones comerciales para el desarrollo de aplicaciones web,
+inteligencia artificial y sistemas de información empresarial.
+Ejemplos de software comercial
+desarrollado en Prolog
+ECLiPSe es un sistema de programación lógica. Se utiliza en
+aplicaciones comerciales para el desarrollo de sistemas de
+planificación,    optimización       de   problemas    y   aplicaciones   de
+inteligencia artificial.
+
+SICStus      Prolog        es   un   sistema   de     programación    lógica
+comercialmente disponible que se utiliza en aplicaciones comerciales
+para el desarrollo de sistemas expertos, procesamiento del lenguaje
+natural y aplicaciones de inteligencia artificial.
+Características de los lenguajes
+de programación lógica
+Hechos son proposiciones simples que son verdaderas o falsas
+
+Reglas definen cómo se relacionan los hechos para inferir
+nuevas proposiciones.
+
+Los lenguajes de programación lógica se basan en la inferencia
+para resolver problemas. El motor de inferencia del lenguaje
+utiliza las reglas y hechos para inferir nuevas proposiciones y
+deducir soluciones al problema.
+  Características de los L.P. lógica
+▪Los programas se escriben de forma declarativa, es decir, se
+describe lo que se desea obtener en lugar de cómo obtenerlo.
+▪No determinismo: El motor de inferencia puede generar múltiples
+soluciones para un mismo problema, y no siempre se puede predecir
+cuál será la solución generada. Esto se debe a que la inferencia se
+basa en reglas lógicas y no en instrucciones detalladas que
+determinen una única solución.
+▪Recursión: definir una regla en términos de sí misma.
+ Fundamentos Matemáticos
+La programación lógica se basa en la lógica matemática y la
+teoría de conjuntos.
+
+• La lógica proposicional es la parte de la lógica matemática
+que estudia las proposiciones y las operaciones que se
+pueden realizar con ellas. En la programación lógica, las
+proposiciones se utilizan para representar hechos o verdades
+del dominio del problema. Las operaciones que se utilizan en
+la lógica proposicional son la negación, la conjunción, la
+disyunción, la implicación y la equivalencia.
+Fundamentos Matemáticos
+•La lógica de predicados es una extensión de la lógica proposicional
+que permite la representación de relaciones entre objetos y la
+definición de cuantificadores, como "para todo" o "existe". En la
+programación lógica, la lógica de predicados se utiliza para definir las
+reglas que permiten inferir nuevas proposiciones a partir de las
+existentes.
+
+•La teoría de conjuntos es el estudio de los conjuntos y las
+relaciones entre ellos. En la programación lógica, los conjuntos se
+utilizan para representar los objetos del dominio del problema, y las
+relaciones entre ellos se definen mediante las reglas lógicas.
+Fundamentos Matemáticos
+• El cálculo de predicados de primer orden es una extensión de la lógica de
+predicados que permite la cuantificación sobre objetos individuales. En la
+programación lógica, el cálculo de predicados de primer orden se utiliza
+para definir las reglas que permiten inferir nuevas proposiciones a partir de
+las existentes.
+• La teoría de la computabilidad es el estudio de los límites y posibilidades
+de la computación. En la programación lógica, la teoría de la
+computabilidad se utiliza para estudiar la eficiencia y la complejidad de los
+algoritmos y programas desarrollados en el lenguaje.
+CONCEPTOS FUNDAMENTALES
+Los programas lógicos pueden ser entendidos y estudiados a partir
+de: valores de verdad (false, true) y deducción lógica. Los conceptos
+fundamentales que deben considerarse para la programación lógica
+son:
+
+• Aserciones o confirmaciones.
+
+• Clausulas de Horn.
+
+• Relaciones.
+CONCEPTOS FUNDAMENTALES
+Una aserción tiene la forma de r(T1…Tm) donde r es una relación
+m-aria,
+y donde T1,…,Tm son términos (expresiones), posiblemente
+conteniendo variables.
+
+
+Una clausula de Horn tiene la forma:
+A0 si A1 y …. y An
+
+
+Informalmente, esta clausula significa que, si todas las aserciones
+A1, … ,An son verdad, entonces podemos inferir que la aserción A0
+es verdad. De otro modo, podemos inferir que A0 es falsa
+simplemente porque alguna Aj es falsa:
+una clausula de Horn esta escrita en términos de “Si" en lugar de “Si
+y solo si".
+CONCEPTOS FUNDAMENTALES
+Hecho
+Un hecho es un caso especial de una clausula de Horn donde n = 0:
+A0
+Este hecho determina que la aserción A0 la cual es verdad
+incondicionalmente.
+Relaciones
+Considerar dos conjuntos de valores S y T.
+Sea r una relación entre S y T si, para cada x en S e y en T, r(x; y)
+es ya sea true o false. Por ejemplo > es una relación entre números,
+puesto que para cualquier par de números x e y, x > y es true o
+false (Por convención escribimos x > y en lugar de > (x; y)).
+La programación lógica sígnica implementar relaciones, escribiendo
+una relación r en el programa, se pueden hacer consultas al mismo.
+CONCEPTOS
+Por ejemplo:
+•Dado a y u, determine si r(a; u) es verdad.
+•Dado a; encontrar todo Y tal que r(a; Y ) es verdad.
+•Dado u; encontrar todo X tal que r(X; u) es verdad.
+•Encontrar todo X e Y tal que r(X; Y ) es verdad.
+Unificación
+Supongamos dos predicados:
+predicado(t1,t2).
+predicado(X,Y).
+Ambos predicados pueden unificarse en Lógica de predicados con la
+sustitución:
+X por t1 y Y por t2.
+Unificar es sustituir una variable por un término.
+Leer e imprimir
+pide(X):-write(“Introduce un numero:”), nl, read(X).
+cuad(X):-X2 isX*X, write(“el cuadrado es: “), write(X2).
+cuad:-pide(X),cuad(X).
+?-cuad.
+Introduce un numero:
+|: 5.
+el cuadrado es: 25
+true.
+4
+Estructuras
+Se pueden utilizar varios datos a la vez:
+nacimiento(jose,fecha(20,ene,1987)).
+?-nacimiento(jose, X).
+X=fecha(20,ene,1987).
+yes.
+?-nacimiento(X,fecha(Y,ene,Z)).
+X=jose
+yes.
+                                 is
+X is E
+•Asocia a la variable X el valor de evaluar la expresión numérica E.
+•Todas las variables E deben estar instanciadas a valores
+numéricos.
+•Si E es una expresión aritmética, ésta se evalúa y el resultado se
+unifica con X.
+?-5 is 3+2.
+Yes.
+?-X is sqr(4).
+X=2.0
+Yes.
+variable anónima ( _ )
+Con la cuando estamos interesados en saber si
+existe    algún     objeto    que   cumpla      un
+objetivo(meta).
+En el objetivo, la variable anónima hay que verla
+como una variable libre, sin ninguna
+cuantificación, que forzará una única sustitución:
+la primera que se encuentre.
+Ejemplos de consultas
+?-gusta(X,maria). % ¿A quién le gusta María?
+?-gusta(_,maria). % ¿Hay alguien a quien le gusta María?
+?-gusta(maria,_). % ¿Hay alguien que le guste a María?
+?-gusta(juan,X) , gusta(maria,Y). % ¿?
+?-gusta(juan,X) , gusta(maria,X). %Gustos comunes de Juan y María?
+Predicado fail
+Es un predicado predefinido, sin argumentos, que siempre fracasa
+como objetivo, lo que hace que se desencadene automáticamente el
+proceso de backtracking.
+
+padre(juan,cristina).
+
+padre(carlos,luis).
+
+padre(carlos,juan).
+
+todos:-padre(X,Y), write(X),write(“ es el padre de ”),write(Y), nl, fail.
+EL PREDICADO CORTE !
+Es un predicado predefinido y no tiene argumentos.
+
+•Se utiliza para impedir el backtracking.
+
+•Hacer que el programa sea más eficiente, porque no malgastará
+tiempo ni memoria intentando satisfacer objetivos que podemos
+decir de antemano que nunca contribuirán a una solución.
+Ejemplo, suponer que tenemos una función f : R → R:
+
+
+
+
+  f(X,0):-X<=3.
+  f(X,2) :-X > 3, X <=6.
+  f(X,4):-X > 6.
+  ?-f(4,Y)
+  Prolog encuentra la solución Y = 2, pero ha intentado buscar otra solución en la
+  tercera regla, sabemos que las reglas son excluyentes.
+  f(X,0):-X<=3,!.
+  f(X,2) :-X > 3, X <=6,!.
+  f(X,4):-X > 6.
+EL PREDICADO CORTE !
+También se puede usar el Corte para indicar una única solución.
+
+
+factorial(0,1):-!.
+factorial(N,F):-N1 isN-1, factorial(N1,F1),F isF1*N.
+El siguiente programa ilustra cómo
+aprobar un examen:
+
+persona(maria).                   tutor(maria,juan).
+persona(alfredo).                 tutor(juan,susana).
+persona(tomas).                   aprueba_examen(X) :-preparado_para_examen(X).
+persona(susana).                  aprueba_examen(X) :-persona(X),examen_facil.
+persona(juan).                    preparado_para_examen(X) :-sabe_todo(X).
+lee_libro(alfredo).               preparado_para_examen(X) :-asiste_a_clases(X),
+                                                        realiza_ejercicios(X),
+lee_libro(maria).
+                                  lee_libro(X).
+asiste_a_clases(alfredo).         preparado_para_examen(X) :-
+asiste_a_clases(maria).           preparado_para_examen(Y),tutor(Y,X).
+realiza_ejercicios(alfredo).
+realiza_ejercicios(maria).
+sabe_todo(tomas).
+                Para cada inciso indicar la Consulta en Prolog y Resultados.
+                a) ¿Aprueba el examen Juan?
+                b) ¿Está Susana preparada para el examen?
+                c) ¿Quién es el sabio del grupo?
+                d) ¿Quiénes aprueban el examen?
+CICLOS
+Por ejemplo para imprimir los números del 1 al
+10 se usa:
+
+lista(M, N):- M<N, nl, write(M), NuevoM is M+1, lista(NuevoM, N).
+BACKTRAKING
+Retroceso
+                        A
+
+
+
+                B               G
+
+
+            C       D       E       F
+BACKTRAKING
+Las consultas pueden tener una o varias metas (goals). Por ejemplo:
+
+
+
+   compra(X,Y):-
+   sevende(Y),gusta(X,Y),bueno(Y).
+   sevende(vestido).
+   sevende(sombrero).
+   sevende(zapatos).
+   gusta(jaime,zapatos).
+   gusta(maria,vestido).
+   gusta(maria,sombrero).
+   bueno(sombrero).
+Ejemplo
+compra(Z,vestido):-sevende(vestido),
+                     gusta(Z,vestido),bueno(vestido).
+Busca la cláusula para sustituir Z, teniendo a vestido como
+segundo argumento y encuentra gusta(maria,vestido)
+Se UNIFICA Z con maria y tiene:
+
+compra(maria,vestido):-sevende(vestido),
+                  gusta(maria,vestido),
+bueno(vestido).
+No hay regla que satisfaga bueno(vestido).
+
+Esto no significa que compra(maria,vestido) haya
+fracasado, sino que se ha seleccionado una cláusula que
+no conduce a la solución.
+Ejemplo
+Aplica el backtracking
+
+
+compra(Z,sombrero):sevende(sombrero),
+                         gusta(Z,sombrero), bueno(sombrero).
+
+
+Busca la cláusula para sustituir Z (de izq.a der.), teniendo a vestido
+como segundo argumento y encuentra gusta(maria,sombrero).
+La regla tiene éxito porque se hace una prueba satisfactoria a
+bueno(sombrero).
+RECURSIVIDAD
+Ejemplo Máximo Común divisor
+Según el algoritmo de Euclides:
+  mcd x 0 = x
+  mcd x y = mcd y (mod x y)
+
+
+En Prolog.
+mcd(X,0,X).
+mcd(X,Y,Z):-U isX modY, mcd(Y,U,Z).
+RECURSIVIDAD
+               mcd2(X,0,X).
+               mcd2(X,Y,mcd2(Y,X,Z)).
+               ?-mcd2(2,4,X).
+               Correct to: "mcd(2,4,X)"? yes
+               X=2.
+               ?-mcd2(2,4,X).
+               Correct to: "mcd(2,4,X)"? no
+               ERROR: residue_vars/2: Undefined
+               procedure: mcd2/3
+               ERROR: However, there are definitions for:
+               ERROR: mcd/3
+               Exception: (7) mcd2(2, 4, _G1999) ? creep
+LISTAS
+Una lista se compone de:
+•Cabeza[head]: el primer término de la lista.
+•Cola[tail]: la lista esta formada por todos los elementos menos el
+primero.
+
+
+                               [a|b,c]
+          LISTA            [X|_]           [_|X}
+[a, b, c]         a                [b,c]
+[[a, b], c]       [a, b]           [c]
+
+[a, [b, c] ]
+
+[X+Y,Z]
+[]
+[a]
+          LISTA            [X|_]             [_|X}
+[a, b, c]         a                [b,c]
+[[a, b], c]       [a, b]           [c]
+
+[a, [b, c] ]      a                [[b,c]]
+
+[X+Y,Z]           X+Y              [Z]
+[]
+[a]               a                []
+Ejemplos
+% Mostrar por pantalla los elementos de una lista.
+mostrarLista(L):- L=[Cab|Res], write(Cab), nl, mostrarLista(Res).
+
+
+% La unificación podemos hacerla directamente en la misma
+cabeza de la regla
+mostrarLista([Cab|Res]):-write(Cab), nl, mostrarLista(Res).
+?-mostrarLista([1,2,3,4]).
+1
+2
+3
+4
+4
+....
+2
+3
+....
+4
+4
+3
+4
+4
+false.
+mostrarLista([]).
+mostrarLista([Cab|Res]):- write(Cab), nl, mostrarLista(Res).
+
+
+?-mostrarLista([1,2,3,4]).
+1
+2
+3
+4
+true 24
+Ejercicios
+1. Hallar la longitud de una lista (es decir, el número de
+elementos que contiene).
+
+
+2. Insertar un elemento al final de la lista.
+
+
+3. Devuelve el ultimo elemento de la lista.
+Sistema experto
+Un sistema experto es la representación del conocimiento de un
+experto humano.
+
+  Medico
+
+  Veterinario
+
+  Mecánico
+
+  Cualquier experto en un tema.
+Caso de estudio
+Sistema experto que ayude a las personas a diagnosticar las
+enfermedades de los peces goldfish.
+BASE DE CONOCIMIENTOS
+Hidropesia, el pez tiene: las escamas levantadas, los ojos sobre
+salidos, falta de apetito, tiene el vientre hinchado.
+•Vejiga_natatoria, el pez tiene: el vientre hinchado, problemas de
+equilibrio, falta de apetito, aletargamiento.
+•Punto_blanco_ich, el pez tiene: puntos blancos a lo largo del cuerpo
+y aletas, aletargamiento, aletas retraidas.
+•Estres, el pez tiene: estados de agresividad, falta de apetito,
+aletargamiento, venas rojizas y dilatadas.
+•Parasito_hexamita, el pez tiene: un hoyo en la cabeza, falta de
+apetito, aletargamiento, la cabeza con sangre y tejido muerto.
+Enlaces
+http://codebotic.blogspot.com/2014/09/sistema-experto-diagnosticador-de.html
+https://www.youtube.com/watch?v=VjrAOdBPH1c
+

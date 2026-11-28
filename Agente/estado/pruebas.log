@@ -1,0 +1,85 @@
+test_add_subject_and_detect (test_flujo.FlowTests.test_add_subject_and_detect) ... ok
+test_answer_link_goes_to_separate_note (test_flujo.FlowTests.test_answer_link_goes_to_separate_note) ... ok
+test_changed_original_blocks_publication (test_flujo.FlowTests.test_changed_original_blocks_publication) ... ok
+test_check_links_reports_missing (test_flujo.FlowTests.test_check_links_reports_missing) ... ok
+test_comment_correction_preserves_comment_and_other_outputs (test_flujo.FlowTests.test_comment_correction_preserves_comment_and_other_outputs) ... ok
+test_comment_edited_during_run_blocks_publication (test_flujo.FlowTests.test_comment_edited_during_run_blocks_publication) ... ok
+test_config_accepts_name_and_path_dict (test_flujo.FlowTests.test_config_accepts_name_and_path_dict) ... ok
+test_copied_metadata_is_removed_but_body_is_preserved (test_flujo.FlowTests.test_copied_metadata_is_removed_but_body_is_preserved) ... ok
+test_course_packet_includes_all_extracted_text_without_truncation (test_flujo.FlowTests.test_course_packet_includes_all_extracted_text_without_truncation) ... ok
+test_course_regeneration_retires_old_ia_notes_but_keeps_human_ones (test_flujo.FlowTests.test_course_regeneration_retires_old_ia_notes_but_keeps_human_ones) ... ok
+test_duplicate_types_rejected (test_flujo.FlowTests.test_duplicate_types_rejected) ... ok
+test_engine_rejects_unknown (test_flujo.FlowTests.test_engine_rejects_unknown) ... ok
+test_human_edit_is_not_overwritten (test_flujo.FlowTests.test_human_edit_is_not_overwritten) ... ok
+test_internal_symlink_cannot_import_client_context (test_flujo.FlowTests.test_internal_symlink_cannot_import_client_context) ... ok
+test_invalid_reference_publishes_nothing (test_flujo.FlowTests.test_invalid_reference_publishes_nothing) ... ok
+test_new_source_requires_new_inventory (test_flujo.FlowTests.test_new_source_requires_new_inventory) ... ok
+test_preserves_original_and_publishes_separate_answers (test_flujo.FlowTests.test_preserves_original_and_publishes_separate_answers) ... ok
+test_relocate_moves_folder_rewrites_links_and_keeps_bytes (test_flujo.FlowTests.test_relocate_moves_folder_rewrites_links_and_keeps_bytes) ... ok
+test_replay_rejected (test_flujo.FlowTests.test_replay_rejected) ... ok
+test_response_from_folder_publishes (test_flujo.FlowTests.test_response_from_folder_publishes) ... ok
+test_safe_name_and_prefix (test_flujo.FlowTests.test_safe_name_and_prefix) ... ok
+test_table_gets_blank_line_outside_code (test_flujo.FlowTests.test_table_gets_blank_line_outside_code) ... ok
+test_topic_without_its_practice_is_rejected (test_flujo.FlowTests.test_topic_without_its_practice_is_rejected) ... ok
+test_traversal_and_external_symlink_rejected (test_flujo.FlowTests.test_traversal_and_external_symlink_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.233s
+
+OK
+demo: 1 fuentes; {'texto_markdown': 1}
+Movida Material/Carrera/Nueva Materia -> Humano/Materias/Nueva Materia; 0 archivos con enlaces actualizados
+nueva-materia: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-6e72dbf4 (1904 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-d140d531 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+Comentario creado: C-d83e308be1
+Tarea preparada: 20261126T135543-26e63051 (2036 caracteres; sin truncar)
+Publicados 1 productos; pendientes de revisión humana.
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-e03bb252 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+Comentario creado: C-67c0a480f7
+Tarea preparada: 20261126T135543-083584e5 (2010 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 2 fuentes; {'texto_markdown': 2}
+Tarea preparada: 20261126T135543-9c6cb942 (31999 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-8d3ef536 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+Tarea preparada: 20261126T135543-e2559819 (1904 caracteres; sin truncar)
+Publicados 6 productos; pendientes de revisión humana.
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-0e57cdfd (1904 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-f27a0336 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+Tarea preparada: 20261126T135543-260e435a (1904 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-fa43af9a (1904 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-e2829896 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+demo: 1 fuentes; {'texto_markdown': 1}
+Movida Material/Demo -> Humano/Materias/Demo; 3 archivos con enlaces actualizados
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-538ccd59 (1904 caracteres; sin truncar)
+Publicados 10 productos; pendientes de revisión humana.
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-c0ac8421 (1904 caracteres; sin truncar)
+Publicados 6 productos; pendientes de revisión humana.
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+demo: 1 fuentes; {'texto_markdown': 1}
+Tarea preparada: 20261126T135543-cd8420e3 (1904 caracteres; sin truncar)
+demo: 1 fuentes; {'texto_markdown': 1}

@@ -1,0 +1,8 @@
+## Tablero de Control 
+Presentación visual de indicadores clave con gráficos y métricas. 
+
+## Almacenamiento de datos 
+Resrvorio para datos estructurados y no estructurados de la organización. 
+
+## Análisis predictivo
+Utilización de algoritmos y modelos para predecir tendencias futuras. 

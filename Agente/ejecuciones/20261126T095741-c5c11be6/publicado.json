@@ -1,0 +1,20 @@
+{
+  "fecha_utc": "2026-11-26T09:57:41.711761+00:00",
+  "resumen": "Apuntes mejorados por tema (3) a partir de las tres clases y el cronograma de Taller de Grado 2; productos de práctica reutilizados.",
+  "archivos": [
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación.md",
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad.md",
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - Observaciones.md",
+    "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - Práctica.md",
+    "Humano/Estudio/taller-grado-2/Simulacros/Taller de Grado 2 - Simulacro.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/taller-grado-2/Apuntes/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Practicas/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Simulacros/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/curso-integrado.md"
+  ]
+}

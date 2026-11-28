@@ -1,0 +1,657 @@
+{
+  "id": "20261126T134405-e22bcfd2",
+  "materia": "bi-bigdata",
+  "fecha_utc": "2026-11-26T13:44:05.770316+00:00",
+  "primaria": "Humano/Materias/Business Intelligence y Big Data/Indice Business Intelligence y Big Data.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "040288f693df",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/Indice Business Intelligence y Big Data.md",
+      "sha256": "f3ef58828cd36dd7ce536b9439a2346cc8d8dc92e40113dff412ef122d2031d5",
+      "bytes": 2357,
+      "estado": "texto_markdown",
+      "caracteres": 2331,
+      "extraccion": "Agente/estado/bi-bigdata/texto/040288f693df.txt"
+    },
+    {
+      "id": "dc362257ab6e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.0. Qué es el Business Intelligence.md",
+      "sha256": "49507297f1c291e430c922cf38bdcc73f7b165d0139da1de90258fd23d5b404d",
+      "bytes": 549,
+      "estado": "texto_markdown",
+      "caracteres": 543,
+      "extraccion": "Agente/estado/bi-bigdata/texto/dc362257ab6e.txt"
+    },
+    {
+      "id": "11aa2ca4e361",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.1. Componentes del Business Intelligence.md",
+      "sha256": "4a9ec1887637f16d046d98637e7d1780ac070de7318308f237ae000dd390fbbd",
+      "bytes": 1437,
+      "estado": "texto_markdown",
+      "caracteres": 1410,
+      "extraccion": "Agente/estado/bi-bigdata/texto/11aa2ca4e361.txt"
+    },
+    {
+      "id": "d0e8fa961b14",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.2. Beneficios del Business Intelligence.md",
+      "sha256": "c7fc76d7bbbb1306b47eda2dddbcb8474bbe3c561dfe30c8662b096dd559e09e",
+      "bytes": 594,
+      "estado": "texto_markdown",
+      "caracteres": 590,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d0e8fa961b14.txt"
+    },
+    {
+      "id": "895074aa31fe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.3. Implementación del Business Intelligence.md",
+      "sha256": "573ad70788659941c7662d0401884ee172f5374525530640a7c9fc8c815786de",
+      "bytes": 563,
+      "estado": "texto_markdown",
+      "caracteres": 556,
+      "extraccion": "Agente/estado/bi-bigdata/texto/895074aa31fe.txt"
+    },
+    {
+      "id": "16168e2cfc0a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.4. Desafíos del Business Intelligence.md",
+      "sha256": "c511b4fb8354ef9367cd12b834abd412905e0768ed464b9567600ad1bb6bf700",
+      "bytes": 675,
+      "estado": "texto_markdown",
+      "caracteres": 660,
+      "extraccion": "Agente/estado/bi-bigdata/texto/16168e2cfc0a.txt"
+    },
+    {
+      "id": "53b0749496ca",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.5. Tipos de Datos.md",
+      "sha256": "f8c073bb59c2560137b08438f0646e8a7da64fa07894c18b597924cbaa37835f",
+      "bytes": 712,
+      "estado": "texto_markdown",
+      "caracteres": 703,
+      "extraccion": "Agente/estado/bi-bigdata/texto/53b0749496ca.txt"
+    },
+    {
+      "id": "1fd5b773e016",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.6. Proceso de analítica.md",
+      "sha256": "a9cc7d7132c856223776a9185ba9becd4166e9e12b5fa4d7ffe2461d74ddc550",
+      "bytes": 653,
+      "estado": "texto_markdown",
+      "caracteres": 640,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1fd5b773e016.txt"
+    },
+    {
+      "id": "fdaee0395ec5",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.7. Herramienta de Business Intelligence.md",
+      "sha256": "97f3dd4e165d90b666940552e0a45a61e7012fac3746def44368a7b788edb8df",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 292,
+      "extraccion": "Agente/estado/bi-bigdata/texto/fdaee0395ec5.txt"
+    },
+    {
+      "id": "43c9a9e6c24f",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/1.8. Tendencias en Business Intelligence.md",
+      "sha256": "dce62cf2a95ae9a44bd97b98e9a32942576d8d6b8d3f55cecff6bb6fbfcd4421",
+      "bytes": 514,
+      "estado": "texto_markdown",
+      "caracteres": 506,
+      "extraccion": "Agente/estado/bi-bigdata/texto/43c9a9e6c24f.txt"
+    },
+    {
+      "id": "bdb513e10e13",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.1. Introducción a Business Intelligence.md",
+      "sha256": "c35a91109f121eba50f562897bb082959bb887997baf2ccff498971b8e3b7878",
+      "bytes": 261,
+      "estado": "texto_markdown",
+      "caracteres": 257,
+      "extraccion": "Agente/estado/bi-bigdata/texto/bdb513e10e13.txt"
+    },
+    {
+      "id": "2582e2b069ad",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.2. Definición de Business Intelligence.md",
+      "sha256": "c4af02e9191c89fe2cb85511d5a53ad366f87c2b778121652d9cd3cbc77e22a5",
+      "bytes": 388,
+      "estado": "texto_markdown",
+      "caracteres": 379,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2582e2b069ad.txt"
+    },
+    {
+      "id": "ff8729035ad2",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.3 antecedentes del Business Intelligence.md",
+      "sha256": "5d7048874af3db29ead6ca91569ee08c93fbbf7a387a1b08c87f7b00f9135e7d",
+      "bytes": 439,
+      "estado": "texto_markdown",
+      "caracteres": 430,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ff8729035ad2.txt"
+    },
+    {
+      "id": "373a21265f2d",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.4. Quién necesita Business Intelligence.md",
+      "sha256": "a961a6d2bb68cfa913de5744e4c5ba0b822437418191d235283aeda58dba8721",
+      "bytes": 476,
+      "estado": "texto_markdown",
+      "caracteres": 472,
+      "extraccion": "Agente/estado/bi-bigdata/texto/373a21265f2d.txt"
+    },
+    {
+      "id": "ceb1b0fdcfa1",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.5.Por qué se necesita Business Intelligence.md",
+      "sha256": "db4830f2c490c46798abe1f50c911f323a1bc04d279d9f92b5b7e36ff5652d78",
+      "bytes": 370,
+      "estado": "texto_markdown",
+      "caracteres": 368,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ceb1b0fdcfa1.txt"
+    },
+    {
+      "id": "d341e05c8ebe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.6. Componentes del Business Intelligence.md",
+      "sha256": "e368eae1a86c9fb77df819e67e63dd987cac6007f241875f38b6189806536bfc",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 288,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d341e05c8ebe.txt"
+    },
+    {
+      "id": "0557c97a805a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.7. Procesos de Implementación de Business Intelligence.md",
+      "sha256": "d03f077b230e588f67b31954d097d1200163aae18e4fb00da556762de942b915",
+      "bytes": 309,
+      "estado": "texto_markdown",
+      "caracteres": 299,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0557c97a805a.txt"
+    },
+    {
+      "id": "b364a3699b05",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.8. Herramientas de Business Intelligence.md",
+      "sha256": "3b2d137402fe9a6a2e86d6e0a82be45b7e3daf31ceff340aa6829ff774f0abc2",
+      "bytes": 305,
+      "estado": "texto_markdown",
+      "caracteres": 302,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b364a3699b05.txt"
+    },
+    {
+      "id": "8e1b928b49d5",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/2.9. Conclusiones y Recomendaciones.md",
+      "sha256": "8d5ce35cbccd6657248792eb55279e97dbe676da0d78c4266bb2a986602f51de",
+      "bytes": 180,
+      "estado": "texto_markdown",
+      "caracteres": 177,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8e1b928b49d5.txt"
+    },
+    {
+      "id": "a83fce0fd029",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.1. La minería de Datos Una visión Multidimensional.md",
+      "sha256": "a21cc2c4cd7f966f52db9c0c9bacf4dea54b470b36d446a2ca672c02f8b34f8a",
+      "bytes": 514,
+      "estado": "texto_markdown",
+      "caracteres": 508,
+      "extraccion": "Agente/estado/bi-bigdata/texto/a83fce0fd029.txt"
+    },
+    {
+      "id": "4704d55ca6fe",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.10. Data Warehouse Empresa Ventas Masivas.md",
+      "sha256": "716452657d31e043cedc3cbafa352de386df2ececa24e3e81c2ba96f2fbb9fcf",
+      "bytes": 28,
+      "estado": "texto_markdown",
+      "caracteres": 28,
+      "extraccion": "Agente/estado/bi-bigdata/texto/4704d55ca6fe.txt"
+    },
+    {
+      "id": "b5dfb4b08729",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.11. OLAP (Online Analytical Processing).md",
+      "sha256": "f2b0d12859214096f824682c6ca6f04f501c448ac43033d8d13fe94ce23a1d7c",
+      "bytes": 149,
+      "estado": "texto_markdown",
+      "caracteres": 149,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b5dfb4b08729.txt"
+    },
+    {
+      "id": "ee1fd4e71fa4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.12. Relación BI y DM (Data Mining).md",
+      "sha256": "56c02394ce2dfd09833a7cfa86cb15c097e33bcd4fa4fb1ba716d5abf11efe42",
+      "bytes": 668,
+      "estado": "texto_markdown",
+      "caracteres": 655,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ee1fd4e71fa4.txt"
+    },
+    {
+      "id": "0560882ec581",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.13. BI+DM.md",
+      "sha256": "30920bcfcd797319d8c3df91e4449c3359280d35e2161241969ea61b8b1cebb0",
+      "bytes": 524,
+      "estado": "texto_markdown",
+      "caracteres": 519,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0560882ec581.txt"
+    },
+    {
+      "id": "f5c66309d994",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.14. Clasificación (segmentación Clientes f(Edad, Ingresos)).md",
+      "sha256": "ae7e0996e08c025d446a7d1afcb8bb5ba9bccd8229f57f5ac2ef1c06942319a1",
+      "bytes": 30,
+      "estado": "texto_markdown",
+      "caracteres": 30,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f5c66309d994.txt"
+    },
+    {
+      "id": "eac543bddde9",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.2.Evolucion de los sistemas de Bases de Datos.md",
+      "sha256": "85f243a7d6d47d50eac6a304a96edb7fcf770fb9d2c1d7fa0a728396df66f384",
+      "bytes": 30,
+      "estado": "texto_markdown",
+      "caracteres": 30,
+      "extraccion": "Agente/estado/bi-bigdata/texto/eac543bddde9.txt"
+    },
+    {
+      "id": "7360120540cb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.3. Procesos de Descubrimiento de Conocimientos.md",
+      "sha256": "f6c8b07eb890a4fc7c79d3bb372553c96b25fef349ba661893e78a82602bc4c2",
+      "bytes": 440,
+      "estado": "texto_markdown",
+      "caracteres": 432,
+      "extraccion": "Agente/estado/bi-bigdata/texto/7360120540cb.txt"
+    },
+    {
+      "id": "53b9edaa11bb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.4. Tipos de Datos y Almacenamiento.md",
+      "sha256": "ca7454ee878824486c4749ccb35b4bcf82486ef09d8f9eb75d5f5dadd5509876",
+      "bytes": 372,
+      "estado": "texto_markdown",
+      "caracteres": 365,
+      "extraccion": "Agente/estado/bi-bigdata/texto/53b9edaa11bb.txt"
+    },
+    {
+      "id": "b158247b2bb4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.5. Mineria de datos Multidimensionales.md",
+      "sha256": "a65b5a1766105f307c808aeb54a3f9fa4a475c39ec9aba93e9926fb0ba36a97c",
+      "bytes": 346,
+      "estado": "texto_markdown",
+      "caracteres": 335,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b158247b2bb4.txt"
+    },
+    {
+      "id": "1b5edf726efb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.6. Tecnologías y Aplicaciones.md",
+      "sha256": "338b227c5a683b555ffc9100f0a9f1300f25d914fd2fdf0836d47dd3f4a49399",
+      "bytes": 444,
+      "estado": "texto_markdown",
+      "caracteres": 436,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1b5edf726efb.txt"
+    },
+    {
+      "id": "9db5bcc9dc3b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.7. Conceptos relacionados con la minería de datos.md",
+      "sha256": "203fbdf3afd456067182ff61567a5ee23f0fca45aa3961544e273964d6f5612e",
+      "bytes": 29,
+      "estado": "texto_markdown",
+      "caracteres": 29,
+      "extraccion": "Agente/estado/bi-bigdata/texto/9db5bcc9dc3b.txt"
+    },
+    {
+      "id": "a74456d4ddb3",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.8. Desafíos y áreas de investigación.md",
+      "sha256": "e8a5fdab5012c28ebb3bcd30d06e8b03c9c290d03d1f1607df0ca095f0260326",
+      "bytes": 212,
+      "estado": "texto_markdown",
+      "caracteres": 210,
+      "extraccion": "Agente/estado/bi-bigdata/texto/a74456d4ddb3.txt"
+    },
+    {
+      "id": "b9fc3ad779c8",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/3.9. Etapas de la inteligencia de negocios.md",
+      "sha256": "dde3dfde8b70f3642dfc90054a57c7f07a95894eaf8ae5d0325e7e0de1633f78",
+      "bytes": 29,
+      "estado": "texto_markdown",
+      "caracteres": 29,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b9fc3ad779c8.txt"
+    },
+    {
+      "id": "bd323342b3fb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.1 Data Warehouse Una visión general.md",
+      "sha256": "a7a1a83820b9cc3afe32d7a1a7f50ca59b6efb37dd5f3b3cc5ddab47a1e1c94b",
+      "bytes": 374,
+      "estado": "texto_markdown",
+      "caracteres": 369,
+      "extraccion": "Agente/estado/bi-bigdata/texto/bd323342b3fb.txt"
+    },
+    {
+      "id": "e7ae138fc5a4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.2 Niveles de Arquitectura en Data Warehouse.md",
+      "sha256": "1cca6d1c4607939ff3bc5e2b2e770fcb9fbf3396b51f0d813f6a05d6a983dd76",
+      "bytes": 352,
+      "estado": "texto_markdown",
+      "caracteres": 349,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e7ae138fc5a4.txt"
+    },
+    {
+      "id": "e4f597a81768",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.3. Metadatos en Data Warehouse.md",
+      "sha256": "cedb65f430551a9a5a1fe7b8d4d5083ff7b6c3f185a50e5767b7e052256c8b6f",
+      "bytes": 294,
+      "estado": "texto_markdown",
+      "caracteres": 291,
+      "extraccion": "Agente/estado/bi-bigdata/texto/e4f597a81768.txt"
+    },
+    {
+      "id": "ccba1328efaa",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.4. Modelos de Datos Multidimensionales.md",
+      "sha256": "3e10da66c9ff01fce5ebdad5cf75fc51edbc26b81ab2dedab6f8040181fbbf39",
+      "bytes": 226,
+      "estado": "texto_markdown",
+      "caracteres": 224,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ccba1328efaa.txt"
+    },
+    {
+      "id": "d1784a7aee89",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.5. Operaciones OLAP EN Data Warehouse.md",
+      "sha256": "6fb7dbe729bc29a88b2c5c231d5326c9733d650cf3c9be050d65c3a58bc4b37f",
+      "bytes": 177,
+      "estado": "texto_markdown",
+      "caracteres": 177,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d1784a7aee89.txt"
+    },
+    {
+      "id": "58e638d4fc78",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.6. Mineria de datos en Data Warehouse.md",
+      "sha256": "1933f9963af2a55e4192fa1a88df52a52da7f1059f202122c52c6edcaa261920",
+      "bytes": 234,
+      "estado": "texto_markdown",
+      "caracteres": 229,
+      "extraccion": "Agente/estado/bi-bigdata/texto/58e638d4fc78.txt"
+    },
+    {
+      "id": "9ba300ab83de",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.7. Servidores OLAP en Data Warehouse.md",
+      "sha256": "9a5f9a53c8dfca5f25a37e856d24d6b9cf4bc15422a9be2b2c58841916593121",
+      "bytes": 622,
+      "estado": "texto_markdown",
+      "caracteres": 617,
+      "extraccion": "Agente/estado/bi-bigdata/texto/9ba300ab83de.txt"
+    },
+    {
+      "id": "ef0c1bf9bc3c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/4.8. Generalización de Datos en Data Warehouse.md",
+      "sha256": "9ea1ef4415a4647f8238258949d386f751723e56583efa50904a515ae8bafc73",
+      "bytes": 279,
+      "estado": "texto_markdown",
+      "caracteres": 272,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ef0c1bf9bc3c.txt"
+    },
+    {
+      "id": "d888d36ed32a",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.1 La calidad de los datos.md",
+      "sha256": "0cf3083dc085f33d057442cbe08619b37307c5c68142bd937a48c3a056fa3864",
+      "bytes": 522,
+      "estado": "texto_markdown",
+      "caracteres": 510,
+      "extraccion": "Agente/estado/bi-bigdata/texto/d888d36ed32a.txt"
+    },
+    {
+      "id": "0ef240a8a665",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.10. Desafíos futuros.md",
+      "sha256": "cb0df3b78b88ca7192d5ee0d9f8944803cf77c8ab4fc9372cafaddf86a2395cc",
+      "bytes": 277,
+      "estado": "texto_markdown",
+      "caracteres": 272,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0ef240a8a665.txt"
+    },
+    {
+      "id": "f2c17e62e22b",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.2. Rutinas de Limpieza de Datos.md",
+      "sha256": "fe904ece386cbf389df2afeae516fc09fb7db1fd29973dd1c7fc7afbd753d62d",
+      "bytes": 445,
+      "estado": "texto_markdown",
+      "caracteres": 441,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f2c17e62e22b.txt"
+    },
+    {
+      "id": "ecd05a772ceb",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.3. Interacción de Datos.md",
+      "sha256": "4a8e93ea5c059df13d630ffd57ebc0196d4220d81d327348ada442b0887e95ee",
+      "bytes": 1033,
+      "estado": "texto_markdown",
+      "caracteres": 1016,
+      "extraccion": "Agente/estado/bi-bigdata/texto/ecd05a772ceb.txt"
+    },
+    {
+      "id": "f2b18ab3da84",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.4. Técnicas de Reducción de Datos.md",
+      "sha256": "5ced780cd81bba7ffcd1088477b65e7522730a759bc84b121fe439db2d44e918",
+      "bytes": 573,
+      "estado": "texto_markdown",
+      "caracteres": 559,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f2b18ab3da84.txt"
+    },
+    {
+      "id": "0f8df02dfdc7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.5. Rutinas de Transformación de Datos.md",
+      "sha256": "ceeaafd041ee5519c912b02e8b67458b0cfaea6a1bd70786457e212b52f831d5",
+      "bytes": 563,
+      "estado": "texto_markdown",
+      "caracteres": 551,
+      "extraccion": "Agente/estado/bi-bigdata/texto/0f8df02dfdc7.txt"
+    },
+    {
+      "id": "8237d538f914",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.6. Rutinas de Limpieza de Datos.md",
+      "sha256": "7fc48b6b7be4b08df09a5612e5c623c39e6fb2b426f064e182d38e96c9cf12e8",
+      "bytes": 84,
+      "estado": "texto_markdown",
+      "caracteres": 84,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8237d538f914.txt"
+    },
+    {
+      "id": "32560a821268",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.7. Métodos de Preprocesamiento de Datos.md",
+      "sha256": "56298f5a7145e6672112fdc3cf810425df23e6022fb09400f72885928f3bbcd7",
+      "bytes": 253,
+      "estado": "texto_markdown",
+      "caracteres": 250,
+      "extraccion": "Agente/estado/bi-bigdata/texto/32560a821268.txt"
+    },
+    {
+      "id": "1f47b910c90c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.8. Redefinición continua.md",
+      "sha256": "7b052adeea5531a4283c041081417d51eddb0df05f4a1c48523e25a4f63f6b4a",
+      "bytes": 696,
+      "estado": "texto_markdown",
+      "caracteres": 681,
+      "extraccion": "Agente/estado/bi-bigdata/texto/1f47b910c90c.txt"
+    },
+    {
+      "id": "6d00aa77b143",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/PRIMER PARCIAL/5.9. Avanzando hacia el futuro.md",
+      "sha256": "9b1ffa36e5f930f956e7f96a8f08c887076e28c1d41e70b49cc94922218b38df",
+      "bytes": 605,
+      "estado": "texto_markdown",
+      "caracteres": 588,
+      "extraccion": "Agente/estado/bi-bigdata/texto/6d00aa77b143.txt"
+    },
+    {
+      "id": "2bac979c9409",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/10. Data Lake.md",
+      "sha256": "92abaa635da81fd4a9c96f3acf8dee8017527dd90f5482c6bf705befbc868a89",
+      "bytes": 16317,
+      "estado": "texto_markdown",
+      "caracteres": 16134,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2bac979c9409.txt"
+    },
+    {
+      "id": "2040b6c78cc7",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/11. Hive para Big Data.md",
+      "sha256": "19bae5b8a966acb5fb76b92c3cd3ce0eafe8c59ee273e1fa5e697e48adc67502",
+      "bytes": 4604,
+      "estado": "texto_markdown",
+      "caracteres": 4537,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2040b6c78cc7.txt"
+    },
+    {
+      "id": "f3e322a9e3a9",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/12. Apache Pig.md",
+      "sha256": "33e1c0e8736bb1f59aeeef3d7f158a31384242f995fb24fa16f5ef90566d9c64",
+      "bytes": 4801,
+      "estado": "texto_markdown",
+      "caracteres": 4739,
+      "extraccion": "Agente/estado/bi-bigdata/texto/f3e322a9e3a9.txt"
+    },
+    {
+      "id": "cc9e7b070ba4",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/13. Big Data con YARN.md",
+      "sha256": "c55e7a6c733574bb617ffa0ad2f0f2582ada29669086cce82f3a91165e9ccc23",
+      "bytes": 5856,
+      "estado": "texto_markdown",
+      "caracteres": 5789,
+      "extraccion": "Agente/estado/bi-bigdata/texto/cc9e7b070ba4.txt"
+    },
+    {
+      "id": "b1f04bd5eb61",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/14. El sistema de Archivos distribuidos de Hadoop (HDFS).md",
+      "sha256": "f5b2482915e7b248dc125fb165884086264e97d933e62fa59f6aa55503fbaad1",
+      "bytes": 8688,
+      "estado": "texto_markdown",
+      "caracteres": 8585,
+      "extraccion": "Agente/estado/bi-bigdata/texto/b1f04bd5eb61.txt"
+    },
+    {
+      "id": "239f4280bd5e",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/6.Big Data.md",
+      "sha256": "0e591a93b0f37d2104d9018fa50977e33c007b5a0db6d01f5e8bc5470c49f468",
+      "bytes": 1855,
+      "estado": "texto_markdown",
+      "caracteres": 1827,
+      "extraccion": "Agente/estado/bi-bigdata/texto/239f4280bd5e.txt"
+    },
+    {
+      "id": "2e3b316b064c",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/7. Big Data vs BI.md",
+      "sha256": "d07028d0fadc60045b098b9c43541d50c9ba7a5b94cbe0ba8433c2da901bbcc3",
+      "bytes": 4300,
+      "estado": "texto_markdown",
+      "caracteres": 4233,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2e3b316b064c.txt"
+    },
+    {
+      "id": "2bae254fb7d6",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/8. Introducción a MapReduce.md",
+      "sha256": "bf0bf73934fd61a0e76cd705b6af1a97c951f680d4ea77ee7fa39990dadcc0e8",
+      "bytes": 5391,
+      "estado": "texto_markdown",
+      "caracteres": 5336,
+      "extraccion": "Agente/estado/bi-bigdata/texto/2bae254fb7d6.txt"
+    },
+    {
+      "id": "8f214b162179",
+      "ruta": "Humano/Materias/Business Intelligence y Big Data/SEGUNDO PARCIAL/9. HADOOP.md",
+      "sha256": "44ae7c043fe3fb939ab0c7d1ff8a5c1f53c1fc8ca19b7a80a13995c3bf8db262",
+      "bytes": 372,
+      "estado": "texto_markdown",
+      "caracteres": 371,
+      "extraccion": "Agente/estado/bi-bigdata/texto/8f214b162179.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 01 Fundamentos de Business Intelligence.md",
+      "sha256": "450d55eb4d9eb0cf25cfd56a24bb9068f3eab7662f81407c739134e8155fad85",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 02 Componentes, implementación y herramientas de BI.md",
+      "sha256": "743ce82f0de62a33245a38dcc9e3e558a95b4276faa1a2f67c21dbc10751cf6d",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 03 Tipos de datos y proceso de analítica.md",
+      "sha256": "0422b1e358e74653cb4fc6e9e0b1784b05c728f1132082ddc726d6cfd33f3f9f",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 04 Minería de datos y descubrimiento de conocimiento.md",
+      "sha256": "8e4a67e9ae68b06c7dd4a34fc8bfdb580e5bbf1ac7506877cae3e00362abcf5c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 05 Data warehouse - arquitectura y modelo multidimensional.md",
+      "sha256": "5e7607f275120ed265cac71f7a29e08aa6a27954f8299c7bb5d9d944f16af184",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 06 OLAP - operaciones, servidores y generalización.md",
+      "sha256": "1e1526f48947c2cf368766f38c120ee3c86ab190931c0a9b46a9507b69d9f1ae",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 07 Calidad y preprocesamiento de datos.md",
+      "sha256": "5199b59aada176f3113ab98223f0cfc038f52f05840acf8351574f41c0897958",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 08 Big Data - concepto, 5 V y relación con BI.md",
+      "sha256": "dfd0888cef11299258994a5fe085593eccc2bf5fe41d4e5c11d59c2e9af9c35b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 09 MapReduce.md",
+      "sha256": "e1d0cc2e1545c93161fd1f723db71443feb8c1fe9e51611b00667676f54ba5ed",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 10 Hadoop, HDFS y YARN.md",
+      "sha256": "14bbd1622ffb971ee6f049b6c41b62e06561eb8b4ca3de4888c9cb8eefbd9ca4",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 11 Hive y Pig.md",
+      "sha256": "e6fa9a014d144576eb129ccbab232b0a9f53d3862b02d7fcaf395907afb9aba6",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 12 Data lake y Big Data on-premise o en la nube.md",
+      "sha256": "74792cd6443361bdc0e35d88988224048d7bc6bc4f689b2ea03b48c695996151",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/bi-bigdata/Observaciones/BI y Big Data - Observaciones.md",
+      "sha256": "e10c30fde5131fc65bd4be0d88b2f1bffeb2fd31d6af811c305b7a4ab18ff2fa",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/bi-bigdata/Practicas/BI y Big Data - Práctica.md",
+      "sha256": "db9d370f95ce7a12fb9da9d9a855c036858a10b324aa198bf40f97403344dd49",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/bi-bigdata/Simulacros/BI y Big Data - Simulacro.md",
+      "sha256": "be5422e7b1353c8cee298edeb2627f45329eb9c01a2ac26defbefcf614c0412f",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/bi-bigdata/Soluciones/BI y Big Data - Soluciones.md",
+      "sha256": "28c505811900b30fb1763ebb033068b15a2f009caae65472b2829e83cbf93063",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

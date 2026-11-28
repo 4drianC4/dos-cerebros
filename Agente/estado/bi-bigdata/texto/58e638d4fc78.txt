@@ -1,0 +1,5 @@
+## Procesamiento de Información 
+los data Warehouse se utilizan para consultas, informes y procesamiento analítico. 
+
+## Minería de Datos
+Apoyo al descubrimiento de conocimiento a través de la minería de datos multidimensionales.

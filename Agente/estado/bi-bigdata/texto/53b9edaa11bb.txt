@@ -1,0 +1,5 @@
+## Tipos de Datos 
+La minería de datos se puede realizar con cualquier tipo de datos siempre que sean significativos para una aplicación de destino, como datos de bd, datos de almacén, transacciones y. tipos de datos avanzados. 
+
+## Almacén de Datos
+Un almacén de datos es un depósito para el almacenamiento a largo plazo de datos de múltiples fuentes organizados. 

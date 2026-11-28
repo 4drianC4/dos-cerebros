@@ -1,0 +1,7 @@
+es un conjunto de estrategias y tecnologías que permiten el análisis y la interpretación de datos empresariales para obtener información valiosa y tomar decisiones informadas. 
+
+Definición
+	Implica el uso de software y tecnologías para recopilar, almacenar, analizar y presentar datos con el fin de respaldar la toma de decisiones comerciales. 
+
+Beneficios
+	permite la toma de decisiones basada en datos, identificar tendencias y patrones, optimizar los procesos comerciales, mejora laeeficiencia operativa y obtener una ventaja competitiva. 

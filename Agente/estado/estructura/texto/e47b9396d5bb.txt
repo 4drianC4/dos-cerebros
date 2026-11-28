@@ -1,0 +1,99 @@
+I. Encierra en un círculo el inciso correcto, cada respuesta correcta vale 3 puntos.
+
+¿Cuál de las siguientes afirmaciones sobre la propiedad de Church-Rosser es correcta en el contexto de la
+programación funcional?
+a) El orden de evaluación de las expresiones afecta el resultado final.
+b) Todas las funciones deben tener efectos secundarios para garantizar la confluencia.
+c) El orden de evaluación de las expresiones no afecta el resultado final.
+d) La propiedad de Church-Rosser solo se aplica a lenguajes imperativos.
+
+¿Cuál es la representación en términos formales del siguiente fragmento de código?
+
+
+
+
+a) {EMAIL, TELEFONO} X Tipo X (Cadena X Entero)
+b) Tipo X Tipo X (Cadena+Entero)
+c) {EMAIL, TELEFONO} X Tipo + (Cadena + Entero)
+d) {EMAIL, TELEFONO} X Tipo X (Cadena + Entero)
+
+¿Cuál es la ventaja principal de la tipificación dinámica?
+a) Mayor seguridad en tiempo de ejecución.
+b) Mayor flexibilidad y rapidez en el desarrollo.
+c) Mayor eficiencia en la ejecución del programa.
+d) Mayor facilidad para detectar errores en tiempo de compilación.
+
+
+¿Cuál es el orden de evaluación donde el argumento de la llamada (o parámetro actual) se evalúa cuando se
+necesita y cada vez que se necesita?
+    (a) voraz       (b) lazzy     (c) aplicado   (d) normal
+
+¿Qué es el "alcance" de una variable?
+a) El tipo de dato de la variable.                              b) El valor inicial de la variable.
+c) Las partes del programa donde la variable es accesible.    d) La cantidad de memoria que ocupa la variable.
+
+¿Qué problema principal presenta este código y cuál es el resultado probable de su ejecución?
+
+
+
+
+a) El código es completamente correcto y la salida será "10".
+b) El código presenta un error de compilación debido a la asignación incorrecta de memoria.
+c) El código presenta una referencia colgante, y el resultado de la ejecución es indefinido o puede causar un fallo en el
+programa.
+d) El código genera una fuga de memoria, pero la salida será "10".
+2. Considerar el siguiente programa pseudo C:
+          const int s=2;
+          int f (int x) {
+          (1) return s*x;
+          }
+          void p(int y){
+          (2) print(f(y));
+          }
+          void q(int z){
+                const int s=3;
+          (3) print(f(z));
+          }
+          int main() { //programa principal
+                q(3);
+                  p(2);
+          }
+(a) ¿Qué es lo que el programa imprime si el lenguaje usa ámbito o ámbito estático?
+(c) ¿Qué es lo que el programa imprime si el lenguaje usa ámbito o alcance dinámico?
+
+3. En sintaxis de C#, en el siguiente programa:
+           static void cambio(<m1> int x, <m2> int y) {
+                 int temp = x; x = y; y = temp;
+           }
+           static void Main()
+           {
+                 int i = 5, j = 3;
+                 System.Console.WriteLine("i = {0} j = {1}" , i, j);
+                 cambio (i,j);
+                 System.Console.WriteLine("i = {0} j = {1}" , i, j);
+
+           }
+(a) si <m1> y <m2> representan el paso de parámetro por referencia, ¿qué se imprime en la pantalla? (b) si
+<m1> y <m2> representan el paso de parámetro por valor-resultado, ¿qué se imprime en la pantalla? (c) ¿Cuál
+es la diferencia entre el paso de parámetros por referencia y paso de parámetro por valor-resultado?
+4. Empareje los conceptos con los enunciados correspondientes:
+
+ 1. Programación imperativa.                 a. Comando colateral.
+ 2. Tipado dinámico.                         b. se evalúa para producir valores.
+ 3. Sintaxis                                 c. Tipo recursive
+ 4. Expresión                                d. Declaración collateral
+ 5. Tipo de comando                          e. Se producen enlaces para ser utilizados en una expresión
+                                             en un bloque
+ 6. Coerción                                 f. La estructura y forma de escribir programas.
+ 7. Lista                                    g. secuencia de instrucciones y actualizar almacenes.
+ 8. Computación no                           h. Llamada a procedimiento
+ determinística
+ 9. Bloque expresión                         i. ventaja para la reutilización de código
+ 10. Sub-declaraciones                       j. Transformación automática de tipos
+ independientes
+
+
+5. Escribir un programa donde se demuestre que el lenguaje de programación maneja arreglos flexibles .
+
+6. ¿Qué aspectos tomarías en cuenta para elegir un lenguaje de programación?
+

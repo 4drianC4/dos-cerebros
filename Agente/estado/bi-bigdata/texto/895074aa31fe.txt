@@ -1,0 +1,6 @@
+requiere una planificación cuidadosa y consideración de varios aspectos. 
+
+1. Definir los objetivos de requisitos: Identificar los objetivos comerciales y requisitos específicos del Business Intelligence. 
+2. Recopilación y limpieza de datos: Obtener los datos necesariis y asegurarse de que se encuentren ordenados y limpios. 
+3. Diseño del almacén de datos: crear una estructura de base de datos adecuada para almacenar los datos 
+4. Selección de herramientas de Business Intelligence: elegir las herramientas adecuadas para analizar y visualizar datos. 

@@ -1,0 +1,86 @@
+# 21/02
+La actividad principal es desarrollar software que cubra los requerimientos de los usuarios. 
+- ¿cuál de los sistemas de información es mejor? 
+- ¿está mejorando? 
+- ¿cuál es el ritmo? 
+
+Mejor ^ bueno = palabras subjetivas, no es bueno utilizar dichas palabras
+siempre usar palabras objetivas y con sentido común. 
+por ejemplo, no es buena pregunta:
+"que tan bueno es? "
+
+**Evaluación**
+	- la **EVALUACIÓN** se refiere al cálculo, valoración de una cosa. 
+	- Evaluar se trata de emitir juicios de valor, exigen conocimiento e información acerca del ser, objeto o fenómeno. 
+	![[IMG_20240221_091410.jpg]]
+
+**Objetivos de la Evaluación de Sistemas Informáticos**
+	- Identificar fallos. 
+	- Comparar Información sobre S.I.
+	- Determinar el impacto de una nueva característica. 
+	
+**Elementos clave para evaluar**
+	Para no tener problemas dentro de la auditoría se debe tomar en cuenta los siguientes elementos:
+	- Objetivos, tenemos que saber qué queremos evaluar
+	- Producto o subproducto. 
+	- Herramientas, criterios de evaluación, son los parámetros que rigen la evaluación. 
+	- Resultados. 
+	- Solución.
+
+**Métricas**
+	- Las métricas de software proveen medidas para ver el progreso, sirven para ajustar planes. 
+	- ¿qué es la medición? es el proceso de asignar símbolos, para representar un Atributo de la entidad de interés, mediante reglas. 
+	Las métricas son utilizafas para medir atributos de un producto de software o de un proceso de desarrollo de software. 
+	Medir la complejidad de un programa escrito en c++
+	Entidad: programa(código fuente)
+	Atributo: Complejidad 
+	Regla: Big O
+          Notación Lineal
+          Notación Exponencial
+# 22/02
+**Calidad de Software**
+	propuesta por la ISO/IEC DEC 9126: La calidad de software es La totalidad de características de un producto de software que tienen como habilidad satisfacer necesidades explícitas o implícitas. 
+	Es el conjunto de características de una entidad que le confieren su aptitud para satisfacer las necesidades expresadas y las implícitas. 
+	La calidad de software involucra aspectos de un producto de software,satisfaciendo al usuario. 
+	
+**Defecto, Falta y Falla**
+	- **Defecto**: tienen que ver con los comportamientos no deseados del sistema. 
+	- **Falta**: dentro del código, es la causante de un fallo en el funcionamiento del sistema.
+	- **Falla**: es la desviación identificada por el usuario final mientras se usa el sistema. 
+	- Para el usuario un error es la diferencia entre el resultado real y el esperado. 
+
+**Prueba al Software**
+	es posible verificar los resultados reales que da el software y **verificar que concuerden con los resultados esperados.** 
+	**El testing es un proceso de análisis en el cual se buscan y tratan errores dentro del código.** 
+	
+**Efecto de Software defectuoso**
+	**TAREA: averiguar sobre Elon Musk y la inteligencia artificial y su impacto en la sociedad.** 
+	**Sistemas Críticos**
+		su buen funcionamiento hace que se eviten perdidas de cualquier tipo. 
+	Existe mucha probabilidad de que el software tenga errores. 
+
+**Principios de pruebas**
+	1. Las pruebas revelan la presencia de bugs. 
+		entornos complejos cambiantes. 
+		distintos tipos de pruebas aplicadas a distintas partes del proceso o producto. 
+	2. Es imposible probarlo todo. 
+		un flujo de control con muchas decisiones. 
+		prueba de requisitos no funcionales. 
+	3. Cuanto antes se comience a probar, es mejor
+		corregir en fases tempranas un bug tendrá menor costo. 
+	4. Las aglomeraciones de defectos, los bugs siempre vienen en pandilla. 
+		si se encuentra un error, existen muchos más, los errores se ocultan detrás de otros. 
+	5. La paradoja del pesticida. 
+		si utilizamos la misma prueba, deja de encontrar defectos nuevos. 
+		se debe ajustar continuamente el plan de pruebas. 
+		es sospechoso si ya no hay defectos o si hay muchos defectos. 
+		matabichos solo sirve para matar un solo tipo de bichos siuuuuuuu
+	7. Las pruebas se deben adaptar a necesidades específicas. 
+		contextos diferentes
+		¿qué estrategias se deben seguir para encontrar y corregir lo antes posible los bugs, en las funcionalidades de mayor uso? 
+
+**Síntesis**
+- El software está en todas partes. 
+- Las fallas pueden traer consecuencias, algunas desastrosas. 
+- Es importante probar el software. 
+- Siete principios que se deben considerar. 

@@ -1,0 +1,19 @@
+sobrecargada, + sumar enteros, sumar valores reales, concatenar caracteres
+pero no puede hacer cosas raras como sumar una cadena con un numero
+por ejemplo:
+        A="Hola" + B=3.1416 ERROR
+        A="hola" + B="Como estas?"
+        A=3.23 + B=3
+
+Esto se verifica en tiempo de compilación (compilación en linea)
+Tiempo de ejecución  ^YkuN7z3O
+
+EN python
+def par(n):
+    return ((n%2) == 0) ^5od1djz1
+
+T.Estatica ^EBpt1NGj
+
+T.Dinamica ^cA3OqKtP
+
+La tipificacion dinamica te dara mas flexibilidad  ^JOj7WWxc

@@ -1,0 +1,8 @@
+Datos Estructurados
+	Son datos organizados en un formato predefinido, como tablas en una BD. Estos datos son fáciles de analizar, ya que siguen un patrón y de pueden procesar fácilmente. 
+
+Datos No Estructurados
+	Son datos que no siguen un formato predefinido y no se pueden organizar fácilmente. Ejemplos: el texto libre, imágenes y videos. Analizar este tipo de datos es desafiante pero contiene información valiosa. 
+
+Datos Semiestructurados
+	son la combinación de los dos anteriores tipos de datos. Estos datos se organizan en cierta medida, pero también pueden contener elementos no estructurados. Analizar estas datos requere un enfoque flexible y una comprensión de diferentes formatos de datos. 

@@ -1,0 +1,37 @@
+{
+  "fecha_utc": "2026-11-26T13:48:32.243370+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "archivos": [
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 01 Qué es la inteligencia artificial y organización del curso.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 02 Teorías del aprendizaje automático.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 03 Redes neuronales y algoritmos genéticos.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 04 Razonamiento con reglas y sistemas expertos.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 05 Razonamiento probabilístico y redes bayesianas.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 06 Machine learning, deep learning y áreas aplicadas.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 01 Qué es la inteligencia artificial y organización del curso - Observaciones.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 02 Teorías del aprendizaje automático - Observaciones.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 03 Redes neuronales y algoritmos genéticos - Observaciones.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 04 Razonamiento con reglas y sistemas expertos - Observaciones.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 05 Razonamiento probabilístico y redes bayesianas - Observaciones.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - 06 Machine learning, deep learning y áreas aplicadas - Observaciones.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 01 Qué es la inteligencia artificial y organización del curso - Práctica.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 02 Teorías del aprendizaje automático - Práctica.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 03 Redes neuronales y algoritmos genéticos - Práctica.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 04 Razonamiento con reglas y sistemas expertos - Práctica.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 05 Razonamiento probabilístico y redes bayesianas - Práctica.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - 06 Machine learning, deep learning y áreas aplicadas - Práctica.md",
+    "Humano/Estudio/ia2/Simulacros/IA 2 - Simulacro.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 01 Qué es la inteligencia artificial y organización del curso - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 02 Teorías del aprendizaje automático - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 03 Redes neuronales y algoritmos genéticos - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 04 Razonamiento con reglas y sistemas expertos - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 05 Razonamiento probabilístico y redes bayesianas - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - 06 Machine learning, deep learning y áreas aplicadas - Soluciones.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/ia2/Observaciones/IA 2 - Observaciones.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - Práctica.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - Soluciones.md"
+  ]
+}

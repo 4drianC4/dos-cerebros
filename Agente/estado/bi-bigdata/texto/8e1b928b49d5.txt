@@ -1,0 +1,3 @@
+- Implementación gradual: se recomienda pars facilitar la adaptación personal. 
+- Capacitación continua: para maximizar el uso de las herramientas de BI. 
+- Monitoreo y ajustes.

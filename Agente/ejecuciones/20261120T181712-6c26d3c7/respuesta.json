@@ -1,0 +1,80 @@
+{
+  "resumen": "Cinco productos redactados por el agente interactivo con las ocho notas de la materia. Fotografías del árbol de problemas sin transcribir. Fechas tratadas como históricas. Pendiente de revisión humana.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "Taller de Grado 1: apunte integrado",
+      "contenido": "## Alcance y procedencia\n\nOcho notas de clase de [[Humano/Materias/Taller de Grado 1/Introducción]], [[Humano/Materias/Taller de Grado 1/Artículos científicos]], [[Humano/Materias/Taller de Grado 1/Análisis de problemas]], [[Humano/Materias/Taller de Grado 1/Investigación]], [[Humano/Materias/Taller de Grado 1/INDICE TENTATIVO]], [[Humano/Materias/Taller de Grado 1/Tips]], [[Humano/Materias/Taller de Grado 1/observaciones marco teorico]] e [[Humano/Materias/Taller de Grado 1/Informática]]. Las fotografías del árbol de problemas no tienen transcripción. Las fechas (febrero–marzo) son históricas. Lo marcado **Propuesta de IA pendiente de contrastar** no está en las fuentes.\n\n## 1. Objetivos de la materia y modalidades de titulación\n\nSegún [[Humano/Materias/Taller de Grado 1/Introducción]]:\n\n| Modalidad | Descripción en la fuente |\n|---|---|\n| Tesis | Temas nuevos de informática; aporte a la comunidad informática. |\n| Proyecto final | Investigación aplicada que resuelve un problema de un área general. |\n| Adscripción | Investigación aplicada dentro de la UMSS, en base a requerimientos. |\n| Trabajo dirigido | Investigación aplicada para instituciones sin fines de lucro, en base a requerimientos. |\n\nOtros objetivos: estudiar las metodologías de investigación (ciencias de la computación) y lograr un **avance del 30 %** del trabajo de grado. La materia se aprueba como cualquier otra, incluso para quien se gradúe por excelencia. El perfil se registra en el sistema académico (trámites). El proyecto debería completarse en 6 meses, con un plazo máximo de 4 semestres. Se recomienda revisar el reglamento de titulación.\n\n## 2. Documentos de investigación\n\nSegún [[Humano/Materias/Taller de Grado 1/Artículos científicos]]:\n- **Tesis:** demuestra una teoría siguiendo un método y rigor científico.\n- **Tesina:** únicamente recopila datos.\n- **Artículo científico (paper):** lo aprueba una comunidad científica para evaluarlo y publicarlo; debe dar suficiente información para confirmar su validez. La comunidad valida la veracidad siguiendo el método científico (repetir, formular hipótesis).\n\n### Estructura del artículo\n1. Título corto y conciso; datos del investigador.\n2. Resumen.\n3. Introducción: ¿por qué hice este trabajo?\n4. Material y métodos: ¿cómo se hizo el estudio?\n5. Resultados.\n6. Conclusiones y trabajos futuros.\n7. Bibliografía.\n\n**Propuesta de IA pendiente de contrastar:** esta estructura sigue el formato IMRyD (Introducción, Métodos, Resultados y Discusión); muchas revistas exigen una sección de **discusión** separada de las conclusiones.\n\n### Sugerencias de redacción\nMensaje claro (apoyarse en mapas conceptuales o mentales), modo impersonal, redacción técnica entendible, sin lenguaje coloquial. Evitar: conceptos no definidos antes, ideas contradictorias, juicios de valor, clichés, redundancias, construcciones torpes, barbarismos (palabras de otro idioma) y exceso de signos de puntuación.\n\n## 3. Análisis de problemas y árbol de problemas\n\nSegún [[Humano/Materias/Taller de Grado 1/Análisis de problemas]]:\n- Se expresa un **problema central** con sus **causas** y **efectos**. Ejemplo de clase: problema «calles inundadas»; causa «desagües tapados»; efecto «accidentes de tráfico».\n- El **árbol de problemas** es un organizador que ayuda a mejorar la idea principal: (1) lluvia de ideas para identificar el problema central; (2) construcción del árbol.\n- Las fotos de la pizarra no están transcritas (pendiente de revisión visual).\n\n**Propuesta de IA pendiente de contrastar:** en el árbol, el **tronco** es el problema central, las **raíces** las causas y las **ramas** los efectos. Invirtiendo a positivo se obtiene el árbol de objetivos: causas → medios (objetivos específicos), problema → objetivo general, efectos → fines.\n\nTarea registrada en [[Humano/Materias/Taller de Grado 1/Investigación]]: analizar el proyecto Manhattan u optar por «ciudades digitales» o «drones en la guerra», con descripción del problema (que debe incluir el árbol), definición del problema, árbol y de 3 a 5 objetivos; se pueden usar datos como ejemplo.\n\n## 4. Índice tentativo del trabajo de grado\n\nSegún [[Humano/Materias/Taller de Grado 1/INDICE TENTATIVO]]: el índice es la lista de títulos y subtítulos del documento. Para construirlo se revisan los **objetivos específicos** y la **metodología** (diseño metodológico).\n\nPartes preliminares: carátula, dedicatoria, agradecimiento, ficha resumen, índice general.\n\nEstructura «libro azul»:\n1. Introducción (descripción del problema, planteamiento, objetivos … guía de lectura).\n2. Metodología y herramientas de desarrollo (según el proyecto).\n3. (Según el proyecto.)\n4. Descripción de la aplicación, con títulos y subtítulos.\n5. (Según el proyecto.)\n6. Pruebas, experimentación o validación: demostrar que el producto esperado funciona.\n7. Conclusiones y recomendaciones (sin subtítulos).\n8. Bibliografía. Anexos o apéndices (manuales de usuario, información complementaria).\n\n## 5. Marco teórico y recomendaciones\n\n- [[Humano/Materias/Taller de Grado 1/observaciones marco teorico]]: simplificar el título (dejar solo «inteligencia artificial / IA» en ese caso concreto), empezar siempre con una introducción y tener texto intermedio entre títulos; explicar los temas importantes.\n- [[Humano/Materias/Taller de Grado 1/Tips]]: generar citas APA con Google Scholar o Scribbr; ChatGPT «no es 100 % seguro».\n- [[Humano/Materias/Taller de Grado 1/Informática]]: lectura asignada «Computer science is a science?».\n\n## Información que falta\nFotografías del árbol de problemas (3 imágenes), reglamento de titulación y formulario de perfil.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "Taller de Grado 1: observaciones",
+      "contenido": "## Evidencia y vacíos\n- Las notas son breves y fechadas; las fechas y el horario de consulta son históricos.\n- Las tres fotografías de [[Humano/Materias/Taller de Grado 1/Análisis de problemas]] contienen el árbol de problemas de clase y no fueron transcritas.\n- [[Humano/Materias/Taller de Grado 1/Informática]] solo registra una lectura, sin resumen.\n- No hay contenido del reglamento de titulación, aunque se recomienda revisarlo.\n\n## Posibles errores de transcripción\n«cinciso» → conciso; «barbadismos» → barbarismos; «reacción técnica» → probablemente **redacción** técnica; «dlcumento» → documento.\n\n## Observaciones de contenido (Propuesta de IA pendiente de contrastar)\n- La definición de tesina como algo que «únicamente recopila datos» es una simplificación; en muchas universidades es un trabajo de investigación de menor extensión que la tesis.\n- La estructura de artículo no menciona la **discusión**, sección central en el formato IMRyD.\n- La observación del marco teórico sobre el título parece específica de un trabajo concreto, no una regla general.\n\n## Pautas de estudio\n1. Practicar un árbol de problemas completo y su conversión a árbol de objetivos.\n2. Redactar objetivos específicos que se reflejen en el índice tentativo.\n3. Revisar un artículo real e identificar cada sección.\n4. Este material conecta con el póster de [[Humano/Demostracion/02 - Avance cientifico]], que usa la misma estructura de artículo.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "Taller de Grado 1: práctica",
+      "contenido": "**P1.** Enumera las cuatro modalidades de titulación y diferencia adscripción de trabajo dirigido. [Ver solución](#solucion-p1)\n\n**P2.** ¿Qué diferencia hay entre tesis, tesina y artículo científico según la clase? [Ver solución](#solucion-p2)\n\n**P3.** Ordena las secciones de un artículo científico y escribe la pregunta que responde la introducción y la de material y métodos. [Ver solución](#solucion-p3)\n\n**P4.** Corrige el estilo: «Yo creo que el sistema es súper bueno y re útil para la gente». [Ver solución](#solucion-p4)\n\n**P5.** Construye un árbol de problemas para «baja asistencia de estudiantes a tutorías», con dos causas y dos efectos. [Ver solución](#solucion-p5)\n\n**P6.** Convierte el árbol de P5 en un objetivo general y dos objetivos específicos. [Ver solución](#solucion-p6)\n\n**P7.** ¿Qué dos elementos se revisan para construir el índice tentativo y qué capítulo demuestra que el producto funciona? [Ver solución](#solucion-p7)\n\n**Criterios:** precisión, redacción impersonal, coherencia entre problema, objetivos e índice.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Taller de Grado 1: simulacro",
+      "contenido": "**Simulación del sistema, no predicción de evaluación docente.** 45 minutos, 100 puntos.\n\n**S1 (15).** Explica qué avance se espera al aprobar la materia y cuáles son los plazos para concluir el trabajo de grado. [Ver solución](#solucion-s1)\n\n**S2 (20).** Menciona seis errores de redacción a evitar en un texto científico. [Ver solución](#solucion-s2)\n\n**S3 (35).** Tema: «drones en la guerra». Redacta una descripción breve del problema, un árbol (problema, 3 causas, 2 efectos) y de 3 a 5 objetivos. [Ver solución](#solucion-s3)\n\n**S4 (30).** Propón un índice tentativo de 8 capítulos para un proyecto de software y justifica el capítulo 6. [Ver solución](#solucion-s4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Taller de Grado 1: soluciones",
+      "contenido": "### Solución P1\nTesis, proyecto final, adscripción, trabajo dirigido. Adscripción: investigación aplicada dentro de la UMSS; trabajo dirigido: para instituciones sin fines de lucro. Ambas parten de requerimientos.\n\n### Solución P2\nTesis: demuestra una teoría con método y rigor científico. Tesina: recopila datos. Artículo: lo evalúa y publica una comunidad científica; debe permitir confirmar su validez.\n\n### Solución P3\nTítulo y autor → resumen → introducción (¿por qué hice este trabajo?) → material y métodos (¿cómo se hizo?) → resultados → conclusiones y trabajos futuros → bibliografía.\n\n### Solución P4\n«El sistema propuesto resulta útil para los usuarios, según los resultados de la evaluación.» Se eliminan primera persona, coloquialismos y juicios de valor sin respaldo.\n\n### Solución P5\nProblema: baja asistencia a tutorías. Causas: horarios incompatibles; falta de difusión. Efectos: bajo rendimiento; mayor reprobación. (Respuesta modelo.)\n\n### Solución P6\nGeneral: incrementar la asistencia a tutorías. Específicos: ajustar horarios a la disponibilidad estudiantil; implementar un canal de difusión de tutorías.\n\n### Solución P7\nObjetivos específicos y metodología (diseño metodológico). El capítulo 6 de pruebas, experimentación o validación.\n\n### Solución S1\nAvance del 30 % del trabajo de grado; idealmente 6 meses, con plazo máximo de 4 semestres.\n\n### Solución S2\nConceptos no definidos, ideas contradictorias, juicios de valor, clichés, redundancias, construcciones torpes, barbarismos, lenguaje coloquial, exceso de signos.\n\n### Solución S3\nRespuesta modelo. Problema: uso de drones armados con escaso control sobre daños colaterales. Causas: autonomía creciente, regulación insuficiente, bajo costo. Efectos: víctimas civiles, escalada de conflictos. Objetivos: analizar el marco regulatorio; identificar casos documentados; comparar niveles de autonomía; proponer criterios de control.\n\n### Solución S4\n1 Introducción, 2 Marco teórico, 3 Metodología y herramientas, 4 Análisis y diseño, 5 Implementación, 6 Pruebas y validación, 7 Conclusiones y recomendaciones, 8 Bibliografía. El capítulo 6 demuestra que el producto prometido en el objetivo general funciona.\n\n**Rúbrica:** contenido fiel a la clase 50 %, coherencia 30 %, redacción 20 %.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+Union Disyunta (+) ^tqx7ft0f
+
+- a
+- b
+- c ^9KVgsDk2
+
+s ^bv7l73Zi
+
+#S=3 ^ReCh29Ec
+
+T ^rOxUqzGC
+
+1
+2 ^mcrHeby5
+
+#T=2 ^n2FbauhX
+
+S + T ^ZOMlsOUI
+
+#(S+T)=5
+#(S+T)=#S+#T
+S+T = {tag1 x |x E S} U {tag2 y |y E T} ^nwyjZw9X
+
+Ejemplo:
+S = {a,b,c}
+S+S= {izqa,izqb,c}U{dera,derb,derc} ^4Km74HOz
+
+SUS={a,b,c} ^TLhTToLB
+
+izqa ^6QleemzA
+
+izqb ^VZq9cEEz
+
+izqc ^WrYgHR2g
+
+dera ^f7XCa0aZ
+
+derb ^hglgcb5C
+
+derc ^dqhJpesf

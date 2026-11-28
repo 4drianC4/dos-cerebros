@@ -1,0 +1,79 @@
+{
+  "id": "20261126T095536-6849d4ad",
+  "materia": "ia2",
+  "fecha_utc": "2026-11-26T09:55:36.231183+00:00",
+  "primaria": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "f3046d955934",
+      "ruta": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+      "sha256": "b765b9cad8e213eba7fb0647d2ba41c1fce6e9532aafc0dd9b0a3443fcbe52ab",
+      "bytes": 1862,
+      "estado": "texto_markdown",
+      "caracteres": 1840,
+      "extraccion": "Agente/estado/ia2/texto/f3046d955934.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/curso-integrado.md",
+      "sha256": "f0c32f09abf6e2966f7184e298d1ff238ebad418e9f6fa6a4508a936a520cc9e"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/ia2/Observaciones/IA 2 - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/ia2/Observaciones/curso-integrado.md",
+      "sha256": "eec4f587a57b62e77407d868cf08007f5ee3dd19cb3b8d2c415f6fdb8fad0d26",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/ia2/Practicas/IA 2 - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/ia2/Practicas/curso-integrado.md",
+      "sha256": "45d6b988233abde79adb98d572518c37f3e9d218be44443ccbc03cbec5df3856",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/ia2/Simulacros/IA 2 - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/ia2/Simulacros/curso-integrado.md",
+      "sha256": "7b33ee85ea4d7576e7f9ab6e014e315295bc85d7e552bdcf77e9753c8b756c72",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/ia2/Soluciones/IA 2 - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/ia2/Soluciones/curso-integrado.md",
+      "sha256": "6afb0c624dad1ecfe80f06539e2d73c689c276055ef57285f5e85dbfa03542cb",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

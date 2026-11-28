@@ -1,0 +1,138 @@
+Dados los números se desea encontrar la suma ^ZKwxOPjV
+
+En este ejemplo limitamos que x y y sean ambos números enteros Z, pero es válido decir: ^SptspkMq
+
+Ejemplo 1 ^iuyEYGQN
+
+Ejemplo 2 ^x4aTrXPX
+
+permite razonar sobre el proceso en ese contexto ^iSmXGxF3
+
+x, y son variables
+
+A, B son valores del dominio Z ^0IfhE3IC
+
+Dado dos números encontrar la división entera ^sMMueWoP
+
+Esta dupla pertenece a la definición más débil. Se debilitaron las condiciones
+1. Asumimos que el resultado es una división entera es por eso que c es Z, asumimos que A/B es una división entera aunque el problema no lo especifique ^xEepYazm
+
+otra forma más general de representar P y Q: ^fQlxUlGX
+
+donde: 
+- N = Número
+- "y" debe cumplir la condición
+- A y B son valores específicos ^JAhUvs7T
+
+tomar en cuenta que estamos preparando P y Q para posteriormente diseñar el algoritmo, todo esto siguiendo la tripla de Hoare: {P} S {Q} ^tTo0HltU
+
+- Antes de diseñar un algoritmo, lo ideal es que primero se analice el P y el resultado que dará Q, posteriormente analizar el S ^JW5y6u36
+
+- Si ya se tiene bien analizado P y Q se supone que S debe llegar de P a un resultado Q, a esto se le denomina "Programación bajo contrato". ^Bo79V7sF
+
+1. Primero: analizar que te pide el problema.
+2. Segundo: analizar qué resultado te da.
+3. Tercero: Analizar el proceso.
+4. Cuarto: Poner restricción (por ejemplo x, y son N donde N limita el ámbito de solución). ^QAcuEPzs
+
+Decir que x, y E Z es aún abierto para sistematizar una solución S, si agarramos la solución x, y E Z que es mucho más cerrada que x, y E N, el proceso para resolver esto es: ^KpmFoxVr
+
+El proceso para sumar es: x + y ^Z4LnlEst
+
+S ^hFYxPxcx
+
+{ ^RIzLonmC
+
+inicio
+s: entero
+s = x + y
+fin ^QgiW4Pi1
+
+s = A + B ^HTcBQSCS
+
+Tripla de Hoare
+P
+S
+Q ^AXh2LgSD
+
+demostramos que de P se transita a Q ^wbgn90O6
+
+se infiere a Q ^rTDK8mJg
+
+Cuando llevamos esto a algoritmia este proceso de demostración no es suficiente; Es por eso que decimos: ^0C4oHQtf
+
+x, y E Z y x, y no tienen límites
+se sabe que S puede ir al infinito: ^bQvBUaXT
+
+pero al momento de programar x, y tienen límite para que el proceso funcione este tamaño depende al tamaño asignado a la variable: ^YbtSMatO
+
+En la suma: ^E6oMuXNS
+
+dependiendo de la arquitectura y el lenguaje ^VPdyOh2F
+
+Una precondición casi obligatoria para un algoritmo correcto sería el alcance en memoria. ^ssnZjzXT
+
+Volviendo al ejemplo de la división: ^XdGZlfah
+
+Dado dos números se desea encontrar la división. (cuando el problema es abierto tú puedes poner las limitaciones, salvo que no se requiera limitarlo) ^Md0Rqqnv
+
+división con resultados reales:
+c es R; c = A/B ^WiId0qgF
+
+para abarcar resultados con punto flotante 5/2 = 2.5 ^nECj4Ujw
+
+Ejemplo 3 ^tHydypQy
+
+Dados dos números se desea intercambiar sus valores ^hUQsgd4B
+
+Ejemplo 4 ^RX6Fz62v
+
+Se desea encontrar la raiz cuadrada entera de un número entero positivo x.
+Considerar que siempre es posible encontrar la respuesta ^z0LoPNBG
+
+Ejemplo 5 ^ITRqV3TI
+
+solo los que tienen la forma A*A tienen raíz cuadrada entera ^eUHaDRtt
+
+Dado dos números enteros ordénelos ascendentemente ^fp0ko3Ts
+
+Ejemplo 6 ^KbETVTOI
+
+Dados tres números enteros ordénelos ascendentemente| ^1nWrdRop
+
+Por ejemplo: a=7 b=3 c=5 ^X6Xcj9nO
+
+a=3 b=5 c=7 ^8kGGqLfE
+
+asegurando que se agarra los tres valores de entrada A,B,C ^Atd9INaP
+
+Analizando el Ejemplo 4 ^Hn5ZZWqo
+
+Se desea encontrar la raiz cuadrada entera de un número entero positivo x.
+Considerar que siempre es posible encontrar la respuesta ^sGmRjj9c
+
+raiz entera (x : entero)
+inicio
+    r: entero
+    r= sqrt(x)
+retornar r
+fin ^MWjcWKD5
+
+podemos asegurar en este instante de tiempo que: ^UQHhPlHv
+
+r in Z, r = A ^0yovCSTn
+
+cumple ^nUNHQZtK
+
+Introduciendo la validación de algoritmos ^aLoilMgH
+
+Sumar (x, y : entero)
+inicio
+
+    s: entero
+
+    s = x + y
+
+    retornar s
+
+fin ^k9Y9GRB6

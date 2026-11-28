@@ -1,0 +1,57 @@
+Mapeos(->) ^VMIkZnFb
+
+dat1   dat2   dat3   dat4 ^RiU5rrfL
+
+0 ^AzIpQ4Fg
+
+1 ^U9VdJV3f
+
+2 ^zLTO40wM
+
+3 ^a5EfT50j
+
+{dat1,dat2,dat3,dat4} -> Caracter ^RDq7b8uC
+
+S ^KZPAIN0f
+
+-a
+-b
+-c ^gXZYOfhv
+
+- 1
+- 2 ^b1pcKGnN
+
+S -> T ^pKUhf2Uo
+
+T ^XI5IH5IR
+
+#s = 3 ^Z0cG1dvh
+
+#t = 2 ^V5FAP5tv
+
+#(S->T)=8
+#(S->T)=(#T) ^Pib6AEQ6
+
+#S ^GAQPHkfi
+
+S -> T = {f | x E S => f (x) E T} ^H8VvW10G
+
+funcion ^b5tqOoY5
+
+parametro de entrada ^UK3NMHCs
+
+tipo ^HfyZ4M9q
+
+En terminos formales el tipo de par:
+Entero -> Valor_Verdad
+#(Entero V_V)=#(V_V)
+= 2 ^kMtgS5GK
+
+bool funcion(int a, char b){
+    ....
+    ....
+}
+En terminos formales el tipo de funcion es
+(Entero x Caracter) -> Valor_Verdad ^GP4W3aRY
+
+{a->1,b->1,c->2} ^IvbGqc3T

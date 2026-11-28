@@ -1,0 +1,24 @@
+Disco es un tipo primitivo ^zhF89eES
+
+Tipo
+compuesto
+registro ^yBH3Jnhz
+
+Tipo ^3CPPDTAX
+
+registro de tipo valor ^9plOGqXh
+
+ML es un lenguaje de programación funcional ^BE2ZLDMZ
+
+def tipo ^bj8usfj5
+
+tag1 ^0mdaXI7r
+
+tag2 ^eOpLplnp
+
+val ^VbgXDmxn
+
+tipos ^vstrTfbN
+
+En terminos formales el tipo de EntOReal es:
+Entero + Real ^DMhbNc8n

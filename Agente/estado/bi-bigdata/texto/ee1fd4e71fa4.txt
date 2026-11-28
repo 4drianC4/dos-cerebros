@@ -1,0 +1,6 @@
+## Inteligencia de Negocios 
+BI Se centra en la extracción, transformación y visualización de datos para proporcionar información significativa y procesable a los usuarios empresariales. Utiliza herramientas y técnicas para analizar datos históricos y actuales con el fin de entender el rendimiento empresarial, identificar tendencias y patrones, apoyar la toma de decisiones. 
+
+## Minería de Datos
+La minería de datos se enfoca en descubrir patrones ocultos y relaciones en conjuntos de datos grandes y complejos. Utiliza técnicas avanzadas de análisis estadístico, aprendizaje automático y procesamiento de datos para identificar información valiosa. 
+

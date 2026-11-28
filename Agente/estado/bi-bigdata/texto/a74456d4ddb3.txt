@@ -1,0 +1,5 @@
+## Temas desafiantes
+las áreas incluyen la interacción con el usuario, eficiencia y escalabilidad, y trato con diversos tipos de datos
+
+## Tareas Futuras
+no hay duda de que habran tareas novedosas en el futuro 

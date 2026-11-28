@@ -1,0 +1,790 @@
+{
+  "materia": "algoritmos",
+  "fecha_utc": "2026-11-20T18:16:26.564000+00:00",
+  "fuentes": [
+    {
+      "id": "aa60e0da379e",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/0.Ejercicios.excalidraw.md",
+      "sha256": "2324e2a97e51a022210fe6481abf17523d37ab4045b8ac66ebae0e2febb459c9",
+      "bytes": 635476,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 3838,
+      "extraccion": "Agente/estado/algoritmos/texto/aa60e0da379e.txt"
+    },
+    {
+      "id": "e055e93eee9f",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/1.Ejercicios.excalidraw.md",
+      "sha256": "70a4b99abf652d8c495b479bce63d77de918fbda11431a291fc1dd4eacf4998f",
+      "bytes": 574,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/e055e93eee9f.txt"
+    },
+    {
+      "id": "3d1aa955608b",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/Composicion.excalidraw.md",
+      "sha256": "5e721c41230606d3303de55dc6eeeb77670ba1022d1716cfd3b222a6d191e754",
+      "bytes": 145570,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 22,
+      "extraccion": "Agente/estado/algoritmos/texto/3d1aa955608b.txt"
+    },
+    {
+      "id": "216eb7c5a4df",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/Formalidad.excalidraw.md",
+      "sha256": "baf02d8d94c88484475b84a84e42f904492d1fd66d16d2a7f6825807521a2bf7",
+      "bytes": 41056,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 140,
+      "extraccion": "Agente/estado/algoritmos/texto/216eb7c5a4df.txt"
+    },
+    {
+      "id": "9bd45e6d7bd2",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/QueLeInteresaALaCorrectitud.excalidraw.md",
+      "sha256": "371b57d64b91b3f65ccf2d9ed9f4f4263ca4146c442d67fa662e711cb37230d1",
+      "bytes": 24889,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 922,
+      "extraccion": "Agente/estado/algoritmos/texto/9bd45e6d7bd2.txt"
+    },
+    {
+      "id": "6f335ea96b55",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/ReforzamientoYDebilitacion.excalidraw.md",
+      "sha256": "e525a6a794e12d13909be1fdbd76b8f2af067719d3853bee51acf47ec01c18a7",
+      "bytes": 137099,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 123,
+      "extraccion": "Agente/estado/algoritmos/texto/6f335ea96b55.txt"
+    },
+    {
+      "id": "e1943f26c22b",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/asignacion.excalidraw.md",
+      "sha256": "0dd7f84312de86931dd63620d30e86668410c2abd43020dc9f21eb434b06c7fb",
+      "bytes": 62168,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 179,
+      "extraccion": "Agente/estado/algoritmos/texto/e1943f26c22b.txt"
+    },
+    {
+      "id": "97fa9c2dda9f",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/condicional.excalidraw.md",
+      "sha256": "b1b9de8c1bdf1ed1ced0fec4d244abbf68bd44d7a027a06bba8aa70275202381",
+      "bytes": 63227,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 22,
+      "extraccion": "Agente/estado/algoritmos/texto/97fa9c2dda9f.txt"
+    },
+    {
+      "id": "7c9a89f96bd2",
+      "ruta": "Humano/Materias/Algoritmos/Draws/1.Correctitud/repeticion.excalidraw.md",
+      "sha256": "cc22a1bd753302d64613a1471c409a5f7f929b99aa8f7ebff832ec3802cb6978",
+      "bytes": 41352,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 20,
+      "extraccion": "Agente/estado/algoritmos/texto/7c9a89f96bd2.txt"
+    },
+    {
+      "id": "9b0efcd44e9f",
+      "ruta": "Humano/Materias/Algoritmos/Draws/Drawing 2026-05-28 08.06.14.excalidraw.md",
+      "sha256": "8abb6e4e41a1c4ff78b5b758df317781009b24f85ffa1ad37b0d3f5284782965",
+      "bytes": 12757,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/algoritmos/texto/9b0efcd44e9f.txt"
+    },
+    {
+      "id": "dd28e8fca9d3",
+      "ruta": "Humano/Materias/Algoritmos/Draws/Metodos de ordenamiento.excalidraw.md",
+      "sha256": "8b7e622ce8872926d43f7de65330f4ed169a8603ec40e57a200ccf7cd3ac1a3e",
+      "bytes": 19027,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 567,
+      "extraccion": "Agente/estado/algoritmos/texto/dd28e8fca9d3.txt"
+    },
+    {
+      "id": "3bda0d142bb5",
+      "ruta": "Humano/Materias/Algoritmos/Draws/analisis de algoritmos.excalidraw.md",
+      "sha256": "16e35efeefff0dac7eb80c8d4659b67a70bf0b4a4bc1071c13cca175df836c67",
+      "bytes": 302878,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 669,
+      "extraccion": "Agente/estado/algoritmos/texto/3bda0d142bb5.txt"
+    },
+    {
+      "id": "669c0cd9fa03",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica primer parcial/Drawing 2026-04-20 11.54.40.excalidraw.md",
+      "sha256": "52265c730b4cb7f2c3d35387d7b1002234bb6be8dd66ff518f7a23da1ce50efd",
+      "bytes": 6767,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1112,
+      "extraccion": "Agente/estado/algoritmos/texto/669c0cd9fa03.txt"
+    },
+    {
+      "id": "2bc856cab7e0",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica segundo parcial/Problema2.11.11.2025.excalidraw.md",
+      "sha256": "137e3947b08fd42f22e27d0af1c4b89eefa0050a2f2f22b311258ebb2abab6e4",
+      "bytes": 10374,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 309,
+      "extraccion": "Agente/estado/algoritmos/texto/2bc856cab7e0.txt"
+    },
+    {
+      "id": "b565a2ba6d07",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica segundo parcial/Problemas Resueltos.md",
+      "sha256": "06d4283916c47c4924671819d939bc37e9a21f8f606901500558007eb05eb34d",
+      "bytes": 23316,
+      "estado": "texto_markdown",
+      "caracteres": 22956,
+      "extraccion": "Agente/estado/algoritmos/texto/b565a2ba6d07.txt"
+    },
+    {
+      "id": "9e3643c95ce2",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/0. Index Apuntes para el parcial.md",
+      "sha256": "1fa00135f2ddebbd874f09b9972c38a9e893a5694bb69c6ca1621df1688d79e2",
+      "bytes": 642,
+      "estado": "texto_markdown",
+      "caracteres": 628,
+      "extraccion": "Agente/estado/algoritmos/texto/9e3643c95ce2.txt"
+    },
+    {
+      "id": "8532b5ad000b",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/1. Guía de Estudio de Grafos.md",
+      "sha256": "c27b04df7d8f1773bffb35f602eb0a04333c191e672bf25d95fc70fa6c79c24d",
+      "bytes": 7094,
+      "estado": "texto_markdown",
+      "caracteres": 6976,
+      "extraccion": "Agente/estado/algoritmos/texto/8532b5ad000b.txt"
+    },
+    {
+      "id": "428984f30498",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/2. Cadenas.md",
+      "sha256": "d3ef1260cc7c9f4d4d50efe19fff894857dab338ddc3c60c6bfd7baa0dfbba21",
+      "bytes": 8958,
+      "estado": "texto_markdown",
+      "caracteres": 8822,
+      "extraccion": "Agente/estado/algoritmos/texto/428984f30498.txt"
+    },
+    {
+      "id": "892873639e38",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/3. Optimización Estratégica de Capacidades mediante el Teorema Max-Flujo Min-Cut.md",
+      "sha256": "63de113eaaaec820ecb4fb7d612c2ce5f9ae1ac33ffd2ee14baadc3766d443ae",
+      "bytes": 8113,
+      "estado": "texto_markdown",
+      "caracteres": 7974,
+      "extraccion": "Agente/estado/algoritmos/texto/892873639e38.txt"
+    },
+    {
+      "id": "83c447b04bda",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/4. Flujos Máximos y el Método de Ford-Fulkerson en Redes de Transporte.md",
+      "sha256": "96bc8a6293891218f43698fbce212feb07d2042e37af52493cbc4c8b22c15637",
+      "bytes": 6333,
+      "estado": "texto_markdown",
+      "caracteres": 6247,
+      "extraccion": "Agente/estado/algoritmos/texto/83c447b04bda.txt"
+    },
+    {
+      "id": "f34e90d6a744",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/5. Informe de Briefing Fundamentos y Aplicación de la Programación Lineal.md",
+      "sha256": "332552bbc7c17b913c88bf1c05c8569ceac36c4043ea2ad31dcd2f372703489d",
+      "bytes": 4291,
+      "estado": "texto_markdown",
+      "caracteres": 4218,
+      "extraccion": "Agente/estado/algoritmos/texto/f34e90d6a744.txt"
+    },
+    {
+      "id": "ade1f4c0b213",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/6. Guía de Estudio Fundamentos de la Programación Lineal.md",
+      "sha256": "bb8220c3ae8c954e203374ea9534eefa6a65263350c7cf95b45a8dceb24ea071",
+      "bytes": 6601,
+      "estado": "texto_markdown",
+      "caracteres": 6450,
+      "extraccion": "Agente/estado/algoritmos/texto/ade1f4c0b213.txt"
+    },
+    {
+      "id": "20b5ebbb9580",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/7. Geometría Computacional Fundamentos, Algoritmos y Aplicaciones.md",
+      "sha256": "d8fd0598d990d9695e055bc2ebb904cb49b92592f06a51eb46e83d3b4f2fde1e",
+      "bytes": 6954,
+      "estado": "texto_markdown",
+      "caracteres": 6830,
+      "extraccion": "Agente/estado/algoritmos/texto/20b5ebbb9580.txt"
+    },
+    {
+      "id": "22b71cff9dfe",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/8. Guía de Estudio Geometría Computacional.md",
+      "sha256": "e01d8b7cb5cf6e9a8426837b619c17e18b31d5cbb069920c3aea3916ba5f2832",
+      "bytes": 7591,
+      "estado": "texto_markdown",
+      "caracteres": 7417,
+      "extraccion": "Agente/estado/algoritmos/texto/22b71cff9dfe.txt"
+    },
+    {
+      "id": "ef9d04ea1a17",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/Grafos.md",
+      "sha256": "c41a20c741da092c512f228a2ba55536e66bc5c404fc89cb28e7c2dd31102c02",
+      "bytes": 4932,
+      "estado": "texto_markdown",
+      "caracteres": 4860,
+      "extraccion": "Agente/estado/algoritmos/texto/ef9d04ea1a17.txt"
+    },
+    {
+      "id": "872de94d4185",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/MapaConceptualCadenas.excalidraw.md",
+      "sha256": "8e524ade4827d753924422de954c977257fe4e61dd1d6cc4b418c2df2ccfc615",
+      "bytes": 42884,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1136,
+      "extraccion": "Agente/estado/algoritmos/texto/872de94d4185.txt"
+    },
+    {
+      "id": "d58f8e68655e",
+      "ruta": "Humano/Materias/Algoritmos/Practica para parciales/Practica tercer parcial/MapaConceptualGrafos.canvas",
+      "sha256": "9d0565d91969e6240ff1e77f5bf1ca25a012b356fca44021b0f624df5141c010",
+      "bytes": 5407,
+      "estado": "texto_parcial_canvas",
+      "caracteres": 572,
+      "extraccion": "Agente/estado/algoritmos/texto/d58f8e68655e.txt"
+    },
+    {
+      "id": "5993a80afbd3",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/1. Correctitud.md",
+      "sha256": "af53bd84dcc7613ca5217fd70e217d6643c4ee7d8b6917e40cecf51eab2fdead",
+      "bytes": 3342,
+      "estado": "texto_markdown",
+      "caracteres": 3297,
+      "extraccion": "Agente/estado/algoritmos/texto/5993a80afbd3.txt"
+    },
+    {
+      "id": "0fcbdd5394cf",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/10.1 String Matching.md",
+      "sha256": "94cee7bd0b5ae4673d30fa51256cc6ec584a345fe37ef7a6128042422835a04b",
+      "bytes": 3202,
+      "estado": "texto_markdown",
+      "caracteres": 3178,
+      "extraccion": "Agente/estado/algoritmos/texto/0fcbdd5394cf.txt"
+    },
+    {
+      "id": "9592cec22ff5",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/10.2 String Matching.md",
+      "sha256": "bcf48ea02368616e15b80ca79d8c479a5fbeefa784f9eea49ef450578d73d8bc",
+      "bytes": 201,
+      "estado": "texto_markdown",
+      "caracteres": 196,
+      "extraccion": "Agente/estado/algoritmos/texto/9592cec22ff5.txt"
+    },
+    {
+      "id": "57f64916f09c",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/11.1 Geometría computacional.md",
+      "sha256": "a1a4f2a84e9d143f8807575acb9850e04ad3cb520bc8e67c1f086989d40af001",
+      "bytes": 1099,
+      "estado": "texto_markdown",
+      "caracteres": 1081,
+      "extraccion": "Agente/estado/algoritmos/texto/57f64916f09c.txt"
+    },
+    {
+      "id": "bb055fc75bda",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/2. Eficiencia.md",
+      "sha256": "cec8fa3fea46d65c598e3d9c9821531e37cfe9a6e458262e00706fffea970466",
+      "bytes": 457,
+      "estado": "texto_markdown",
+      "caracteres": 451,
+      "extraccion": "Agente/estado/algoritmos/texto/bb055fc75bda.txt"
+    },
+    {
+      "id": "307486b8a20f",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/3. Eficiencia Recursivos.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/307486b8a20f.txt"
+    },
+    {
+      "id": "132e0fbbb7be",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/4. Algoritmia Básica Matemática.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/132e0fbbb7be.txt"
+    },
+    {
+      "id": "22fd2bd62df7",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/5. ED Esenciales.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/22fd2bd62df7.txt"
+    },
+    {
+      "id": "1071d663458b",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/6. Grafos.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/1071d663458b.txt"
+    },
+    {
+      "id": "07cd7cc02711",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/7. ED no convencionales.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "estado": "vacio",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/07cd7cc02711.txt"
+    },
+    {
+      "id": "629adafdb093",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/8. Búsquedas y Ordenamiento.md",
+      "sha256": "a23742762042a2fa3cbf28e77e2750d1ba19515ed8b3f7fc37c2ff3311a5c21c",
+      "bytes": 3927,
+      "estado": "texto_markdown",
+      "caracteres": 3889,
+      "extraccion": "Agente/estado/algoritmos/texto/629adafdb093.txt"
+    },
+    {
+      "id": "b517e84c2b32",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/9.1 Busqueda Exaustiva.md",
+      "sha256": "8b92ce2b44ebb86d18a8315ec2d3e9ad4acb89ef75645a95aba5e7d258268119",
+      "bytes": 1816,
+      "estado": "texto_markdown",
+      "caracteres": 1784,
+      "extraccion": "Agente/estado/algoritmos/texto/b517e84c2b32.txt"
+    },
+    {
+      "id": "06f013a52ea6",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/9.2 Divide para vencer.md",
+      "sha256": "06aad8c11d27e1f3accab71c36ff09f66d5a5de724edbf809d13cb31cb7d29f3",
+      "bytes": 1783,
+      "estado": "texto_markdown",
+      "caracteres": 1759,
+      "extraccion": "Agente/estado/algoritmos/texto/06f013a52ea6.txt"
+    },
+    {
+      "id": "078bb62e84bb",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/9.3 Algoritmos Avaros (Greedy Algorithms).md",
+      "sha256": "2e5e359550d71f6851415e372b87c822846bf978cfa9a58ff1ce3dcf51e3d48a",
+      "bytes": 1497,
+      "estado": "texto_markdown",
+      "caracteres": 1468,
+      "extraccion": "Agente/estado/algoritmos/texto/078bb62e84bb.txt"
+    },
+    {
+      "id": "42bbefaf96cd",
+      "ruta": "Humano/Materias/Algoritmos/Teoria/9.4 Programación Dinámica.md",
+      "sha256": "fb915a9c8a469071abbcc0a6575ec07adfbdec73fe77f7f889fc18b6ffaaa77b",
+      "bytes": 1819,
+      "estado": "texto_markdown",
+      "caracteres": 1785,
+      "extraccion": "Agente/estado/algoritmos/texto/42bbefaf96cd.txt"
+    },
+    {
+      "id": "d1442703b4be",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/Ejercicio Recursivo.md",
+      "sha256": "e966abf57e2a8d37ffa4d04c0a0c69c0f775185ee18517b9cf7b2b09ee6021f3",
+      "bytes": 1834,
+      "estado": "texto_markdown",
+      "caracteres": 1824,
+      "extraccion": "Agente/estado/algoritmos/texto/d1442703b4be.txt"
+    },
+    {
+      "id": "f8dfe664e9be",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/For y For.md",
+      "sha256": "4cbd0ef97bfe9f79a263c6067d8b03ba5a48065eb01540abb968272c06aaf5e0",
+      "bytes": 1459,
+      "estado": "texto_markdown",
+      "caracteres": 1438,
+      "extraccion": "Agente/estado/algoritmos/texto/f8dfe664e9be.txt"
+    },
+    {
+      "id": "3df4121d9469",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/While y For.md",
+      "sha256": "7a35e99a4cc1774a9bd68da98e7272f23de7933246ff3b59cb435c53d0039f10",
+      "bytes": 3461,
+      "estado": "texto_markdown",
+      "caracteres": 3387,
+      "extraccion": "Agente/estado/algoritmos/texto/3df4121d9469.txt"
+    },
+    {
+      "id": "490dad4f3b20",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/While y While.md",
+      "sha256": "55d9d9a3dd1316b57af4e73fd0634f527f1a9f2886b3f565ebbd35b53e32c672",
+      "bytes": 2153,
+      "estado": "texto_markdown",
+      "caracteres": 2082,
+      "extraccion": "Agente/estado/algoritmos/texto/490dad4f3b20.txt"
+    },
+    {
+      "id": "99e17993bf7c",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/primerParcialTeorico.excalidraw.md",
+      "sha256": "d9d9512d9f8dcf0b87a228a51634ed4fbf879e9085d0ac973504ee9d8bc9e5fc",
+      "bytes": 309605,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 418,
+      "extraccion": "Agente/estado/algoritmos/texto/99e17993bf7c.txt"
+    },
+    {
+      "id": "7af90023c0d7",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/P1 Examen Teorico de PP (página 4 de 4) - Google Chrome 21_10_2021 07_37_32 a. m.-1.png",
+      "sha256": "ffd3605df157dbac5032cdda8423655520301c51b7b282757ae811e16c52ce0b",
+      "bytes": 39723,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/7af90023c0d7.txt"
+    },
+    {
+      "id": "f9cc9494f684",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/P3 Examen Teorico de PP (página 4 de 4) - Google Chrome 21_10_2021 07_37_19 a. m.-1.png",
+      "sha256": "2301e9855a6c6d71372a3ffbe15424921501a4f2de85f08174084001c6a2f766",
+      "bytes": 36716,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/f9cc9494f684.txt"
+    },
+    {
+      "id": "4e562507c2cb",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/examen pasado 2024.jpg",
+      "sha256": "fa2e40224b408bfe6f8301e0342e9df4385c7370c81b270fc0c72348597996bc",
+      "bytes": 95113,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/4e562507c2cb.txt"
+    },
+    {
+      "id": "b5b291b4162d",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/photo_2025-03-02_13-00-30.jpg",
+      "sha256": "fa2e40224b408bfe6f8301e0342e9df4385c7370c81b270fc0c72348597996bc",
+      "bytes": 95113,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/b5b291b4162d.txt"
+    },
+    {
+      "id": "0875000c2723",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/photo_2026-03-27_18-52-31 (2).jpg",
+      "sha256": "8efa5563f29072c91f9862c3ebb781daca3eab4734c86f375c706ff30b297c81",
+      "bytes": 78886,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/0875000c2723.txt"
+    },
+    {
+      "id": "dedf1f7b93c6",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/PP/photo_2026-03-27_18-52-31.jpg",
+      "sha256": "381886bd0ff6697571fe8392ac1066a698880a585cff586bb3612a9ce3c7cb8f",
+      "bytes": 113570,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/dedf1f7b93c6.txt"
+    },
+    {
+      "id": "45a20430dbc3",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/SP/photo_2025-03-05_16-50-32.jpg",
+      "sha256": "2c7e423805170de55b252984f5d62a2f5aa9124a75f4d00326185fbcf5e64e93",
+      "bytes": 79226,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/45a20430dbc3.txt"
+    },
+    {
+      "id": "a02b14ea76e7",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/SP/photo_2026-03-27_18-52-31 (3).jpg",
+      "sha256": "2626fbd63db97df5b95f4250bb6585ba9af2283416760e2ccedda9dc4591bbb9",
+      "bytes": 105131,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/a02b14ea76e7.txt"
+    },
+    {
+      "id": "05ba9af90923",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/SP/photo_2026-03-27_18-52-31.jpg",
+      "sha256": "94e9173b088fd30091f4340a0c4159bcb4be3fb6258c1c6dab7d2e94f274ae24",
+      "bytes": 123564,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/05ba9af90923.txt"
+    },
+    {
+      "id": "12e37ad900f9",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/TP/Examen teórico de TP (página 1 de 4) - Google Chrome 30_12_2021 06_59_14 a. m.-1.png",
+      "sha256": "c5ddeec54e5d345b49370987df8070a03f4489f0f64f0e5ab92e3138a22c99e3",
+      "bytes": 47099,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/12e37ad900f9.txt"
+    },
+    {
+      "id": "92d7d0cfeaec",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/TP/Examen teórico de TP (página 1 de 4) - Google Chrome 30_12_2021 06_59_44 a. m.-1.png",
+      "sha256": "602a7e1af688a6321164d7c59411a10368284737156db567f9c3964ae3de0bec",
+      "bytes": 38147,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/92d7d0cfeaec.txt"
+    },
+    {
+      "id": "1f4ce22524e4",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/TP/Examen teórico de TP (página 1 de 4) - Google Chrome 30_12_2021 07_00_00 a. m.-1.png",
+      "sha256": "930defc0543cf362b27ecdd7be1d3814b468d62aa1f50a3be90874986af73928",
+      "bytes": 43696,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/1f4ce22524e4.txt"
+    },
+    {
+      "id": "a85018744451",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/TP/Examen teórico de TP (página 1 de 4) - Google Chrome 30_12_2021 07_01_21 a. m.-1.png",
+      "sha256": "28ebc57dd978ee4728d43f2ff5f3aea060d75a58d84d787f55effe2f06889084",
+      "bytes": 31314,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/a85018744451.txt"
+    },
+    {
+      "id": "64432d963bcb",
+      "ruta": "Humano/Materias/Algoritmos/examenesPasados/TP/WhatsApp Image 2026-06-08 at 19.11.12.jpeg",
+      "sha256": "45650348341856cf6d6eee69b20de01971a8686c4ddf05c2441c02d6c4fd55f4",
+      "bytes": 48038,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/64432d963bcb.txt"
+    },
+    {
+      "id": "0cc83969ae5f",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted Image 20260528080638_134.png",
+      "sha256": "c5691d616b427cde2e56e238104154940d24111ad2dd22c3cc291b39ecf96cf1",
+      "bytes": 68734,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/0cc83969ae5f.txt"
+    },
+    {
+      "id": "700ad4923563",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260424072112.png",
+      "sha256": "34c4db796ae531468efa2ed2cf9ee4bcfc50427b9aec40fe1968a36c1a5faa2a",
+      "bytes": 138420,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/700ad4923563.txt"
+    },
+    {
+      "id": "746d51f3e0cd",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528070921.png",
+      "sha256": "96322dd010394067b1a29a55519b6e5f35150ca2d51ad4b38d48f51154577181",
+      "bytes": 71937,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/746d51f3e0cd.txt"
+    },
+    {
+      "id": "50f33dd893ae",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528071613.png",
+      "sha256": "957b11dc9b2a5e2e41887ccf84a9553d99c97409e28583e58acaf75306eb0efa",
+      "bytes": 39717,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/50f33dd893ae.txt"
+    },
+    {
+      "id": "5a3bc31109b6",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528071819.png",
+      "sha256": "4fcfe623f3921b5fb151f8bb695ac03d5b1e5c763fc67947ff679350ea79455b",
+      "bytes": 154466,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/5a3bc31109b6.txt"
+    },
+    {
+      "id": "d6c552be346f",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528072413.png",
+      "sha256": "df172cbab5c206dd0d10d7e8d0655e5304ff0b11f7e3925c1d17475595dbf50c",
+      "bytes": 54146,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/d6c552be346f.txt"
+    },
+    {
+      "id": "57f39f6e2129",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528072909.png",
+      "sha256": "d8d54c3fb67a84338707a94b83d1604859a55bef2d904e694e2fbbc99d497d76",
+      "bytes": 32126,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/57f39f6e2129.txt"
+    },
+    {
+      "id": "e86710dd0b58",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528072924.png",
+      "sha256": "166f856b8c8b479b4e0dfe986d149af1bbdcbb5ab9ff4ff3bc0408b111fc2924",
+      "bytes": 11636,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/e86710dd0b58.txt"
+    },
+    {
+      "id": "283094a21426",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528072953.png",
+      "sha256": "68d43f7cf61c12cb33c2ddb418f900252a21251ec99fc8383128e456c9478322",
+      "bytes": 19001,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/283094a21426.txt"
+    },
+    {
+      "id": "42e765966cd5",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528073006.png",
+      "sha256": "fe1182e33cd90ca96fbcdfda356aa0f736657cb76a7ce507bb071091f67d8c45",
+      "bytes": 46793,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/42e765966cd5.txt"
+    },
+    {
+      "id": "cb9eb1dd1971",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528073138.png",
+      "sha256": "5bbeef53c0010803288d712926cb38b719016886329fb474a7fac3416361082c",
+      "bytes": 74639,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/cb9eb1dd1971.txt"
+    },
+    {
+      "id": "3eafab4632d1",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528073405.png",
+      "sha256": "b5636d3c292ad4bf37803adc287eeb3b1a20caf772fb8822c7a7eb2a31898213",
+      "bytes": 40020,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/3eafab4632d1.txt"
+    },
+    {
+      "id": "017ba3abd411",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528073741.png",
+      "sha256": "641bce9f2f00622723054ac5abbacdcd48e0332dae86f05c29d1a666ac1e2318",
+      "bytes": 62311,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/017ba3abd411.txt"
+    },
+    {
+      "id": "7e6a02767aa9",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528074110.png",
+      "sha256": "ad261cb37af70b75051a550ce61453c02a903dc1bb95c55abdba75a90b240a87",
+      "bytes": 123558,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/7e6a02767aa9.txt"
+    },
+    {
+      "id": "dac3e5b09a4e",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528074723.png",
+      "sha256": "ee97af690777f2a0d541a5fabb0122e70d9dbf807a800e53bdf8b7dffab9de91",
+      "bytes": 37063,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/dac3e5b09a4e.txt"
+    },
+    {
+      "id": "92b342f6204d",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075031.png",
+      "sha256": "b7c7cd419e7d59e333a538134fa4bdebba5122ed2cb78d492f28309e258cfef0",
+      "bytes": 45826,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/92b342f6204d.txt"
+    },
+    {
+      "id": "0b0f70aa3e56",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075118.png",
+      "sha256": "604c6212879425daf20a42a80e8c17c97ca0d246db1f4e240cabbc2723b60b07",
+      "bytes": 49887,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/0b0f70aa3e56.txt"
+    },
+    {
+      "id": "cacb7251c999",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075153.png",
+      "sha256": "729da1df3dcee88735c6f76938701541ca8ffc6ead10394b3d247526686c1d72",
+      "bytes": 103479,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/cacb7251c999.txt"
+    },
+    {
+      "id": "8fd5bc2b7cd1",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075221.png",
+      "sha256": "b329cb3f270d23f4c31c391681d9e0620da5f041550c733d1487dd1418f9c088",
+      "bytes": 12818,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/8fd5bc2b7cd1.txt"
+    },
+    {
+      "id": "d6b9149fd5e1",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075407.png",
+      "sha256": "dabb20b0aeb0260d68c4588ba3337647830737676ef7ad9b9a5478825f47cc6b",
+      "bytes": 87011,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/d6b9149fd5e1.txt"
+    },
+    {
+      "id": "78989b2b8a32",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075823.png",
+      "sha256": "d2291c418e0c2773952030a01330f2edb102b0317a575097362d805fefe6fc9a",
+      "bytes": 116387,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/78989b2b8a32.txt"
+    },
+    {
+      "id": "cfa714345506",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528075841.png",
+      "sha256": "8ad579e34ac2319d72a9a891c590f22ed211b14485f8334116da490506f87a01",
+      "bytes": 191498,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/cfa714345506.txt"
+    },
+    {
+      "id": "7b2fc2864fb4",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528081324.png",
+      "sha256": "0d91a5441eb3e9a3e55f5393bd2359d294ed4efccd642790497fefb45a95231f",
+      "bytes": 106456,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/7b2fc2864fb4.txt"
+    },
+    {
+      "id": "99c0009bd63e",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260528081336.png",
+      "sha256": "c0cb03a285699ea558416a67ed10eb2bcf9279bb1be4e70709beaa3660e02cc1",
+      "bytes": 71082,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/99c0009bd63e.txt"
+    },
+    {
+      "id": "9a6e482f770d",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260602071833.png",
+      "sha256": "7b410ba896e4b190a348000f858e4bbd3a1a8efffa213e2f2dc02e98b68e02f4",
+      "bytes": 33841,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/9a6e482f770d.txt"
+    },
+    {
+      "id": "315cb561436c",
+      "ruta": "Humano/Materias/Algoritmos/images/Pasted image 20260612213058.png",
+      "sha256": "392e6b6ef1c6126ade2d6a4a0e65ccf975d79e52d8950449f2e44942f356c89a",
+      "bytes": 5991644,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/algoritmos/texto/315cb561436c.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

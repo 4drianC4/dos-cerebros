@@ -1,0 +1,40 @@
+# 23/03
+**Técnicas de prueba Caja Negra:**
+	- particiones por equipo. 
+	- Grafos causa-efecto. 
+	- Análisis límite 
+	- Pruebas por intuición. 
+	- Pruebas de usabilidad. 
+
+**Introducción**
+	Es una categoría importante de casos de prueba del sistema, encontrando problemas de factor humano. 
+	
+**Importancia****
+	**Los sistemas de software de hoy en día son diseñados para un mercado masivo, siendo estudio de factores humanos. 
+
+**Pruebas de usabilidad**
+	- son pruebas de caja negra. 
+	- las pruebas de usuario deberían de descubrir problemas, estos son consecuencia de los defectos de diseño o errores de la ergonomía de software. 
+
+**Lista de preguntas para derivar pruebas**
+	- cada interfaz, ¿se ha adaptado a la educación  y las presiones del entorno del usuario final?
+	- ¿las salidas del programa son significativas y respetuosas? 
+	- los diagnósticos de errores, así como los mensajes de error, son sencillos? 
+	- ¿El conjunto total de interfaces de usuario presenta integridad conceptual, coherencia subyacente y uniformidad de sintaxis,? 
+	
+Consideraciones para las pruebas de usabilidad 
+	- Van más alla de recopilar opiniones de usuario. 
+	- Se debe de hacer un plan estableciendo ejercicios practicos reales y repetibles (diseño de escenarios). 
+	- Diseño de escenario de pruebas para representar todos los aspectos del software. 
+	- Observar, grabar o tomar notas. 
+	- Cuestionarios. 
+
+Selección de usuarios de prueba
+	- Un protocolo de prueba de usabilidad completo, generalmente implica múltiples pruebas de los mismos usuarios, como pruebas a muchos usuarios. 
+	- Cualquier sistema nuevo requerirá tiempo de aprendizaje. 
+	- si el sistema sigue un contexto en particular será fácil de familiarizarce, haciendo el proceso de aprendizaje rapido. 
+	- si no se rige a los estandares, el sistema no será usable. 
+	- El software con un mercado objetivo general: deberá tener usuarios al azar siguiendo pruebas de pasillo.
+	- El software destinado a un tipo específico: se debe buscar usuarios que sepan del tema. 
+
+¿Cuántos usuarios necesitamos? 

@@ -1,0 +1,35 @@
+{
+  "id": "20261127T064252-420fbea2",
+  "materia": "ia2",
+  "fecha_utc": "2026-11-27T06:42:52.504697+00:00",
+  "primaria": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+  "modo": "correccion",
+  "fuentes": [
+    {
+      "id": "f3046d955934",
+      "ruta": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+      "sha256": "b765b9cad8e213eba7fb0647d2ba41c1fce6e9532aafc0dd9b0a3443fcbe52ab",
+      "bytes": 1862,
+      "estado": "texto_markdown",
+      "caracteres": 1840,
+      "extraccion": "Agente/estado/ia2/texto/f3046d955934.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 05 Razonamiento probabilístico y redes bayesianas.md",
+      "sha256": "90f3b594c57dea7d1a93d1728edd7b209fda55ac591a60032f17b74341908de7"
+    }
+  ],
+  "tipos": [
+    "apunte"
+  ],
+  "comentario": {
+    "ruta": "Humano/Comentarios/C-3cf344d615.md",
+    "sha256": "f89c077868981560a79c5de848a898382e72dbea3d535f6fd2b07fda260fc153",
+    "texto": "agrega más contenido a \"aplicaciones reales\""
+  },
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "claude"
+}

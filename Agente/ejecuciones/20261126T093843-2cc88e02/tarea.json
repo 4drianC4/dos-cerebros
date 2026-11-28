@@ -1,0 +1,184 @@
+{
+  "id": "20261126T093843-2cc88e02",
+  "materia": "automatas",
+  "fecha_utc": "2026-11-26T09:38:43.641454+00:00",
+  "primaria": "Humano/Materias/Automatas/3..md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "88a5d9b640c1",
+      "ruta": "Humano/Materias/Automatas/3..md",
+      "sha256": "53e28d6252b5f373c2a62e4088959c9f5238de7d5a4056aafcdf9ece989a17ef",
+      "bytes": 287,
+      "estado": "texto_markdown",
+      "caracteres": 287,
+      "extraccion": "Agente/estado/automatas/texto/88a5d9b640c1.txt"
+    },
+    {
+      "id": "1d1849a0ea2a",
+      "ruta": "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+      "sha256": "132317a2cffffda8164b4c7f95b19eeefd54c57da9890cb4bde0dedfb3d7e359",
+      "bytes": 3160,
+      "estado": "texto_markdown",
+      "caracteres": 3108,
+      "extraccion": "Agente/estado/automatas/texto/1d1849a0ea2a.txt"
+    },
+    {
+      "id": "88d8e79588a1",
+      "ruta": "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+      "sha256": "bfc3baad1a8cade9134eaf2801c48c926ac482b733f7e14bb1060cc9c3499359",
+      "bytes": 469447,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 434,
+      "extraccion": "Agente/estado/automatas/texto/88d8e79588a1.txt"
+    },
+    {
+      "id": "a0f18060b3e8",
+      "ruta": "Humano/Materias/Automatas/MAINt.pdf",
+      "sha256": "369ceaab9ed1bbf8ac22f737464d508871a7e2a00547b2d036ca8b6f87d71813",
+      "bytes": 924300,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 448640,
+      "extraccion": "Agente/estado/automatas/texto/a0f18060b3e8.txt"
+    },
+    {
+      "id": "ccde20d13131",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+      "sha256": "ef4f56f6e97fc3506f740624ba420ceaf1e2bfe83fb6927f6b6667c533a8cb82",
+      "bytes": 90130,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 60,
+      "extraccion": "Agente/estado/automatas/texto/ccde20d13131.txt"
+    },
+    {
+      "id": "8e43ed7c139b",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+      "sha256": "a9275802b58330b1af4d428d85870ce785dc215d5aef368eddfafcfcae88cdfd",
+      "bytes": 199173,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 271,
+      "extraccion": "Agente/estado/automatas/texto/8e43ed7c139b.txt"
+    },
+    {
+      "id": "77a8a8f751fc",
+      "ruta": "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+      "sha256": "ebf3c22eaeb43ea0219fc32c119fa9e4085922abcac83e4a89175786a9c9a8b4",
+      "bytes": 82645,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/77a8a8f751fc.txt"
+    },
+    {
+      "id": "eae9722f7ab1",
+      "ruta": "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+      "sha256": "9686a4b02dd7fd912b33b49df98cd6f1c625a135affa8e57c9f306f921436dfe",
+      "bytes": 397435,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 65,
+      "extraccion": "Agente/estado/automatas/texto/eae9722f7ab1.txt"
+    },
+    {
+      "id": "982aa09cb525",
+      "ruta": "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+      "sha256": "a43651587a16279ea1848e23b75551107b4364e64cb88326bd6607f89299f759",
+      "bytes": 107885,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/982aa09cb525.txt"
+    },
+    {
+      "id": "24a563f93666",
+      "ruta": "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+      "sha256": "81809f1a8dbd69754df30d398819a1b61359ed80a19d792921e3549df4230247",
+      "bytes": 11562,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1211,
+      "extraccion": "Agente/estado/automatas/texto/24a563f93666.txt"
+    },
+    {
+      "id": "445984d6c70f",
+      "ruta": "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+      "sha256": "d718f1da8eda3f012a01674ad474b4b0aaf32638d671b23a3883bb7d55c32191",
+      "bytes": 248237,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/445984d6c70f.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Concepto - Ambiguedad y derivaciones.md",
+      "sha256": "ebc30ce938c6c76f56112620c20e2a4fbc2528a10de30633bf4231029417fc66"
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Concepto - Gramaticas libres de contexto.md",
+      "sha256": "ecf34988bb3f5fc582afd46ecc39353a62675bceb2a6dcca8e68c96207273944"
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Concepto - Lenguajes y alfabetos.md",
+      "sha256": "dd5c431f75912a176a7ac4a16990fcdce0c2e1e65658e148e0ea322b6a6a49cc"
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/curso-integrado.md",
+      "sha256": "1494331412865e114f97a1fa20fa1173d6b3ed0416327afb4675cd31f5b8bf43"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/curso-integrado.md",
+      "sha256": "6663c977398c78f856a1854e8c9e0430908ee69776488a9908e14d5276bf859e",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/curso-integrado.md",
+      "sha256": "80ba796ad338d398ae4687905fb4e6b9287985d2aa918f0b7f0717de46272565",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/automatas/Simulacros/Autómatas - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/automatas/Simulacros/curso-integrado.md",
+      "sha256": "55514e196e68853b79dc1ef8641245978dca8a135b79d1f878651647841b366e",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/curso-integrado.md",
+      "sha256": "a7e453a5bbd9e1ffbc1345b9db5ff933715155ad3b64f812c4580e1af78d9e84",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

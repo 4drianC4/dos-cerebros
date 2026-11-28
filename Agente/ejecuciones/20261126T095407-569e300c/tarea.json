@@ -1,0 +1,124 @@
+{
+  "id": "20261126T095407-569e300c",
+  "materia": "estructura-1-2025",
+  "fecha_utc": "2026-11-26T09:54:07.738807+00:00",
+  "primaria": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "e1ca2125759f",
+      "ruta": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+      "sha256": "5b47dc476f89a45de630382385d7462fdb5d0b24520aae241e67cde22820754f",
+      "bytes": 1410,
+      "estado": "texto_markdown",
+      "caracteres": 1389,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/e1ca2125759f.txt"
+    },
+    {
+      "id": "7a956627ef54",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+      "sha256": "de0bef00921d5a8a19b2dc2d92bae3fccddd051c371e315433fefb736273a5de",
+      "bytes": 9365,
+      "estado": "texto_markdown",
+      "caracteres": 9219,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/7a956627ef54.txt"
+    },
+    {
+      "id": "06e9ea98111b",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+      "sha256": "0a2d479d99eb96db5ff240ab234fa8cefead2a066f89844183fa719a70d8b831",
+      "bytes": 1258,
+      "estado": "texto_markdown",
+      "caracteres": 1255,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/06e9ea98111b.txt"
+    },
+    {
+      "id": "6bfce1d60df9",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP3..md",
+      "sha256": "fbede88f572bfd99352a1a10711a5f928dcd3fede87d0734ae3916c5ab8c5f35",
+      "bytes": 1144,
+      "estado": "texto_markdown",
+      "caracteres": 1135,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/6bfce1d60df9.txt"
+    },
+    {
+      "id": "9c14b19b9e2e",
+      "ruta": "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+      "sha256": "e46be81c47efb6f1f2bdcbec04e67aee0c6cbbcc53a546c6c0e75679b3ccdc82",
+      "bytes": 455,
+      "estado": "texto_markdown",
+      "caracteres": 446,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/9c14b19b9e2e.txt"
+    },
+    {
+      "id": "ae7a1f8f2cd6",
+      "ruta": "Humano/Materias/Estructura y Semantica/Presentación.md",
+      "sha256": "63e1e28f8ab7ebf00c28378091e1523a70c7ad1afe39958bbacaffd0a81e4975",
+      "bytes": 211,
+      "estado": "texto_markdown",
+      "caracteres": 208,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/ae7a1f8f2cd6.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/curso-integrado.md",
+      "sha256": "d67a0e047ddf8cf4a47bf872d9c320a0e8f5f59e6f76289a96f36567aa5121c3"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Observaciones/Estructura 1-2025 - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Observaciones/curso-integrado.md",
+      "sha256": "a08b618564bd55b20c5e3fa24ea27c268bbf7fe57ae720066a61091d1e98a7b8",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura-1-2025/Practicas/Estructura 1-2025 - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura-1-2025/Practicas/curso-integrado.md",
+      "sha256": "c20509faee1c518ec80fa7d615d888e0ae8f2de2d013f4b0fe47d5e6cfb116c4",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/estructura-1-2025/Simulacros/Estructura 1-2025 - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/estructura-1-2025/Simulacros/curso-integrado.md",
+      "sha256": "e3763531ac333b9579baac4ca4569410ece1331226a5930b1a3fff41dbc9a4ca",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Soluciones/Estructura 1-2025 - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Soluciones/curso-integrado.md",
+      "sha256": "22af8a56d2765f8f3c2ae0d7ddd8251c6d24c16214c4ef79708d162151b6e50f",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

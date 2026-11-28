@@ -1,0 +1,33 @@
+forma normal de una exp en cálculo
+lambda,no contiene un REDEX ^cnCivt4L
+
+para llegar a la forma normal se aplican operaciones lambda ^bjOL25fZ
+
+RENOMBRE (   ) ^uMBUwUWp
+
+se puede cambiar siempre y cuando no existan cambio de variables ligadas ^QnREsmvk
+
+libre ^05FunS1W
+
+libre ^2IXZz2p5
+
+REDUCIÓN (    ) ^R9xUheoP
+
+Una expresión ... ^FDKTVaJG
+
+Aplicación ^patBpeQb
+
+Ejemplos ^0XzVFnSQ
+
+REDEX ^MdmnllJT
+
+ESTRATEGIAS DE REDUCCIÓN ^Bd2sxide
+
+USO DE Paréntesis ^nweFz5pt
+
+Aritmética ^fisB610t
+
+probar
+Suc 0  ^4pV4LfqF
+
+PROBAR EsCero ^Lz7bCEDb

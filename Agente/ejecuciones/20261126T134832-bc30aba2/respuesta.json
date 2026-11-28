@@ -1,0 +1,251 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Introducción a la IHC",
+      "contenido": "## Qué es la IHC\nLa **Interacción Humano–Computador (IHC, en inglés HCI)** es la disciplina dedicada al **diseño, evaluación e implementación** de sistemas informáticos **interactivos** para uso humano, y al estudio de los fenómenos que los rodean. Considera las **capacidades y limitaciones** del ser humano, de la computadora y de la **relación** entre ambos. Antes de diseñar hay que saber **qué** se diseña y **para qué**.\n\nNo basta con que el sistema **funcione**: también importan la **experiencia** y la **satisfacción** del usuario.\n\n## Qué necesitan los sistemas interactivos\n- Comunicación más simple.\n- Fáciles de **usar** e **instalar**.\n- Fáciles de **aprender**.\n\n## El nuevo rol del informático\nSer **comunicador**: el intermediario entre el humano y la computadora. El diseñador traduce las necesidades y modelos mentales de las personas a una interfaz.\n\n## ➕ Conceptos básicos\n- **Interfaz:** el punto de contacto entre persona y sistema (pantallas, voz, gestos, dispositivos).\n- **Usabilidad (ISO 9241-11):** grado en que un producto puede ser usado por usuarios específicos para lograr objetivos con **efectividad, eficiencia y satisfacción** en un contexto de uso.\n- **Experiencia de usuario (UX):** todo lo que la persona percibe y siente antes, durante y después de usar el producto (más amplio que la usabilidad).\n- **Accesibilidad:** que lo puedan usar personas con distintas capacidades (visuales, auditivas, motoras, cognitivas); pautas **WCAG**.\n\n## ➕ Disciplinas que confluyen\nInformática, psicología cognitiva, diseño gráfico e industrial, ergonomía, sociología y antropología, lingüística.\n\n## ➕ Breve historia\nLínea de comandos → interfaces gráficas WIMP (ventanas, íconos, menús, puntero; Xerox PARC, Macintosh 1984) → web → pantallas táctiles y móviles (2007) → voz, realidad aumentada y asistentes conversacionales.\n\n## ➕ Normas de Shneiderman (8 reglas de oro)\nConsistencia; atajos para usuarios frecuentes; retroalimentación informativa; diálogos con cierre; prevenir errores; permitir deshacer; dar control al usuario; reducir la carga de memoria.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 El factor humano y la psicología cognitiva",
+      "contenido": "## Por qué importa el factor humano\nSe suele priorizar lo **técnico** (requisitos, funcionalidades, rendimiento, seguridad). Pero el diseñador también debe **reducir los errores** y optimizar la interacción. Los factores humanos dan pautas para una interfaz de calidad, no solo visual.\n\n**Idea central:** los errores **no son conductas irresponsables del usuario**; son consecuencia de **no haber considerado su conducta** al diseñar. Si muchos usuarios se equivocan en el mismo lugar, el problema es del diseño.\n\nLa conducta depende del **contexto**: factores **sociales, culturales y ambientales** (no es lo mismo usar un cajero bajo el sol con prisa que una aplicación en casa).\n\n## Cómo somos las personas\n| Rasgo | Consecuencia para el diseño ➕ |\n|---|---|\n| No queremos pensar más de lo necesario | interfaces obvias, pocas decisiones por pantalla |\n| Cometemos errores | prevenir errores, confirmar acciones destructivas, permitir **deshacer** |\n| Tenemos limitaciones (memoria, atención, vista) | no saturar; mostrar en lugar de exigir recordar |\n| Nos gusta relacionarnos de forma natural | lenguaje del usuario, gestos y metáforas familiares |\n| Atendemos a lo que nos interesa | destacar lo importante, jerarquía visual |\n| Anhelamos información | retroalimentación sobre lo que pasa (estado del sistema) |\n| Procesamos mucho de forma inconsciente | convenciones (el logo lleva al inicio) |\n| Creamos **modelos mentales** propios | el diseño debe coincidir con cómo el usuario cree que funciona |\n| Estamos acostumbrados a lo visual | íconos, gráficos, color con significado |\n\n## Psicología cognitiva\nEstudia cómo percibimos, atendemos, recordamos, aprendemos y decidimos. Ayuda a crear **comodidad** al usar un sistema.\n\n**Interacción y cognición:** la interacción con la computadora ocurre a través de una **interfaz**. Los **sentidos** capturan información y la **memoria** la guarda y procesa (tema 03). La interacción no existe solo dentro de la interfaz: los procesos cognitivos dependen de **estímulos exteriores**.\n\n## ➕ Modelo del procesador humano\nCard, Moran y Newell modelan a la persona como tres subsistemas: **perceptivo** (sentidos), **cognitivo** (memoria de trabajo y decisión) y **motor** (manos, ojos), con tiempos característicos de cada uno. De ahí salen leyes útiles:\n- **Ley de Fitts:** el tiempo para alcanzar un objetivo crece con la distancia y disminuye con su tamaño → botones importantes grandes y cerca.\n- **Ley de Hick:** el tiempo de decisión crece con el número de opciones → menús cortos y agrupados.\n\n## ➕ Golfos de ejecución y evaluación (Norman)\n- **Golfo de ejecución:** distancia entre lo que el usuario quiere hacer y cómo el sistema le permite hacerlo.\n- **Golfo de evaluación:** distancia entre lo que el sistema muestra y lo que el usuario entiende de su estado.\nUn buen diseño los reduce con **affordances** (el objeto sugiere su uso), **signos**, **mapeo natural** y **retroalimentación**.\n\n## Sensación y percepción\nLa **sensación** es el estímulo que captan los sentidos; la **percepción** es cómo interpretamos esas sensaciones. Sobre la vista, la mitad de los recursos del cerebro se dedican a captar e interpretar lo que vemos: los ojos aportan la información y el cerebro la interpreta (tema 04).",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Memoria, carga cognitiva y heurísticas de usabilidad",
+      "contenido": "## Usabilidad\nLa **usabilidad** es la facilidad con la que las personas manejan una herramienta. En la web es además un factor importante para el **posicionamiento** (los buscadores premian sitios usables y rápidos).\n\n## La memoria humana ➕\n| Memoria | Capacidad | Duración | Implicación |\n|---|---|---|---|\n| Sensorial | grande | milisegundos | lo que no se atiende se pierde |\n| **De corto plazo (de trabajo)** | limitada (≈ 7 ± 2 elementos; hoy se estima ≈ 4 grupos) | segundos | no pedir recordar datos de una pantalla a otra |\n| De largo plazo | prácticamente ilimitada | años | aprovechar convenciones aprendidas |\n\nLa memoria de corto plazo está muy ligada al aprendizaje: retiene la información un instante para procesarla. Técnica útil: **agrupar** (*chunking*): un teléfono 70712345 se recuerda mejor como 707-123-45.\n\n## Reconocer en lugar de recordar\nEs una de las **10 heurísticas** de usabilidad. No obligar al usuario a memorizar ni a perder tiempo recordando información que el sistema puede mostrarle:\n- **Reconocer** es más fácil que recordar: la interfaz da **pistas** que facilitan recuperar la información.\n- **Reduce la carga cognitiva** y permite concentrarse en la tarea.\nEjemplos: menús visibles en vez de comandos escritos, autocompletado, historial de búsquedas recientes, íconos con etiqueta, mostrar el formato esperado («dd/mm/aaaa»).\n\n## Carga cognitiva\nCuantas más cosas hay que procesar, **más errores**: es mejor que **el sistema recuerde antes que el usuario**.\n➕ Cómo reducirla:\n- Mostrar solo lo necesario en cada paso (**divulgación progresiva**).\n- Agrupar y ordenar la información (proximidad, tema 04).\n- Valores por defecto razonables; recordar datos ya ingresados.\n- Lenguaje claro; evitar jerga.\n- Consistencia: lo mismo siempre se ve y funciona igual.\n\n## ➕ Las 10 heurísticas de Nielsen\n1. **Visibilidad del estado del sistema** (barra de progreso, «guardando…»).\n2. **Correspondencia con el mundo real** (lenguaje y conceptos del usuario; ícono de papelera).\n3. **Control y libertad del usuario** (deshacer, cancelar, salida clara).\n4. **Consistencia y estándares** (mismas palabras y acciones en todo el sistema y como en otras apps).\n5. **Prevención de errores** (deshabilitar el botón hasta completar los campos; confirmar borrados).\n6. **Reconocer antes que recordar.**\n7. **Flexibilidad y eficiencia de uso** (atajos de teclado para expertos).\n8. **Diseño estético y minimalista** (sin información irrelevante).\n9. **Ayudar a reconocer, diagnosticar y recuperarse de errores** (mensajes en lenguaje claro con la solución: «la contraseña debe tener 8 caracteres», no «Error 0x45»).\n10. **Ayuda y documentación** (fácil de buscar, centrada en tareas).\n\n## ➕ Evaluación heurística\n3 a 5 evaluadores revisan la interfaz contra las 10 heurísticas de forma independiente, anotan cada problema con su **severidad** (0 = no es problema … 4 = catastrófico) y luego consolidan. Es barata y rápida, y complementa (no reemplaza) las pruebas con usuarios.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Percepción visual, color y principios de la Gestalt",
+      "contenido": "## Propiedades gráficas\nLos usuarios buscan en las interfaces **propiedades gráficas**: color, forma, tamaño, posición, textura, orientación. El diseñador las modifica para personalizar la apariencia y **guiar la atención** mediante la composición.\n\n## El proceso de percepción: tres fases\n1. **Selección:** el cerebro elige atributos visuales: localiza entornos, **separa** objetos, **agrupa**, **compara** características, **destaca** y **completa** partes importantes.\n2. **Organización:** se estructura lo seleccionado en un todo con sentido (aquí actúan los principios de la Gestalt).\n3. **Interpretación:** se da significado, según la **experiencia previa**, motivaciones e intereses; por eso varía entre personas y cambia a medida que se enriquece la experiencia.\n\n> [!warning] Corrección\n> El apunte dice «el proceso de **selección** se divide en 3 partes: selección, organización, interpretación». El proceso que se divide en tres es el de **percepción**; la selección es su primera fase.\n\n## Gestalt\n*Gestalt* significa forma, estructura o configuración. Principio central: **el todo es más que la suma de las partes** (el apunte escribe «el yodo», errata). Como en la música, donde los instrumentos juntos transmiten algo que ninguno transmite solo, no percibimos elementos aislados sino una **imagen global** con significado. La interfaz no es solo un conjunto de componentes: debe crear un ambiente cómodo.\n\n| Principio | Qué dice | Aplicación en interfaces ➕ |\n|---|---|---|\n| **Semejanza** | agrupamos lo parecido en forma, color o tamaño (usando experiencia previa) | todos los enlaces del mismo color; botones del mismo tipo con igual estilo |\n| **Proximidad** | lo cercano se percibe como un bloque | etiqueta pegada a su campo; separar grupos de opciones con espacio |\n| **Continuidad** | seguimos un «camino» visual de inicio a fin | pasos de un asistente alineados; lectura en Z o en F |\n| **Figura/fondo** | separamos lo que destaca (figura) del resto (fondo) | ventana modal sobre fondo oscurecido; botón principal con contraste |\n| **Cierre** | completamos mentalmente figuras incompletas; preferimos lo cerrado | íconos de trazo abierto que igual se reconocen; tarjetas con borde |\n| **Pregnancia (simplicidad)** | lo simple y regular llama más la atención y se recuerda | logotipos e íconos simples |\n| **Experiencia** | interpretamos según lo ya conocido | carrito para compras, lupa para buscar |\n| **Destino común** | lo que se mueve en la misma dirección se agrupa | elementos que se animan juntos; filas que se arrastran juntas |\n| ➕ **Región común** | lo encerrado en un mismo contorno se agrupa | tarjetas, paneles |\n\n## Color ➕\n(La nota del color solo deja los títulos.)\n- **Atributos:** **matiz o tono** (el color en sí: rojo, azul), **saturación** (pureza o intensidad; baja saturación = grisáceo) y **luminosidad o brillo** (claro u oscuro). Modelo **HSL/HSV**.\n- **Contraste:** WCAG pide al menos **4,5:1** entre texto normal y fondo (3:1 para texto grande).\n- **No comunicar solo con color:** cerca del 8 % de los hombres tiene alguna deficiencia de la visión del color; añadir íconos o texto (un error marcado en rojo **y** con un ícono).\n- **Significado y cultura:** rojo = error o peligro, verde = éxito, amarillo = advertencia (pueden variar entre culturas).\n- **Paleta:** pocos colores, uno dominante, uno de acento para la acción principal; regla 60-30-10 como guía.\n- **Brillo:** fondos muy brillantes cansan; el modo oscuro reduce el deslumbramiento en ambientes con poca luz.\n\n## La vista y el cerebro\nLa mitad de los recursos del cerebro se dedican a ver: por eso una buena **jerarquía visual** (tamaño, contraste, posición) comunica más rápido que el texto.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "05 Diseño centrado en el usuario y evaluación",
+      "contenido": "## Qué es el DCU\nEl **diseño centrado en el usuario** puede entenderse como una **filosofía** (poner al usuario en el centro de las decisiones) y como una **metodología de desarrollo**. Se aplica a cualquier producto, pero sobre todo a los de fuerte componente tecnológico.\n\nEs un proceso **iterativo** que implica la **participación del usuario** para lograr productos **útiles y usables**. Responde preguntas como: ¿**quién** usará el sistema?, ¿para **qué** tareas?, ¿en qué **contexto**?\n\n**Objetivo principal:** crear productos que los usuarios consideren **útiles** (resuelven su necesidad) y **usables** (fáciles de usar).\n\nLa **usabilidad** es un concepto **central e inherente** al DCU, pero no son lo mismo: la usabilidad es un **atributo** del producto; el DCU es el **proceso** para lograrla.\n\n> [!warning] Corrección\n> El apunte dice que el DCU es un proceso «interactivo»; el término correcto es **iterativo** (se repiten ciclos de diseño y evaluación).\n\n## Fases del DCU (ISO 9241-210) ➕\n(La nota «DCU como proceso» solo conserva el título «4. Fase de evaluación».)\n1. **Comprender y especificar el contexto de uso:** usuarios, tareas, entorno. Técnicas: entrevistas, observación, encuestas, **personas** (perfiles ficticios basados en datos) y escenarios.\n2. **Especificar los requisitos** del usuario y de la organización.\n3. **Producir soluciones de diseño:** bocetos, **prototipos** de baja fidelidad (papel) y alta fidelidad (Figma), arquitectura de información (tema 06).\n4. **Evaluar el diseño** contra los requisitos, con usuarios reales: **pruebas de usabilidad**, evaluación heurística, recorrido cognitivo, cuestionarios. Si no se cumplen, se **itera** volviendo a las fases anteriores.\n\n```\ncontexto → requisitos → diseño (prototipo) → evaluación ─┐\n   ↑                                                       │ no cumple\n   └───────────────────────────────────────────────────────┘\n```\n\n## Fase de evaluación ➕\n| Método | Quién | Qué obtiene |\n|---|---|---|\n| Prueba de usabilidad | usuarios reales con tareas | problemas reales, tiempos, errores |\n| Evaluación heurística | 3–5 expertos | violaciones de las 10 heurísticas (tema 03) |\n| Recorrido cognitivo | expertos que simulan a un usuario nuevo | dificultades de aprendizaje |\n| Cuestionarios (SUS) | usuarios | satisfacción comparable |\n| Pruebas A/B | muchos usuarios en producción | qué versión rinde mejor |\nSe detalla en la materia de Evaluación y Auditoría: [[Humano/Estudio/auditoria/Apuntes/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad|pruebas de usabilidad]].\n\n## ➕ Ejemplo de ciclo\nApp de turnos médicos: 1) se entrevista a pacientes mayores y recepcionistas; 2) requisito: reservar en menos de 2 minutos sin ayuda; 3) prototipo en papel con letras grandes y tres pasos; 4) 5 pacientes lo prueban: 3 no encuentran el botón de confirmar → se rediseña con un botón grande y contrastado y se vuelve a probar.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "06 Arquitectura de información - rotulación, card sorting y búsqueda",
+      "contenido": "## ➕ Arquitectura de información\nOrganizar, **etiquetar** y estructurar el contenido para que las personas encuentren lo que buscan. Rosenfeld y Morville distinguen cuatro sistemas: **organización**, **rotulación**, **navegación** y **búsqueda**.\n\n## Sistema de rotulación (etiquetado)\nTrabajar sobre los temas usando **el lenguaje del usuario**, y mantener una estructura organizada mediante **etiquetas o palabras clave** que ayuden a buscar y recuperar.\n➕ Buenas etiquetas: cortas, claras, consistentes, sin jerga interna («Mis trámites» mejor que «Gestión de solicitudes administrativas»), mutuamente excluyentes.\n\n## Card sorting (clasificación de tarjetas)\nLos participantes organizan **tarjetas** con elementos del sitio en **categorías que tengan sentido para ellos**; así se definen secciones que el usuario comprende.\n\n| Tipo | Cómo | Para qué |\n|---|---|---|\n| **Abierto** | sin categorías predefinidas: los usuarios crean y nombran sus grupos | descubrir el modelo mental; más flexible y creativo |\n| **Cerrado** | categorías definidas por los diseñadores; los usuarios clasifican las tarjetas | validar una estructura existente |\n| **Mixto (híbrido)** | categorías dadas, pero se pueden crear nuevas | refinar una estructura |\n\n➕ Procedimiento: 30–60 tarjetas, 15–20 participantes; analizar con una **matriz de similitud** (qué tarjetas se agruparon juntas y con qué frecuencia) y un **dendrograma**. Prueba complementaria: **tree testing** (los usuarios buscan elementos en la estructura propuesta, sin diseño visual).\n\n➕ Ejemplo: rediseñar el sitio de una facultad con tarjetas como «Horarios», «Inscripciones», «Titulación», «Noticias», «Becas», «Contacto de docentes».\n\n## Sistema de búsqueda\nLa **interfaz** es la pieza clave del buscador: allí ocurre la interacción entre usuario y sistema.\n- **Estrategias:** **autocompletado** y **búsquedas recientes** (aplican «reconocer en lugar de recordar», tema 03).\n- Tener en cuenta la **carga cognitiva** en la relación entre los componentes.\n➕ Buenas prácticas:\n- Campo de búsqueda visible y suficientemente ancho.\n- Tolerar errores de escritura y sinónimos («¿Quisiste decir…?»).\n- Resultados ordenados por relevancia, con el término resaltado.\n- **Filtros (facetas)** para acotar (fecha, tipo, categoría).\n- Nunca una página vacía: si no hay resultados, sugerir alternativas.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Introducción a la IHC",
+      "contenido": "## Ideas clave\n- La **IHC** estudia el diseño, la evaluación y la implementación de sistemas interactivos para uso humano, y los fenómenos que los rodean.\n- Un sistema interactivo debe ser **útil** (hace lo que se necesita) y **usable** (se usa con eficacia, eficiencia y satisfacción), además de accesible y agradable.\n- El informático ya no solo programa: diseña experiencias junto con usuarios, diseñadores y otras disciplinas (psicología, diseño gráfico, ergonomía, sociología).\n- **Ocho reglas de oro de Shneiderman:** consistencia, accesos rápidos para expertos (y usabilidad universal), retroalimentación informativa, diálogos con cierre, prevención y manejo de errores, deshacer fácil, control del usuario y reducir la carga de memoria.\n\n## Confusiones y errores frecuentes\n- Confundir IHC con «hacer pantallas bonitas»: la estética es solo una parte.\n- Pensar que el usuario se adapta al sistema; el principio es el contrario.\n- Confundir utilidad con usabilidad.\n\n## Lo que el original deja flojo\nLa clase introduce el rol del informático; los conceptos, disciplinas, historia y reglas de Shneiderman son añadidos del apunte.\n\n## Conexiones\n- Tema 02: el factor humano. Tema 05: diseño centrado en el usuario.\n- Auditoría, tema 06: pruebas de usabilidad.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre utilidad y usabilidad?\n2. Nombra cuatro reglas de Shneiderman.\n3. ¿Qué disciplinas confluyen en la IHC?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 El factor humano y la psicología cognitiva",
+      "contenido": "## Ideas clave\n- Diseñar bien exige conocer a las personas: sus capacidades y límites de percepción, memoria, atención y movimiento.\n- La **psicología cognitiva** estudia cómo procesamos la información: percibir, atender, recordar, decidir, actuar.\n- **Modelo del procesador humano** (Card, Moran y Newell): procesador perceptivo (≈ 100 ms por ciclo), cognitivo (≈ 70 ms) y motor (≈ 70 ms), con memorias asociadas.\n- **Golfos de Norman:** el de **ejecución** (cuánto cuesta saber cómo hacer lo que quiero) y el de **evaluación** (cuánto cuesta saber si funcionó). Un buen diseño los acorta.\n- **Sensación** (los sentidos captan estímulos) frente a **percepción** (el cerebro los interpreta).\n\n## Confusiones y errores frecuentes\n- Diseñar para uno mismo («si yo lo entiendo, todos lo entenderán»).\n- Confundir sensación con percepción.\n- Culpar al usuario del error cuando el diseño lo provoca.\n\n## Lo que el original deja flojo\nEl modelo del procesador humano y los golfos de Norman los añadió el apunte. Practica con interfaces reales.\n\n## Conexiones\n- Tema 03: memoria y carga cognitiva. Tema 04: percepción visual.\n\n## Autoevaluación rápida\n1. ¿Qué es el golfo de evaluación?\n2. ¿Cuánto tarda, aproximadamente, una reacción simple según el modelo del procesador humano?\n3. ¿Qué diferencia hay entre sensación y percepción?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Memoria, carga cognitiva y heurísticas de usabilidad",
+      "contenido": "## Ideas clave\n- Memoria **sensorial** (muy breve), **de trabajo / corto plazo** (capacidad limitada, unos 7 ± 2 elementos según Miller, hoy se estima en 4 ± 1 fragmentos) y **largo plazo** (gran capacidad, recuperación imperfecta).\n- **Reconocer es más fácil que recordar:** menús, íconos con etiqueta y autocompletado frente a comandos que hay que memorizar.\n- **Carga cognitiva:** esfuerzo mental que exige una tarea; el diseño debe reducir la carga innecesaria (agrupar, fragmentar, mostrar lo relevante).\n- **10 heurísticas de Nielsen** y **evaluación heurística:** 3–5 evaluadores revisan la interfaz por separado, registran problemas, asignan gravedad (0–4) y luego consolidan.\n\n## Confusiones y errores frecuentes\n- Aplicar el «7 ± 2» como regla rígida de número de opciones de menú.\n- Hacer la evaluación heurística con un solo evaluador.\n- Confundir heurísticas de Nielsen con reglas de Shneiderman (se parecen, pero son listas distintas).\n\n## Lo que el original deja flojo\nLas heurísticas y la evaluación heurística las añadió el apunte. Practícalas sobre una aplicación que uses.\n\n## Conexiones\n- Tema 02: procesador humano. Tema 05: la evaluación heurística es un método del DCU.\n\n## Autoevaluación rápida\n1. ¿Por qué se prefiere reconocer a recordar?\n2. ¿Qué es el «chunking»?\n3. ¿Cuántos evaluadores recomienda Nielsen para una evaluación heurística?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Percepción visual, color y principios de la Gestalt",
+      "contenido": "## Ideas clave\n- Propiedades gráficas que percibimos: posición, tamaño, forma, color (tono, saturación, luminosidad), orientación, textura, movimiento.\n- Percepción en tres fases: **extracción de rasgos** en paralelo (lo que «salta a la vista»), **reconocimiento de patrones** y **procesamiento dirigido por objetivos** (secuencial, con atención).\n- **Gestalt:** proximidad, semejanza, cierre, continuidad, figura-fondo, simetría, destino común. Explican cómo agrupamos elementos.\n- **Color:** contraste suficiente (WCAG: 4,5:1 para texto normal), no transmitir información **solo** por color (daltonismo ≈ 8 % de los hombres), significado cultural del color.\n\n## Confusiones y errores frecuentes\n- Usar el color como único indicador (rojo/verde para error/éxito).\n- Separar con líneas lo que el espacio (proximidad) ya agrupa, recargando la pantalla.\n- Corrección del apunte: la Gestalt se basa en que percibimos el **todo** antes que las partes (en el original aparecía «yodo» por error).\n\n## Lo que el original deja flojo\nEl tema del color lo amplió el apunte con contraste y daltonismo. Practica identificando principios en interfaces reales.\n\n## Conexiones\n- Tema 03: carga cognitiva. Tema 05: diseño visual dentro del DCU.\n\n## Autoevaluación rápida\n1. ¿Qué principio explica que agrupemos elementos cercanos?\n2. ¿Qué contraste mínimo pide WCAG para texto normal?\n3. ¿Por qué no basta el color para indicar un error?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "05 Diseño centrado en el usuario y evaluación",
+      "contenido": "## Ideas clave\n- **DCU:** proceso iterativo que pone a los usuarios en el centro de todas las decisiones de diseño.\n- Fases (ISO 9241-210): (1) entender y especificar el **contexto de uso**; (2) especificar los **requisitos** del usuario; (3) producir **soluciones de diseño** (prototipos); (4) **evaluar** con usuarios frente a los requisitos. Se itera hasta cumplirlos.\n- Herramientas: entrevistas, observación, **personas** (usuarios arquetipo), **escenarios**, prototipos de baja y alta fidelidad.\n- Evaluación **formativa** (durante el diseño, para mejorar) y **sumativa** (al final, para medir). Con usuarios (pruebas de usabilidad, cuestionario SUS) o con expertos (heurística, recorrido cognitivo).\n\n## Confusiones y errores frecuentes\n- Hacer el DCU como una secuencia de una sola vuelta.\n- Construir «personas» inventadas sin datos de usuarios reales.\n- Evaluar recién con el producto terminado.\n\n## Lo que el original deja flojo\nLas fases según ISO y el ejemplo de ciclo los añadió el apunte. La práctica incluye el cálculo de SUS.\n\n## Conexiones\n- Tema 03: evaluación heurística. Auditoría, tema 06: pruebas de usabilidad.\n\n## Autoevaluación rápida\n1. Nombra las cuatro actividades del DCU.\n2. ¿Qué diferencia hay entre evaluación formativa y sumativa?\n3. ¿Qué es una persona en DCU?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "06 Arquitectura de información - rotulación, card sorting y búsqueda",
+      "contenido": "## Ideas clave\n- La **arquitectura de información (AI)** organiza, etiqueta y estructura el contenido para que las personas encuentren lo que buscan. Sistemas: organización, **rotulación**, navegación y **búsqueda**.\n- **Rótulos:** representan contenido con palabras o íconos. Buenos rótulos: claros, en el lenguaje del usuario, consistentes y específicos.\n- **Card sorting:** los usuarios agrupan tarjetas de contenido. **Abierto** (crean y nombran grupos: descubre el modelo mental), **cerrado** (asignan a categorías dadas: valida una estructura), **híbrido**.\n- **Búsqueda:** caja visible, tolerancia a errores ortográficos, sugerencias, resultados relevantes y filtros.\n\n## Confusiones y errores frecuentes\n- Rotular con la jerga interna de la organización («Unidad de Gestión Académica» en lugar de «Inscripciones»).\n- Usar card sorting cerrado cuando todavía no se conoce el modelo mental de los usuarios.\n- Creer que la búsqueda sustituye a una buena navegación.\n\n## Lo que el original deja flojo\nLa visión general de la arquitectura de información la añadió el apunte. Practica un card sorting pequeño y su análisis.\n\n## Conexiones\n- Tema 03: reconocer en lugar de recordar. Tema 05: card sorting como técnica del DCU.\n- PLN: los buscadores usan representaciones de texto.\n\n## Autoevaluación rápida\n1. ¿Qué cuatro sistemas componen la arquitectura de información?\n2. ¿Cuándo se usa card sorting abierto?\n3. ¿Qué hace bueno a un rótulo?",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Introducción a la IHC",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Conceptos\nDefine IHC, utilidad, usabilidad y accesibilidad con un ejemplo de cada una.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Reglas de oro\n¿Qué regla de Shneiderman se viola? (a) El botón «Guardar» cambia de lugar en cada pantalla; (b) al pagar no aparece confirmación; (c) borrar un archivo no se puede deshacer; (d) para cada pedido hay que recordar un código de 10 dígitos de la pantalla anterior; (e) un formulario permite escribir letras en el campo de teléfono y solo avisa al final.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Disciplinas\nPara diseñar una app de banca para personas mayores, ¿qué aporta cada disciplina: psicología, diseño gráfico, ergonomía, sociología e informática?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Útil pero no usable\nDa un ejemplo real de un sistema útil pero poco usable y otro usable pero poco útil. ¿Cuál es peor para la organización?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 El factor humano y la psicología cognitiva",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Golfos de Norman\nIdentifica el golfo y propone una mejora: (a) una ducha de hotel con una sola manija sin indicaciones; (b) un formulario que se envía sin mostrar ningún mensaje; (c) un control remoto con 50 botones iguales.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Procesador humano\nEstima el tiempo de reacción simple (ver una luz y pulsar un botón) con los tiempos típicos del modelo. ¿Por qué importa para diseñar alertas?\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Sensación y percepción\nExplica con un ejemplo de interfaz la diferencia entre sensación y percepción, y cómo la expectativa influye en lo que percibimos.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Error humano\nUn operador de una planta pulsa «Apagar todo» en lugar de «Apagar bomba 1», que está al lado y es del mismo color. Analiza el error desde el factor humano y propone tres cambios de diseño.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Memoria, carga cognitiva y heurísticas de usabilidad",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Fragmentación\nMuestra cómo fragmentar para recordar mejor: (a) el número `59177712345`; (b) un código de verificación de 8 caracteres.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Heurísticas\n¿Qué heurística de Nielsen se viola? (a) Un error dice «Error 0x80070057»; (b) no hay forma de cancelar una descarga; (c) en una pantalla «Guardar» es un disquete y en otra una nube; (d) una app bancaria usa «débito» y «crédito» al revés de lo que el usuario entiende; (e) no se sabe si el archivo se está subiendo.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Evaluación heurística\nPlanifica una evaluación heurística del sitio de inscripciones de tu universidad: evaluadores, procedimiento, escala de gravedad y formato del informe.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Carga cognitiva\nRediseña un formulario de 25 campos en una sola página para reducir la carga cognitiva. Da cuatro cambios concretos.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Percepción visual, color y principios de la Gestalt",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Principios de la Gestalt\n¿Qué principio se usa? (a) etiquetas pegadas a su campo en un formulario; (b) todos los enlaces del mismo color; (c) un logo formado por un círculo incompleto que igual se ve como círculo; (d) una ventana modal sobre un fondo oscurecido; (e) íconos que se mueven juntos al arrastrarlos.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Color y accesibilidad\nUn formulario marca los campos con error solo con borde rojo. Explica el problema y propone dos mejoras.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Fases de la percepción\nEn un tablero de monitoreo de servidores, ¿cómo harías que un servidor caído se detecte en la primera fase (sin búsqueda)?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Rediseño\nUna página de inicio tiene 30 enlaces del mismo tamaño y color en una lista. Usando Gestalt y propiedades gráficas, describe un rediseño.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "05 Diseño centrado en el usuario y evaluación",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Persona y escenario\nCrea una persona y un escenario para una app que ayuda a estudiantes a encontrar aulas libres en el campus.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Formativa o sumativa\nClasifica: (a) probar un prototipo en papel con 3 estudiantes; (b) medir la satisfacción de 200 usuarios tras el lanzamiento; (c) evaluación heurística de bocetos; (d) comparar la versión nueva con la antigua en tiempo de tarea.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Cuestionario SUS\nUn participante responde a los 10 ítems del SUS: 4, 2, 4, 1, 5, 2, 4, 2, 4, 1. Calcula su puntaje SUS e interprétalo.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Plan de DCU\nDescribe un ciclo completo de DCU (las cuatro fases, con técnicas concretas) para la app de P1.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "06 Arquitectura de información - rotulación, card sorting y búsqueda",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Rótulos\nMejora estos rótulos del sitio de una universidad: (a) «Gestión de Recursos Bibliográficos»; (b) «Misceláneos»; (c) «Click aquí»; (d) «DTIC».\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Tipo de card sorting\n¿Abierto, cerrado o híbrido? (a) se rediseña desde cero el sitio de un hospital; (b) se quiere comprobar si las 6 categorías nuevas funcionan; (c) se tienen categorías tentativas, pero se permite crear otras.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Analizar resultados\nEn un card sorting abierto con 10 participantes, «Horarios» quedó junto a «Inscripciones» 8 veces y junto a «Aulas» 6 veces; «Becas» quedó junto a «Pagos» 9 veces. ¿Qué estructura propones y qué harías con la ambigüedad de «Horarios»?\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Búsqueda\nEnumera cinco características de un buen sistema de búsqueda para una tienda en línea.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "**Simulación del sistema.** 50 minutos, 100 puntos.\n\n**S1 (15).** Enumera cinco características de «cómo somos las personas» y su consecuencia de diseño. [Ver solución](#solucion-s1)\n\n**S2 (20).** Analiza un formulario de registro: aplica cuatro principios de Gestalt para mejorarlo. [Ver solución](#solucion-s2)\n\n**S3 (20).** Explica la relación entre memoria de corto plazo, carga cognitiva y errores. [Ver solución](#solucion-s3)\n\n**S4 (20).** Describe un proceso de DCU para una app de turnos médicos, incluida la fase de evaluación. [Ver solución](#solucion-s4)\n\n**S5 (25).** Diseña un card sorting para reorganizar el sitio web de una facultad: tipo, participantes, tarjetas de ejemplo y cómo analizarías resultados. [Ver solución](#solucion-s5)",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md",
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md",
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Introducción a la IHC",
+      "contenido": "### Solución P1\n- **IHC:** disciplina que estudia cómo diseñar y evaluar sistemas interactivos para personas.\n- **Utilidad:** el sistema de inscripciones permite inscribirse a materias (hace lo necesario).\n- **Usabilidad:** la inscripción se completa en 3 minutos sin ayuda.\n- **Accesibilidad:** una persona ciega puede inscribirse con un lector de pantalla.\n\n### Solución P2\na) consistencia · b) retroalimentación / diálogos con cierre · c) deshacer fácil · d) reducir la carga de memoria · e) prevención de errores.\n\n### Solución P3\nPsicología: memoria y percepción en la vejez (menos elementos, más tiempo). Diseño gráfico: tamaños, contraste y jerarquía visual. Ergonomía: botones grandes, gestos simples. Sociología: confianza, miedo al fraude, apoyo familiar. Informática: implementación segura y accesible.\n\n### Solución P4\nÚtil pero poco usable: un sistema contable con todas las funciones pero menús confusos (la gente comete errores o lo evita). Usable pero poco útil: una app muy fácil que no permite la operación que el usuario necesita (la abandonan). Ambos fallan; el primero suele costar más en errores y capacitación, el segundo en abandono.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 El factor humano y la psicología cognitiva",
+      "contenido": "### Solución P1\na) **Ejecución** (no sé cómo regular la temperatura) → marcas de frío y calor y dirección de giro.\nb) **Evaluación** (no sé si se envió) → mensaje de confirmación y número de trámite.\nc) **Ejecución** → agrupar por función, diferenciar tamaños y formas, destacar los más usados.\n\n### Solución P2\nPercibir (≈ 100 ms) + decidir (≈ 70 ms) + mover (≈ 70 ms) ≈ **240 ms** (rango típico 100–400 ms). Una alerta que exige respuesta debe dar tiempo suficiente y ser muy visible; si hay que **elegir** entre opciones, el tiempo crece.\n\n### Solución P3\nSensación: el ojo capta un rectángulo azul. Percepción: el cerebro lo interpreta como «botón». Si el usuario espera que «Aceptar» esté a la derecha (por costumbre), puede pulsar «Cancelar» si está en ese lugar: la expectativa guía la percepción.\n\n### Solución P4\nError de **desliz** por proximidad y similitud: el sistema motor ejecutó una acción parecida a la intención. Cambios: separar físicamente o en la pantalla los comandos peligrosos; distinto color y forma (rojo, más grande, con protección); pedir confirmación para «Apagar todo» con resumen de consecuencias.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Memoria, carga cognitiva y heurísticas de usabilidad",
+      "contenido": "### Solución P1\na) `591 777 123 45` o `5 9177 712 345` (grupos de 3–4, como un teléfono). b) `K7Q2-M9X4` (dos bloques de 4).\n\n### Solución P2\na) ayudar a reconocer, diagnosticar y recuperarse de errores · b) control y libertad del usuario · c) consistencia y estándares · d) correspondencia entre el sistema y el mundo real · e) visibilidad del estado del sistema.\n\n### Solución P3\n- **Evaluadores:** 3–5, con conocimiento de usabilidad.\n- **Procedimiento:** sesión individual de 1–2 h recorriendo tareas clave (buscar materia, inscribirse, ver horario) con la lista de heurísticas; luego consolidación conjunta.\n- **Gravedad:** 0 no es problema, 1 cosmético, 2 menor, 3 mayor, 4 catástrofe.\n- **Informe:** tabla con problema, ubicación (captura), heurística violada, gravedad, número de evaluadores que lo encontraron y recomendación.\n\n### Solución P4\nDividir en pasos con indicador de progreso; agrupar campos relacionados (datos personales, dirección, pago); autocompletar y valores por defecto; eliminar los campos no imprescindibles; validar en línea con mensajes claros.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Percepción visual, color y principios de la Gestalt",
+      "contenido": "### Solución P1\na) proximidad · b) semejanza · c) cierre · d) figura-fondo · e) destino común.\n\n### Solución P2\nUna persona con daltonismo rojo-verde puede no distinguir el borde; tampoco sabe **qué** está mal. Mejoras: ícono de advertencia junto al campo y mensaje de texto específico («El correo debe contener @»), además del color.\n\n### Solución P3\nUsar una propiedad que se procesa en paralelo y que solo tenga el servidor caído: color muy distinto (rojo intenso frente a grises), mayor tamaño o un parpadeo moderado. Así «salta» sin recorrer la lista.\n\n### Solución P4\nAgrupar los 30 enlaces en 4–6 categorías (proximidad) con títulos; destacar las 3–4 tareas más frecuentes con botones grandes (tamaño y color); usar un mismo estilo por tipo de enlace (semejanza); dejar espacio en blanco entre grupos en lugar de líneas.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "05 Diseño centrado en el usuario y evaluación",
+      "contenido": "### Solución P1\n**Persona:** Lucía, 20 años, 3.er semestre de Ingeniería, usa el celular todo el día, tiene horas libres entre clases y estudia en grupo; le molesta caminar de edificio en edificio buscando un aula.\n**Escenario:** son las 10:05, su clase se suspendió; abre la app, filtra «aulas libres ahora, cerca del bloque C, para 4 personas», ve dos opciones con mapa y llega en 3 minutos.\n\n### Solución P2\na) formativa · b) sumativa · c) formativa · d) sumativa (comparativa).\n\n### Solución P3\nÍtems impares (respuesta − 1): 3 + 3 + 4 + 3 + 3 = 16. Ítems pares (5 − respuesta): 3 + 4 + 3 + 3 + 4 = 17. Total 33 · 2,5 = **82,5**. Por encima del promedio (≈ 68): usabilidad buena.\n\n### Solución P4\n1. **Contexto:** entrevistas a 8 estudiantes y observación en pasillos; datos de horarios y aulas.\n2. **Requisitos:** encontrar un aula libre en menos de 1 minuto; ver capacidad y ubicación.\n3. **Diseño:** bocetos en papel → prototipo navegable en Figma.\n4. **Evaluación:** prueba de usabilidad con 5 estudiantes (éxito, tiempo, SUS); se corrigen problemas y se repite el ciclo.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "06 Arquitectura de información - rotulación, card sorting y búsqueda",
+      "contenido": "### Solución P1\na) «Biblioteca» · b) eliminar o repartir su contenido en categorías con nombre · c) un texto que diga el destino: «Descargar el plan de estudios» · d) «Soporte informático».\n\n### Solución P2\na) abierto · b) cerrado · c) híbrido.\n\n### Solución P3\nCategorías: «Inscripciones y horarios» (8/10) y «Pagos y becas» (9/10). «Horarios» es ambiguo: ubicarlo en Inscripciones y añadir un **enlace cruzado** desde «Aulas» (polijerarquía), y validarlo con un card sorting cerrado o una prueba de árbol (tree testing).\n\n### Solución P4\nCaja de búsqueda visible en todas las páginas; autocompletado y sugerencias; tolerancia a errores y sinónimos («celular» = «teléfono móvil»); filtros por precio, marca y categoría; resultados ordenados por relevancia con imágenes y un mensaje útil cuando no hay resultados.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "### Solución S1\nEj.: no queremos pensar de más → interfaces simples; cometemos errores → prevención y deshacer; limitaciones → no saturar; modelos mentales propios → seguir convenciones; lo visual → jerarquía visual clara.\n\n### Solución S2\nProximidad (etiqueta junto a campo y grupos de datos separados), semejanza (botones primarios iguales), continuidad (campos en una columna en orden lógico), figura/fondo (botón principal contrastado).\n\n### Solución S3\nLa memoria de corto plazo retiene poca información por poco tiempo; más elementos por procesar aumentan la carga cognitiva y con ella los errores; por eso conviene que el sistema recuerde.\n\n### Solución S4\nContexto de uso (pacientes, recepcionistas), requisitos, prototipos, **evaluación** con usuarios reales en escenarios (pruebas de usabilidad) e iteración.\n\n### Solución S5\nAbierto o mixto con 15–20 estudiantes y docentes; tarjetas: «inscripciones», «horarios», «noticias», «trámites de titulación»; analizar coincidencias de agrupación (matriz de similitud) y nombres propuestos para definir secciones.\n\n**Rúbrica:** concepto 40 %, ejemplo aplicado 40 %, claridad 20 %.",
+      "fuentes": [
+        "Humano/Materias/Interacción Humano Computador/DCU como Proceso.md",
+        "Humano/Materias/Interacción Humano Computador/DISEÑO CENTRADO EN EL USUARIO.md",
+        "Humano/Materias/Interacción Humano Computador/El Factor humano.md",
+        "Humano/Materias/Interacción Humano Computador/Factores humanos la memoria.md",
+        "Humano/Materias/Interacción Humano Computador/GESTALT.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Búsqueda.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema de Rotulacion.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual y el Color.md",
+        "Humano/Materias/Interacción Humano Computador/Sistema visual.md",
+        "Humano/Materias/Interacción Humano Computador/introducción.md"
+      ]
+    }
+  ]
+}

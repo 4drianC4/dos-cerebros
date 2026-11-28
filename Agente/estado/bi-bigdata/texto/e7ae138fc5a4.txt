@@ -1,0 +1,8 @@
+## 1. Data Warehouse 
+el nivel inferior alberga el servidor de base de datos, generalmente un sistema relacional. 
+
+## 2. servidor OLAP 
+el nivel medio consiste en un servidor para operaciones analíticas en línea. 
+
+## 3. Cliente con Herramientas 
+el nivel superior contiene un cliente equipado con herramientas de consulta y generación de informes.

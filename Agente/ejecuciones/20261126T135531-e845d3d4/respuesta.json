@@ -1,0 +1,179 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Modalidades de titulación y propósito de la materia",
+      "contenido": "## Objetivos de Taller de Grado 1\n1. Conocer las **modalidades** de titulación.\n2. Estudiar **metodologías de investigación** en ciencias de la computación.\n3. Lograr un **avance del 30 %** del trabajo de grado (el perfil).\nSe aprueba como cualquier materia, incluso quien se gradúe por excelencia.\n\n## Modalidades\n| Modalidad | Tipo de trabajo | Para quién |\n|---|---|---|\n| **Tesis** | investigación con **aporte nuevo** a la comunidad informática | ciencia |\n| **Proyecto de grado** | investigación **aplicada** que resuelve un problema de un área general | cualquier dominio |\n| **Adscripción** | investigación aplicada **dentro de la UMSS**, según sus requerimientos | la universidad |\n| **Trabajo dirigido** | investigación aplicada para **instituciones sin fines de lucro**, según sus requerimientos | instituciones externas |\nAdscripción y trabajo dirigido parten de **requerimientos** de una institución; tesis y proyecto parten de un problema que propone el estudiante.\n\n➕ **Cómo elegir:** tesis si hay una pregunta de investigación original y tiempo; proyecto si se quiere construir una solución a un problema real; adscripción o trabajo dirigido si una institución ofrece un problema concreto y apoyo.\n\n## Plazos y trámites\n- Registrar el **formulario de perfil** en el sistema académico (sección trámites).\n- El proyecto **debería** completarse en **6 meses**; el plazo máximo para concluirlo es de **4 semestres**.\n- Revisar el **reglamento de titulación** de la carrera (requisitos, tutor, tribunales).\n\n## ¿La informática es ciencia?\nLectura asignada: *«Computer science is a science?»* ➕ El debate (Denning, 2005): la computación estudia **procesos de información**, naturales y artificiales; es ciencia cuando formula hipótesis y las pone a prueba con experimentos reproducibles, y es ingeniería cuando diseña y construye sistemas. En un trabajo de grado conviven ambas: el **producto** (ingeniería) y la **validación** del producto (método científico).\n\n## Herramientas útiles\n- **Citas en APA:** Google Scholar (botón «Citar») y el generador de Scribbr. ➕ Gestores de referencias: **Zotero** (libre) o Mendeley.\n- **ChatGPT y otras IA:** no son 100 % seguras; ➕ pueden inventar referencias; verificar siempre en la fuente original y declarar su uso según las normas de la carrera.\n- Aprovechar los **horarios de consulta** del docente.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Documentos científicos y redacción académica",
+      "contenido": "## Tipos de documentos de investigación\n- **Tesis:** demuestra una **teoría** o hipótesis siguiendo un método y rigor científico.\n- **Tesina:** trabajo más breve, centrado en **recopilar y organizar** información (la clase lo resume como «únicamente recopila datos»; ➕ en muchas universidades es una investigación de menor alcance que la tesis).\n- **Artículo científico (paper):** texto que una **comunidad científica evalúa** (revisión por pares) antes de publicarlo; debe dar **suficiente información para comprobar su validez** (que otros puedan repetirlo).\nLa comunidad científica valida la **veracidad** siguiendo el **método científico**: observar, formular hipótesis, experimentar, repetir.\n\n## Estructura de un artículo\n1. **Título** corto y conciso; datos del investigador.\n2. **Resumen** (*abstract*): problema, método, resultados y conclusión en 150–250 palabras ➕.\n3. **Introducción:** ¿por qué hice este trabajo? (contexto, problema, objetivo).\n4. **Material y métodos:** ¿cómo se hizo el estudio? (con detalle suficiente para repetirlo).\n5. **Resultados:** qué se obtuvo (tablas y figuras, sin interpretar).\n6. ➕ **Discusión:** qué significan los resultados, comparación con otros trabajos, limitaciones.\n7. **Conclusiones** y trabajos futuros.\n8. **Bibliografía.**\n➕ Es el formato **IMRyD** (Introducción, Métodos, Resultados y Discusión). La lista de clase no incluye la **discusión**, que muchas revistas exigen.\n\n## Sugerencias de redacción\n- Mensaje **claro**: ordenar ideas antes de escribir con **organizadores gráficos** (mapas conceptuales, mentales).\n- **Modo impersonal** («se desarrolló», no «yo desarrollé»).\n- **Redacción técnica** clara y entendible; **sin lenguaje coloquial**.\n\n**Evitar:**\n| Problema | Ejemplo ➕ | Mejor |\n|---|---|---|\n| Conceptos sin definir | «el sistema usa RAG» sin explicarlo | definir en la primera aparición |\n| Ideas contradictorias | «es rápido» y luego «tarda 10 s» | revisar coherencia |\n| Juicios de valor | «un sistema excelente» | «redujo el tiempo en 40 %» |\n| Clichés | «hoy en día, en la era de la tecnología…» | ir al punto |\n| Redundancias | «subir arriba», «volver a repetir» | «subir», «repetir» |\n| Construcciones torpes | oraciones de cinco líneas | dividir |\n| **Barbarismos** (palabras de otro idioma innecesarias) | «el *performance*» | «el rendimiento» |\n| Exceso de signos | «¡¡muy importante!!» | puntuación justa |\n\n## ➕ Citar y referenciar en APA 7\n- Cita parafraseada: (Karpicke y Blunt, 2011). Textual corta: «…» (Karpicke y Blunt, 2011, p. 772).\n- Referencia de artículo: Apellido, I., y Apellido, I. (Año). Título del artículo. *Revista, volumen*(número), páginas. https://doi.org/...",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Problema, árbol de problemas y objetivos",
+      "contenido": "## Expresar un problema\nUn problema se describe con su **problema central**, sus **causas** y sus **efectos**. Ejemplo de clase:\n- **Problema central:** calles inundadas. (Pregunta guía: ¿por qué existen calles inundadas?)\n- **Causa:** desagües tapados.\n- **Efecto:** accidentes de tráfico.\n\n## Árbol de problemas\nOrganizador gráfico que ayuda a **precisar la idea principal** del trabajo.\n1. **Lluvia de ideas** para identificar problemas y elegir el **problema central**.\n2. Construir el árbol:\n   - **Tronco:** problema central.\n   - **Raíces:** causas (directas e indirectas, de abajo hacia arriba).\n   - **Ramas:** efectos (consecuencias).\n> [!note] Los árboles de la pizarra están en tres fotos de la clase sin transcribir.\n\n➕ **Ejemplo completo:**\n```\nEfectos:   accidentes de tráfico   ·   daño a viviendas   ·   enfermedades\n                         \\              |               /\nProblema:          CALLES INUNDADAS EN ÉPOCA DE LLUVIA\n                         /              |               \\\nCausas:   desagües tapados   ·   red de drenaje insuficiente   ·   basura en la vía\n              |                                               |\n     falta de mantenimiento                          poca recolección de residuos\n```\n\n## ➕ Del árbol de problemas al árbol de objetivos\nSe reescribe cada caja en **positivo**:\n| Árbol de problemas | Árbol de objetivos |\n|---|---|\n| Problema central | **Objetivo general** |\n| Causas | **Medios → objetivos específicos** |\n| Efectos | **Fines** (impacto esperado) |\nEjemplo: «calles inundadas» → objetivo general «reducir las inundaciones de calles»; causa «desagües tapados» → objetivo específico «implementar un plan de mantenimiento de desagües».\n\n## ➕ Redactar objetivos\n- Empiezan con un **verbo en infinitivo** medible: analizar, diseñar, desarrollar, implementar, evaluar, comparar.\n- Evitar verbos vagos: conocer, entender, saber, mejorar (sin medida).\n- **Objetivo general:** uno; responde al problema central y al producto.\n- **Objetivos específicos:** de 3 a 5; cada uno ataca una causa y se refleja en un capítulo y en una prueba.\nEjemplo (sistema de alerta de inundaciones):\n- General: *Desarrollar un sistema de alerta temprana de inundaciones urbanas basado en sensores de nivel de agua.*\n- Específicos: *Analizar los puntos críticos de inundación de la zona; Diseñar la red de sensores y su comunicación; Implementar el módulo de alertas; Evaluar la precisión de las alertas con datos de una temporada de lluvias.*\n\n## Tarea de clase\nAnalizar un problema del **proyecto Manhattan** o elegir entre **ciudades digitales** y **drones en la guerra**, con: descripción del problema (que **debe incluir el árbol**), definición del problema, árbol de problemas y **3 a 5 objetivos**. Se pueden usar datos como ejemplos.\n\n➕ **Descripción frente a planteamiento:** la **descripción** cuenta la situación con datos y contexto; el **planteamiento (definición)** la resume en una frase o pregunta precisa: «¿Cómo reducir las inundaciones de calles en la zona X durante la época de lluvia?».",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Índice tentativo y marco teórico",
+      "contenido": "## Índice tentativo\nLista de títulos, subtítulos y sub-subtítulos del documento del trabajo de grado. Para construirlo se revisan:\n1. Los **objetivos específicos** (cada uno suele dar un capítulo o sección).\n2. La **metodología** del trabajo (diseño metodológico).\n\n**Partes preliminares:** carátula, dedicatoria, agradecimientos, ficha resumen, índice general (➕ e índices de figuras y tablas).\n\n## Estructura «libro azul» de la carrera\n1. **Introducción:** descripción del problema, planteamiento del problema, objetivos (general y específicos), (➕ justificación, alcances y límites) … guía de lectura.\n2. **Metodología y herramientas de desarrollo** (según el proyecto).\n3. (Según el proyecto: por ejemplo, marco teórico o análisis.)\n4. **Descripción de la aplicación**, con títulos y subtítulos (la tarea de clase: elegir los títulos y describir qué se hará en cada uno).\n5. (Según el proyecto: por ejemplo, implementación.)\n6. **Pruebas, experimentación o validación:** demuestra que el **producto esperado funciona**.\n7. **Conclusiones y recomendaciones** (sin subtítulos).\n8. **Bibliografía.**\nAnexos o apéndices: manuales de usuario, información complementaria.\n\n➕ **Ejemplo para un proyecto de software:**\n1. Introducción · 2. Marco teórico · 3. Metodología (por ejemplo, Scrum o RUP) y herramientas · 4. Análisis y diseño (requisitos, casos de uso, arquitectura, base de datos) · 5. Implementación · 6. Pruebas y validación (funcionales, usabilidad, rendimiento) · 7. Conclusiones y recomendaciones · 8. Bibliografía · Anexos.\nCada objetivo específico debe poder **señalarse** en un capítulo (lo que se hizo) y en el capítulo 6 (cómo se comprobó).\n\n## Marco teórico\nRecomendaciones recibidas:\n- Simplificar el **título** del capítulo o del trabajo (en el caso observado, dejar solo lo esencial: «inteligencia artificial / IA»).\n- Empezar **siempre con una introducción** y tener **texto intermedio** entre un título y el siguiente subtítulo (nunca dos títulos seguidos).\n- **Explicar los temas importantes**, no listar definiciones sueltas.\n\n➕ **Qué debe tener un marco teórico:**\n- Solo los conceptos que el trabajo **usa** (cada concepto se conecta con el problema o la solución).\n- **Fuentes confiables** citadas (artículos, libros; no solo blogs).\n- **Antecedentes**: trabajos similares y en qué se diferencia el propio.\n- Orden de lo general a lo particular.\n\n## Relación con el resto del curso\nEl índice materializa la **matriz de trazabilidad** que se trabaja en [[Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad|Taller de Grado 2]]: problema → objetivos → desarrollo → validación → conclusiones.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Modalidades de titulación y propósito de la materia",
+      "contenido": "## Ideas clave\n- Taller de Grado 1 prepara el **perfil** del trabajo de titulación: problema, objetivos, alcance, índice tentativo y marco teórico.\n- Modalidades: **tesis** (aporte nuevo, investigación científica), **proyecto de grado** (investigación aplicada que resuelve un problema), **adscripción** (aplicada dentro de la universidad, según sus requerimientos) y **trabajo dirigido** (aplicada para una institución sin fines de lucro).\n- Tesis y proyecto parten de un problema propuesto por el estudiante; adscripción y trabajo dirigido, de los requerimientos de una institución.\n- Trámite: registrar el formulario de perfil; el trabajo debería concluir en unos 6 meses, con un plazo máximo de 4 semestres. El **reglamento de titulación** manda sobre cualquier apunte.\n\n## Confusiones y errores frecuentes\n- Elegir tesis sin una pregunta de investigación original: si el objetivo es construir un sistema, suele ser proyecto de grado.\n- Confundir trabajo dirigido (institución externa sin fines de lucro) con adscripción (dentro de la universidad).\n- Tomar los plazos del apunte como definitivos sin revisar el reglamento vigente.\n\n## Lo que el original deja flojo\nLa discusión «¿la informática es ciencia?» queda abierta en la clase; sirve para justificar qué modalidad corresponde a cada tipo de aporte.\n\n## Conexiones\n- Tema 03: el problema y los objetivos definen la modalidad.\n- Taller de Grado 2, tema 01: continuación del proceso.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre tesis y proyecto de grado?\n2. ¿De dónde parte un trabajo dirigido?\n3. ¿Dónde se consultan los plazos oficiales?",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Documentos científicos y redacción académica",
+      "contenido": "## Ideas clave\n- Tipos de documentos: artículo científico, tesis, monografía, informe técnico, ponencia, póster, reseña. Difieren en extensión, revisión por pares y público.\n- Estructura **IMRyD** del artículo: introducción, métodos, resultados y discusión, más título, resumen, palabras clave, conclusiones y referencias.\n- Redacción: frases claras y breves, tercera persona o impersonal, términos precisos y constantes, cada afirmación respaldada con datos o citas.\n- **APA 7:** citas en el texto (Autor, año) o Autor (año), y lista de referencias con autor, año, título, fuente y DOI o URL.\n\n## Confusiones y errores frecuentes\n- Copiar texto sin comillas aunque se cite la fuente (sigue siendo plagio si no se marca la cita textual).\n- Mezclar resultados (lo que se obtuvo) con discusión (qué significa).\n- Escribir un resumen que no menciona los resultados.\n\n## Lo que el original deja flojo\nAPA 7 lo añadió el apunte. Este mismo póster científico de la bóveda es un documento académico: aplica estas reglas a él.\n\n## Conexiones\n- Tema 04: marco teórico con citas. Taller de Grado 2: documentación del trabajo.\n\n## Autoevaluación rápida\n1. ¿Qué significa IMRyD?\n2. ¿Qué diferencia hay entre resultados y discusión?\n3. ¿Cómo se cita en APA 7 una obra de dos autores en el texto?",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Problema, árbol de problemas y objetivos",
+      "contenido": "## Ideas clave\n- Un **problema** bien expresado describe una situación negativa real, concreta y verificable, no la falta de una solución («no hay un sistema» no es un problema).\n- **Árbol de problemas:** el problema central en el tronco, las **causas** en las raíces y los **efectos** en las ramas.\n- **Árbol de objetivos:** se convierte cada elemento a positivo: el problema central → **objetivo general**; las causas → **objetivos específicos** (medios); los efectos → fines o impactos.\n- Objetivos: verbo en **infinitivo**, medibles, alcanzables y coherentes con el problema. El general dice qué se logrará; los específicos, los pasos o componentes necesarios.\n\n## Confusiones y errores frecuentes\n- Plantear el problema como ausencia de la solución.\n- Poner como objetivos específicos actividades triviales («instalar el servidor») o etapas genéricas («analizar, diseñar, implementar») sin relación con las causas.\n- Usar verbos no verificables («conocer», «entender», «saber»).\n\n## Lo que el original deja flojo\nEl paso del árbol de problemas al de objetivos y la redacción de objetivos los añadió el apunte. La tarea de clase pide construir tu propio árbol.\n\n## Conexiones\n- Tema 04: el índice se organiza a partir de los objetivos.\n- Taller de Grado 2, tema 02: la matriz de trazabilidad parte de estas causas y objetivos.\n\n## Autoevaluación rápida\n1. ¿Por qué «no existe un sistema» no es un buen problema?\n2. ¿En qué se convierten las causas en el árbol de objetivos?\n3. Da tres verbos adecuados para objetivos específicos.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Índice tentativo y marco teórico",
+      "contenido": "## Ideas clave\n- El **índice tentativo** muestra la estructura del documento final; en la carrera se usa la estructura del «libro azul»: introducción, metodología y herramientas, capítulos según el proyecto (análisis, descripción de la aplicación, implementación), pruebas y validación, conclusiones y recomendaciones, bibliografía y anexos.\n- Cada **objetivo específico** debe poder señalarse en un capítulo (lo que se hizo) y en el capítulo de pruebas (cómo se comprobó).\n- El **marco teórico** reúne los conceptos, teorías, tecnologías y antecedentes que sostienen el trabajo, con **citas** de fuentes confiables. No es un glosario ni un copiado de definiciones.\n\n## Confusiones y errores frecuentes\n- Llenar el marco teórico con conceptos que no se usan en el trabajo.\n- Copiar definiciones de sitios sin autoría verificable.\n- Escribir conclusiones que no corresponden a los objetivos.\n\n## Lo que el original deja flojo\nLa estructura del «libro azul» se recuperó de la clase; el ejemplo para un proyecto de software lo añadió el apunte. Confírmala con el reglamento y el tutor.\n\n## Conexiones\n- Tema 03: los objetivos ordenan el índice. Tema 02: citas en APA 7.\n- Taller de Grado 2, tema 02: matriz de trazabilidad.\n\n## Autoevaluación rápida\n1. ¿Qué capítulo demuestra que el producto funciona?\n2. ¿Qué debe contener el marco teórico?\n3. ¿Por qué cada objetivo debe aparecer en dos capítulos?",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Modalidades de titulación y propósito de la materia",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Modalidades\nDescribe las cuatro modalidades y de dónde parte cada una.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Elegir modalidad\n¿Qué modalidad corresponde? (a) proponer un algoritmo nuevo de compresión y demostrar que mejora a los existentes; (b) desarrollar un sistema de inventarios para una ferretería; (c) un sistema de seguimiento de egresados que pidió la facultad; (d) una aplicación para una fundación que atiende a niños.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● Tu caso\nDescribe tu idea de trabajo de titulación (o una hipotética) y justifica qué modalidad le corresponde, con sus ventajas y riesgos.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● ¿Es ciencia?\nDa un argumento a favor y uno en contra de considerar la informática una ciencia, y qué implica para elegir tesis o proyecto.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Documentos científicos y redacción académica",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Estructura\n¿En qué sección de un artículo IMRyD va cada frase? (a) «Se encuestó a 120 estudiantes con un cuestionario de 15 ítems»; (b) «El 68 % prefirió la versión B»; (c) «Esto sugiere que la retroalimentación inmediata mejora la retención»; (d) «La deserción universitaria es un problema creciente».\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Mejorar la redacción\nReescribe con estilo académico: «Nosotros pensamos que el sistema es súper bueno porque a la gente le gustó bastante y anda rápido».\n[Ver solución](#solucion-p2)\n\n### P3 · ●● APA 7\nEscribe la cita en el texto y la referencia de: libro *Sistemas operativos modernos*, de Andrew S. Tanenbaum y Herbert Bos, 4.ª edición, Pearson, 2015.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Resumen\nEscribe un resumen de 80–100 palabras para un proyecto que desarrolla un sistema web de reservas de laboratorios, con objetivo, método, resultado y conclusión (puedes inventar cifras marcándolas como hipotéticas).\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Problema, árbol de problemas y objetivos",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Expresar el problema\nMejora estos enunciados: (a) «No hay un sistema de control de asistencia»; (b) «La empresa necesita una app»; (c) «Falta tecnología en la biblioteca».\n[Ver solución](#solucion-p1)\n\n### P2 · ●●● Árbol de problemas\nConstruye un árbol de problemas (un problema central, tres causas, tres efectos) para: «Los pacientes de un centro de salud esperan demasiado para ser atendidos».\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Árbol de objetivos\nConvierte el árbol de P2 en un árbol de objetivos y escribe el objetivo general y tres específicos.\n[Ver solución](#solucion-p3)\n\n### P4 · ●● Verbos\nCorrige: (a) «Conocer las necesidades de los usuarios»; (b) «Hacer un sistema bueno»; (c) «Analizar, diseñar e implementar el sistema»; (d) «Que los usuarios estén contentos».\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Índice tentativo y marco teórico",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Índice\nEscribe el índice tentativo (con subtítulos del capítulo de análisis y diseño) para el sistema de citas del centro de salud del tema 03.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Marco teórico\nLista seis temas que debería tener el marco teórico de ese proyecto y una fuente confiable de qué tipo usarías para cada uno.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Objetivos en el índice\nPara cada objetivo específico del tema 03, indica en qué capítulo se desarrolla y en qué parte del capítulo de pruebas se valida.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Revisar un marco teórico\nUn marco teórico empieza con «Según Wikipedia, una computadora es…» y sigue con 20 definiciones sueltas. Señala tres problemas y cómo corregirlos.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "**Simulación del sistema, no predicción de evaluación docente.** 45 minutos, 100 puntos.\n\n**S1 (15).** Explica qué avance se espera al aprobar la materia y cuáles son los plazos para concluir el trabajo de grado. [Ver solución](#solucion-s1)\n\n**S2 (20).** Menciona seis errores de redacción a evitar en un texto científico. [Ver solución](#solucion-s2)\n\n**S3 (35).** Tema: «drones en la guerra». Redacta una descripción breve del problema, un árbol (problema, 3 causas, 2 efectos) y de 3 a 5 objetivos. [Ver solución](#solucion-s3)\n\n**S4 (30).** Propón un índice tentativo de 8 capítulos para un proyecto de software y justifica el capítulo 6. [Ver solución](#solucion-s4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Modalidades de titulación y propósito de la materia",
+      "contenido": "### Solución P1\n- **Tesis:** investigación con aporte nuevo; parte de una pregunta del estudiante.\n- **Proyecto de grado:** investigación aplicada a un problema; parte de una propuesta del estudiante.\n- **Adscripción:** investigación aplicada dentro de la universidad; parte de sus requerimientos.\n- **Trabajo dirigido:** investigación aplicada para una institución sin fines de lucro; parte de sus requerimientos.\n\n### Solución P2\na) tesis · b) proyecto de grado · c) adscripción · d) trabajo dirigido.\n\n### Solución P3\nRespuesta personal. Criterio: si hay **pregunta original** y método para demostrar el aporte → tesis; si se **construye** una solución a un problema real → proyecto; si una **institución** pone el problema → adscripción o trabajo dirigido. Riesgos típicos: alcance demasiado grande (proyecto), falta de datos (tesis), cambios de requerimientos (trabajo dirigido).\n\n### Solución P4\nA favor: tiene objeto de estudio (la computación), teorías formales y método experimental (por ejemplo, medir algoritmos). En contra: buena parte de la práctica es ingeniería (diseñar y construir artefactos). Implicación: una tesis debe producir conocimiento verificable; un proyecto, un artefacto validado.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Documentos científicos y redacción académica",
+      "contenido": "### Solución P1\na) métodos · b) resultados · c) discusión · d) introducción.\n\n### Solución P2\n«El sistema obtuvo una satisfacción media de 4,3 sobre 5 en una encuesta a 30 usuarios, y el tiempo de respuesta promedio fue de 1,2 s.» (Se reemplaza la opinión por datos medidos y se elimina la primera persona y los coloquialismos.)\n\n### Solución P3\nEn el texto: (Tanenbaum y Bos, 2015) o Tanenbaum y Bos (2015).\nReferencia: Tanenbaum, A. S., y Bos, H. (2015). *Sistemas operativos modernos* (4.ª ed.). Pearson.\n\n### Solución P4\nEjemplo (cifras hipotéticas): «Los laboratorios de la carrera se reservaban mediante planillas en papel, lo que generaba conflictos de horario. Este proyecto desarrolló un sistema web de reservas con Scrum, en cuatro iteraciones, usando Django y PostgreSQL. Se evaluó con 25 docentes durante un mes: los conflictos de reserva bajaron de 12 a 1 y la satisfacción media fue de 4,4 sobre 5. Se concluye que el sistema reduce los conflictos y es aceptado por los usuarios; se recomienda integrarlo con el sistema académico.»",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Problema, árbol de problemas y objetivos",
+      "contenido": "### Solución P1\na) «El registro manual de asistencia en planillas provoca errores en el cálculo de horas trabajadas y demora de dos días en la elaboración de planillas de sueldo.»\nb) «Los pedidos de los clientes se reciben por teléfono y se pierden u olvidan el 15 % de las veces» (cifra a verificar con datos).\nc) «La búsqueda de libros se hace en un fichero desactualizado: los usuarios tardan en promedio 20 minutos en ubicar un ejemplar.»\n\n### Solución P2\n- **Problema central:** largos tiempos de espera para la atención de pacientes.\n- **Causas:** asignación de fichas presencial desde la madrugada; historias clínicas en papel difíciles de ubicar; falta de información sobre la disponibilidad de médicos.\n- **Efectos:** pacientes que abandonan sin ser atendidos; congestión en sala de espera; insatisfacción y quejas.\n\n### Solución P3\n- **Objetivo general:** reducir los tiempos de espera para la atención de pacientes del centro de salud mediante un sistema de gestión de citas.\n- **Específicos:** implementar la reserva de fichas en línea y por teléfono; digitalizar el acceso a las historias clínicas; publicar la disponibilidad de médicos en tiempo real.\n- **Fines:** menos abandonos, menos congestión, mayor satisfacción.\n\n### Solución P4\na) «Identificar los requisitos de los usuarios mediante entrevistas y observación.»\nb) «Desarrollar un sistema de [función] que cumpla los requisitos funcionales identificados.»\nc) Reemplazar por objetivos ligados a causas: «Implementar el módulo de…», «Validar el sistema con…».\nd) «Evaluar la satisfacción de los usuarios con el cuestionario SUS» (y fijar una meta).",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Índice tentativo y marco teórico",
+      "contenido": "### Solución P1\n1. Introducción (problema, objetivos, justificación, alcances y límites) · 2. Marco teórico · 3. Metodología (Scrum) y herramientas · 4. Análisis y diseño: 4.1 Requisitos funcionales y no funcionales; 4.2 Casos de uso o historias de usuario; 4.3 Arquitectura; 4.4 Modelo de datos; 4.5 Diseño de interfaces · 5. Implementación (por módulos: citas, historias clínicas, disponibilidad) · 6. Pruebas y validación · 7. Conclusiones y recomendaciones · Bibliografía · Anexos (manual de usuario).\n\n### Solución P2\nGestión de citas médicas en centros de salud (artículos de revistas de salud pública); sistemas de información en salud (libros o normas del ministerio); historia clínica electrónica y estándares (normas HL7, documentos oficiales); metodología Scrum (Scrum Guide oficial); arquitectura web y tecnologías elegidas (documentación oficial); evaluación de usabilidad (ISO 9241-11, artículos de Nielsen).\n\n### Solución P3\n| Objetivo específico | Desarrollo | Validación |\n|---|---|---|\n| Reserva de fichas en línea | cap. 5, módulo de citas | 6.1 pruebas funcionales; 6.3 tiempo de espera antes/después |\n| Historias clínicas digitales | cap. 5, módulo de historias | 6.1 pruebas; 6.2 tiempo de búsqueda |\n| Disponibilidad en tiempo real | cap. 5, módulo de disponibilidad | 6.1 pruebas; 6.4 encuesta a pacientes |\n\n### Solución P4\nFuente no académica (Wikipedia) → usar libros, artículos o documentación oficial. Definiciones sueltas sin relación con el problema → organizar por temas del trabajo y explicar por qué cada concepto importa. Conceptos demasiado generales («computadora») → enfocarse en lo específico (gestión de citas, tecnologías usadas, antecedentes de sistemas similares).",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "### Solución S1\nAvance del 30 % del trabajo de grado; idealmente 6 meses, con plazo máximo de 4 semestres.\n\n### Solución S2\nConceptos no definidos, ideas contradictorias, juicios de valor, clichés, redundancias, construcciones torpes, barbarismos, lenguaje coloquial, exceso de signos.\n\n### Solución S3\nRespuesta modelo. Problema: uso de drones armados con escaso control sobre daños colaterales. Causas: autonomía creciente, regulación insuficiente, bajo costo. Efectos: víctimas civiles, escalada de conflictos. Objetivos: analizar el marco regulatorio; identificar casos documentados; comparar niveles de autonomía; proponer criterios de control.\n\n### Solución S4\n1 Introducción, 2 Marco teórico, 3 Metodología y herramientas, 4 Análisis y diseño, 5 Implementación, 6 Pruebas y validación, 7 Conclusiones y recomendaciones, 8 Bibliografía. El capítulo 6 demuestra que el producto prometido en el objetivo general funciona.\n\n**Rúbrica:** contenido fiel a la clase 50 %, coherencia 30 %, redacción 20 %.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 1/Análisis de problemas.md",
+        "Humano/Materias/Taller de Grado 1/Artículos científicos.md",
+        "Humano/Materias/Taller de Grado 1/INDICE TENTATIVO.md",
+        "Humano/Materias/Taller de Grado 1/Informática.md",
+        "Humano/Materias/Taller de Grado 1/Introducción.md",
+        "Humano/Materias/Taller de Grado 1/Investigación.md",
+        "Humano/Materias/Taller de Grado 1/Tips.md",
+        "Humano/Materias/Taller de Grado 1/observaciones marco teorico.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+tipo1 funcion(PF1 PF2){
+....
+....
+....
+} ^mWaX6Wi9
+
+.... = funcion(PA1, PA2) ^lpOmxvlw
+
+como se relacionan? ^rtjD1MvG
+
+la diferencia que existe entre ambos que una llama a una variable global y otra la resive como
+parametro, pero todos pueden tener acceso a la variable global, mientras el otro es mas robusto
+para las soluciones
+ ^ehrGzn3q

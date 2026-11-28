@@ -1,0 +1,420 @@
+{
+  "id": "20261126T133727-5525ad41",
+  "materia": "automatas",
+  "fecha_utc": "2026-11-26T13:37:27.347784+00:00",
+  "primaria": "Humano/Materias/Automatas/3..md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "88a5d9b640c1",
+      "ruta": "Humano/Materias/Automatas/3..md",
+      "sha256": "53e28d6252b5f373c2a62e4088959c9f5238de7d5a4056aafcdf9ece989a17ef",
+      "bytes": 287,
+      "estado": "texto_markdown",
+      "caracteres": 287,
+      "extraccion": "Agente/estado/automatas/texto/88a5d9b640c1.txt"
+    },
+    {
+      "id": "1d1849a0ea2a",
+      "ruta": "Humano/Materias/Automatas/Gramáticas libres de contexto.md",
+      "sha256": "132317a2cffffda8164b4c7f95b19eeefd54c57da9890cb4bde0dedfb3d7e359",
+      "bytes": 3160,
+      "estado": "texto_markdown",
+      "caracteres": 3108,
+      "extraccion": "Agente/estado/automatas/texto/1d1849a0ea2a.txt"
+    },
+    {
+      "id": "88d8e79588a1",
+      "ruta": "Humano/Materias/Automatas/Drawing 2025-11-18 09.59.36.excalidraw.md",
+      "sha256": "bfc3baad1a8cade9134eaf2801c48c926ac482b733f7e14bb1060cc9c3499359",
+      "bytes": 469447,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 434,
+      "extraccion": "Agente/estado/automatas/texto/88d8e79588a1.txt"
+    },
+    {
+      "id": "a0f18060b3e8",
+      "ruta": "Humano/Materias/Automatas/MAINt.pdf",
+      "sha256": "369ceaab9ed1bbf8ac22f737464d508871a7e2a00547b2d036ca8b6f87d71813",
+      "bytes": 924300,
+      "estado": "texto_pdf_sin_revision_visual",
+      "caracteres": 448640,
+      "extraccion": "Agente/estado/automatas/texto/a0f18060b3e8.txt"
+    },
+    {
+      "id": "ccde20d13131",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasEjemplo1.excalidraw.md",
+      "sha256": "ef4f56f6e97fc3506f740624ba420ceaf1e2bfe83fb6927f6b6667c533a8cb82",
+      "bytes": 90130,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 60,
+      "extraccion": "Agente/estado/automatas/texto/ccde20d13131.txt"
+    },
+    {
+      "id": "8e43ed7c139b",
+      "ruta": "Humano/Materias/Automatas/Notebook/AutomatasPractica2.excalidraw.md",
+      "sha256": "a9275802b58330b1af4d428d85870ce785dc215d5aef368eddfafcfcae88cdfd",
+      "bytes": 199173,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 271,
+      "extraccion": "Agente/estado/automatas/texto/8e43ed7c139b.txt"
+    },
+    {
+      "id": "77a8a8f751fc",
+      "ruta": "Humano/Materias/Automatas/Notebook/SintaxisConcretayAbscracta.excalidraw.md",
+      "sha256": "ebf3c22eaeb43ea0219fc32c119fa9e4085922abcac83e4a89175786a9c9a8b4",
+      "bytes": 82645,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/77a8a8f751fc.txt"
+    },
+    {
+      "id": "eae9722f7ab1",
+      "ruta": "Humano/Materias/Automatas/Notebook/automatasPractica1.excalidraw.md",
+      "sha256": "9686a4b02dd7fd912b33b49df98cd6f1c625a135affa8e57c9f306f921436dfe",
+      "bytes": 397435,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 65,
+      "extraccion": "Agente/estado/automatas/texto/eae9722f7ab1.txt"
+    },
+    {
+      "id": "982aa09cb525",
+      "ruta": "Humano/Materias/Automatas/Notebook/dearbolacadconcreta.excalidraw.md",
+      "sha256": "a43651587a16279ea1848e23b75551107b4364e64cb88326bd6607f89299f759",
+      "bytes": 107885,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/982aa09cb525.txt"
+    },
+    {
+      "id": "24a563f93666",
+      "ruta": "Humano/Materias/Automatas/primer parcial revisión/Drawing 2025-10-20 00.46.31.excalidraw.md",
+      "sha256": "81809f1a8dbd69754df30d398819a1b61359ed80a19d792921e3549df4230247",
+      "bytes": 11562,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 1211,
+      "extraccion": "Agente/estado/automatas/texto/24a563f93666.txt"
+    },
+    {
+      "id": "445984d6c70f",
+      "ruta": "Humano/Materias/Automatas/segundo parcial/Drawing 2025-11-10 10.29.56.excalidraw.md",
+      "sha256": "d718f1da8eda3f012a01674ad474b4b0aaf32638d671b23a3883bb7d55c32191",
+      "bytes": 248237,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 2,
+      "extraccion": "Agente/estado/automatas/texto/445984d6c70f.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 01 Haskell para el curso.md",
+      "sha256": "8a51b8acde0c4d7d4dd9874d638c5333e485039696c4698a922a2b41da029b74",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 02 Secuencias, alfabetos y lenguajes.md",
+      "sha256": "3d7dbe8ed843aaa203262e96a8b96f3222b320e1ab65ce06e0eae404498cf778",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 03 Gramáticas libres de contexto y derivaciones.md",
+      "sha256": "dc4170e146943777d997eef2058d17c79ec60d44bab0f17fbdca6ff5bcecfb6d",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 04 Árboles de análisis, ambigüedad y sintaxis abstracta.md",
+      "sha256": "a2945be4a3d26010eb3d1db3852787b864b96b2cf56162e1caac8341779e2601",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 05 Transformaciones de gramáticas.md",
+      "sha256": "12a1e5ef13fc8b05c0243674d71085b3c6962ea11d6d98894aceb9f85087310a",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 06 EBNF y diseño de gramáticas.md",
+      "sha256": "1485f5265eef37c5b629a7102aa69708f923444b36f6788a17e80620217448cb",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 07 Combinadores de análisis sintáctico.md",
+      "sha256": "4029453744b0aac927abeb53bcdf7d18b60fb58ab0d4b991b465e50b61b47d81",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 08 Repetición, separadores y expresiones con prioridades.md",
+      "sha256": "33a3f22c15fcb3883f5c5ad407ed200dc91e4159d27af03100f190b17b7765e9",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares.md",
+      "sha256": "96bcbbe902b1c21c956104f68c84a56dc0f248a5fbe17dc9c78697af1b8ff1cc",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 10 Lemas de bombeo.md",
+      "sha256": "58a0eeed56f614f2bbb0c94e843159306c7c6b9c755f25001fe71fa486c6b58c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 11 Composicionalidad - folds, álgebras y semántica.md",
+      "sha256": "1d925ac34ed02d894c3bd50f1bab2261c5957fe177da3c0e3ef42c67f003e830",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/automatas/Apuntes/Autómatas - 12 Gramáticas de atributos, programas circulares y un compilador pequeño.md",
+      "sha256": "ba729c372f8ee14d438db9e9b1d979997c9875940a9ad3b4b784005d9cd56811",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 01 Haskell para el curso - Observaciones.md",
+      "sha256": "674025c1e35270e441db663e8d25e4bfc2f160f17ebb757705356e609c0326fe",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 02 Secuencias, alfabetos y lenguajes - Observaciones.md",
+      "sha256": "d49e78cf148dde6fcd02cd415e0e0e8dcffc98fef8ba261aeccb6b83cad64d3d",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 03 Gramáticas libres de contexto y derivaciones - Observaciones.md",
+      "sha256": "f8dbc85b4c8d23c0335a9ff2f948f65d476c3b745f9a9a2d2da70f062f3f7527",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 04 Árboles de análisis, ambigüedad y sintaxis abstracta - Observaciones.md",
+      "sha256": "5644f22c92e61f855a8381c26142e8df2ac8de46c429d2fac221961278349fc8",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 05 Transformaciones de gramáticas - Observaciones.md",
+      "sha256": "152b34e99351db3b3d1addb7325e9b5de27a5b97defbfd0cd4086384a298d20c",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 06 EBNF y diseño de gramáticas - Observaciones.md",
+      "sha256": "cd1534609589efe50ee1c09264afd1379d378c4124f8295f7a67a5cf303f313f",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 07 Combinadores de análisis sintáctico - Observaciones.md",
+      "sha256": "f9800d0fd0c7a747f21649a7b192fe32a43255b40ed92e1a32cbbe7574c623a8",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 08 Repetición, separadores y expresiones con prioridades - Observaciones.md",
+      "sha256": "a0ee15bcf2993b7683fd59396a9a9726d7f5a5a9f2ea19a7f0eabe4b23c31bcd",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares - Observaciones.md",
+      "sha256": "614caf04657226f92084cb1e366925a091e7057b289050c0127781cf4520d0f7",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 10 Lemas de bombeo - Observaciones.md",
+      "sha256": "f5bda9be8489b06b55d1f5aad425b1c652b02608b9b72305031fb63d9479081b",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 11 Composicionalidad - folds, álgebras y semántica - Observaciones.md",
+      "sha256": "9cffe74fd63d12f19d478bffa955e8208392bc106b920da5a86ac29fe03ebc12",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/automatas/Observaciones/Autómatas - 12 Gramáticas de atributos, programas circulares y un compilador pequeño - Observaciones.md",
+      "sha256": "bd6489d18d59d5490cce99ec3a049d367e9b91b742f9dcce03f105cb068f15ba",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 01 Haskell para el curso - Práctica.md",
+      "sha256": "878f20cdb6ba2426a54df26de524a1ec6b50058e085f0173d8300a7470cbb0b1",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 02 Secuencias, alfabetos y lenguajes - Práctica.md",
+      "sha256": "5eab49005f4df46724eb8f90761f8664047368d7185b05926472867503eaac7c",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 03 Gramáticas libres de contexto y derivaciones - Práctica.md",
+      "sha256": "5f7db4d252b373b909a63e8ca988d6f2ab1bb379240a25f2a3aea058128d6706",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 04 Árboles de análisis, ambigüedad y sintaxis abstracta - Práctica.md",
+      "sha256": "7a4869073825b08a84b73d15195cf678e198fe49debf018776f28f1dee74858f",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 05 Transformaciones de gramáticas - Práctica.md",
+      "sha256": "9d5646c08af750d838906f912de4744625a5c997ff7e76098c75b56da4c337f4",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 06 EBNF y diseño de gramáticas - Práctica.md",
+      "sha256": "4353a53a9766929c2bc0d74bfbf360d814838be556d8e26e7cc8a982621970e8",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 07 Combinadores de análisis sintáctico - Práctica.md",
+      "sha256": "26ac7569bfaeea4abfc5c437a239b804d8950f99b9e6ccb2054319dc93cace69",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 08 Repetición, separadores y expresiones con prioridades - Práctica.md",
+      "sha256": "3a82f4f69c6d4c1096d3ff2acc366976d6ed9cf15d26f0e37590f21376bcc0ce",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares - Práctica.md",
+      "sha256": "575a947ebd537925d9df32e4204e61cf4fd2763c4fc7147873d388733dd62bc9",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 10 Lemas de bombeo - Práctica.md",
+      "sha256": "4dd5be2005b09bd7995b7173fd495f1bb70985e2703475a70516fbe671a44a1f",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 11 Composicionalidad - folds, álgebras y semántica - Práctica.md",
+      "sha256": "eef253e2d1abf3e708c7ea5c474c318c55a0a5747e9c3073d252fcdcfc9beb1c",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/automatas/Practicas/Autómatas - 12 Gramáticas de atributos, programas circulares y un compilador pequeño - Práctica.md",
+      "sha256": "7be4ccfc77ec797f443253b1eebfc781f5bd21171e741581e925be5c0ba1bb3a",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/automatas/Simulacros/Autómatas - Simulacro.md",
+      "sha256": "c0b8d4c60a7848935c62a7178dbf3234a9e92c9af01a055aec071f3cf06674e3",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 01 Haskell para el curso - Soluciones.md",
+      "sha256": "6e46fb33b323c3ece831cdd01e95c7ba8eecae5dd214fc06b0509ac339f236be",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 02 Secuencias, alfabetos y lenguajes - Soluciones.md",
+      "sha256": "e944feaf4ef9120deef36e3bcf1e6856ad720b133006c4dfe6c68f7f184b0830",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 03 Gramáticas libres de contexto y derivaciones - Soluciones.md",
+      "sha256": "02f74e24ed4cf4599170140e459d56d5b32c2079dc29632887bea91edc9bf9a4",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 04 Árboles de análisis, ambigüedad y sintaxis abstracta - Soluciones.md",
+      "sha256": "21b833b25580e6164b18bdf874d5b3d605318d333699eeff967a921ea6523e8e",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 05 Transformaciones de gramáticas - Soluciones.md",
+      "sha256": "b76227b0e0230572eec20a2018def9b2cfab904b34c2db41fc88b907df860fcd",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 06 EBNF y diseño de gramáticas - Soluciones.md",
+      "sha256": "2540b0652a647d18ccfc164ed0b023d4ebbff33414632fb6035556de87e4c758",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 07 Combinadores de análisis sintáctico - Soluciones.md",
+      "sha256": "4dbd161027f8ea09da029b8f8c961931c4d4b1c20212d1a5b95ec53e4e3feba3",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 08 Repetición, separadores y expresiones con prioridades - Soluciones.md",
+      "sha256": "b66e8bddeb3fcc180250eb74d891b12f5d0f6ea7b6195974166c3a527e719733",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 09 Lenguajes regulares - autómatas, gramáticas y expresiones regulares - Soluciones.md",
+      "sha256": "ede69eb31bfd6ae295e382c1d732dc149f81ee87a74235dff3578261036f686b",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 10 Lemas de bombeo - Soluciones.md",
+      "sha256": "34df10579f96ee9de5c0048db2893ab040700ec1def2b07e3d741a18295fdb2d",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 11 Composicionalidad - folds, álgebras y semántica - Soluciones.md",
+      "sha256": "9d6301f263cbaad235f2609fe2d474df7d138fa707bfd303ddc5d5023b930622",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - 12 Gramáticas de atributos, programas circulares y un compilador pequeño - Soluciones.md",
+      "sha256": "967959b95d80c9592474e2284fe8ab2d944f8015887f37f3c0c4bcbae3370244",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/automatas/Soluciones/Autómatas - Simulacro - Soluciones.md",
+      "sha256": "f3ea130e11e28c3608ebeb70bb8d3a70d9f815766ddf664b8f615c2484b14650",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

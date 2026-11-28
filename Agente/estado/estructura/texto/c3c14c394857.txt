@@ -1,0 +1,25 @@
+su ventaja es reutilizar código ^whoKdrFQ
+
+a)la funcion hará
+funcion 10 devolvera 10
+b) no era necesario ya que la funcion no usa 'y'
+c) por que el orden de evaluacion es voraz ^a3JYD2sR
+
+a) por que es evaluación perezosa, evaluamos el argumento que son los 10 
+primeros elementos de lista infinita y solo tomamos los primeros 10 elementos
+ de la lista infinita ^K3Lanbli
+
+b) Take toma los primeros 10 elementos en este caso [1,2,3,4,5,6,7,8,9,10] ^BcirALhs
+
+c) Ocurrirá un bucle infinito ^swAFhoqf
+
+el politipo de take: (Entero x lista*) -> lista* ^jzkpfvz9
+
+paso de parámetros por valor resultado ^VFRFPPX4
+
+al salir el resultado es 15
+
+supongamos si solo es por valor.. el resultado es 10
+
+               si solo fuese por resultado saldria basura
+si fuese por referencia 15 ^P7oaYxWl

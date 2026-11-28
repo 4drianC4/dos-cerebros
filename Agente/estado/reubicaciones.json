@@ -1,0 +1,95 @@
+[
+  {
+    "fecha_utc": "2026-11-20T18:16:26.131179+00:00",
+    "desde": "Material/Carrera/Algoritmos",
+    "hacia": "Humano/Materias/Algoritmos",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.163757+00:00",
+    "desde": "Material/Carrera/Automatas",
+    "hacia": "Humano/Materias/Automatas",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.205020+00:00",
+    "desde": "Material/Carrera/EstructuraYSemantica22025",
+    "hacia": "Humano/Materias/EstructuraYSemantica22025",
+    "originales_con_enlaces_actualizados": [
+      "Humano/Materias/EstructuraYSemantica22025/cap6/Cap6. Lenguajes de programación funcional.md"
+    ],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.234026+00:00",
+    "desde": "Material/Carrera/Estructura y Semantica",
+    "hacia": "Humano/Materias/Estructura y Semantica",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.258946+00:00",
+    "desde": "Material/Carrera/Apuntes Evaluación y Auditoría",
+    "hacia": "Humano/Materias/Apuntes Evaluación y Auditoría",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.288337+00:00",
+    "desde": "Material/Carrera/Business Intelligence y Big Data",
+    "hacia": "Humano/Materias/Business Intelligence y Big Data",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.314603+00:00",
+    "desde": "Material/Carrera/Inteligencia Artificial 2",
+    "hacia": "Humano/Materias/Inteligencia Artificial 2",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.341864+00:00",
+    "desde": "Material/Carrera/Interacción Humano Computador",
+    "hacia": "Humano/Materias/Interacción Humano Computador",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.370578+00:00",
+    "desde": "Material/Carrera/NPL",
+    "hacia": "Humano/Materias/NPL",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.398023+00:00",
+    "desde": "Material/Carrera/Robótica",
+    "hacia": "Humano/Materias/Robótica",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.427066+00:00",
+    "desde": "Material/Carrera/Simulación de sistemas",
+    "hacia": "Humano/Materias/Simulación de sistemas",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.456532+00:00",
+    "desde": "Material/Carrera/Taller de Grado 1",
+    "hacia": "Humano/Materias/Taller de Grado 1",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  },
+  {
+    "fecha_utc": "2026-11-20T18:16:26.485240+00:00",
+    "desde": "Material/Carrera/Taller de Grado 2",
+    "hacia": "Humano/Materias/Taller de Grado 2",
+    "originales_con_enlaces_actualizados": [],
+    "nota": "Solo se reemplazó la ruta de enlaces internos; el resto del contenido no cambió."
+  }
+]

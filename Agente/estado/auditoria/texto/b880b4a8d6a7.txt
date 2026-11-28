@@ -1,0 +1,45 @@
+20/02
+
+Sistemas de información
+Evaluación
+- Testing(pruebas). 
+- Estrategias para evaluar. 
+- Diseño, Ejecución y escritura de información. 
+
+Auditoría
+- Normas, regulaciones de empresas o de organización.
+- Metodología de Auditoría de sistemas de información (A. S. I)
+
+![[IMG_20240220_114528.jpg]]
+
+Auditoría de sistemas de información:
+- Introducción a la auditoria. 
+- tipos de auditoria. 
+- ética profesional. 
+- campo de acción. 
+Estructura de la auditoria de sistemas de información. 
+Metodología de Auditoría de sistemas de información:
+- Etapas de la auditoría: Planificación, ejecución y dictamen
+
+para más de auditorías: [ISACA](https://www.isaca.org/campaigns/new-year-new-you?utm_source=google&utm_medium=cpc&utm_campaign=nyny&utm_term=mem_mem-prof_latinamerica_conversion_google_cpc_acq_ext_branded&utm_content=15-percent-off_multiple&gad_source=1&gclid=CjwKCAiAuNGuBhAkEiwAGId4atkHUBFlSYzOaZm5-XWj9IFGxput_nsBaJkhMI_qblKy9X74qVC2ABoC5LkQAvD_BwE )
+
+Control interno informático. 
+- controles. 
+- modelos de controles internos informáticos. 
+- tipos de control internos informáticos. 
+- COBIT. 
+Técnicas y Herramientas propias de la auditoría informática. 
+
+
+**Primer parcial 9 de abril**
+**Examen escrito: 80%**
+**Practicas: 20%**
+- Testing. 
+- Automation. 
+- 
+**Segundo Parcial 18 de junio**
+**Examen escrito: 70%**
+**Practicas: 30%**
+- Audit-C. I. I. 
+
+

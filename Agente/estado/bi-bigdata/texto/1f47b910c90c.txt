@@ -1,0 +1,7 @@
+## 1.Avances en tecnología 
+Los avances tecnológicos impulsan el desarrollo de nuevas técnicas de procesamiento de datos facilitando la mejora de calidad y eficacia en la gestión e interpretación de la información 
+
+## 2. Adopción de mejores prácticas
+La aplicación de mejores prácticas en el Preprocesamiento de datls impacta directamente en la calidad de la información generada, promoviendo su uso confiable y efectivo en diversos contextos. 
+## 3. Relevancia en diversos escenarios 
+Reconocer la importancia del Preprocesamiento de datos en entornos diversos permite adaptar las técnicas y métodos para obtener resultados precisos y valiosos en diferentes áreas de aplicación 

@@ -1,0 +1,59 @@
+si no se puede unificar tendremos un mensaje de error ^632xm0dH
+
+Unificación
+mujer (ana)
+varon (juan)
+
+?-mujer(x)
+x = ana ^GvCW6e6J
+
+true ^S9IrAxCi
+
+si ^oDSSzEtd
+
+and true and true ^vJ8TBYX0
+
+true ^284nJKpV
+
+and ^zWZCLzmp
+
+true ^PffFXLVK
+
+and ^HINLNPqR
+
+true ^VqiB3rev
+
+true ^O9XNvrqz
+
+true ^NQIaifZ0
+
+true ^dGsRQ8Os
+
+true ^Ipn2Dtu4
+
+todos
+    |
+padre (x,y) ^sQiylQTr
+
+x = juan ^szkqReqG
+
+y = cristina ^NbN5EFKM
+
+true ^eX305huH
+
+? todos.
+juan es el padre de cristina ^ig0L3BOn
+
+; se refiere a o ^y02Vuru2
+
+true ^W2TnJYQE
+
+and ^mH3qDEl9
+
+true ^Wz6i0pBe
+
+fac 0 = 1
+fac n = n * fac(n-1) ^vnk5V3qk
+
+fac(0,1):-!.
+fac(N,R) :-K is N-1, fac(K,R1),R is R1*N. ^7vH1xaBV

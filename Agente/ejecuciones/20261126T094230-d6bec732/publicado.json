@@ -1,0 +1,37 @@
+{
+  "fecha_utc": "2026-11-26T09:42:30.575927+00:00",
+  "resumen": "Apuntes mejorados por tema (12) a partir de las notas, dibujos, diapositivas y exámenes pasados de Estructura y Semántica 2/2025; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 02 Valores y tipos compuestos.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 03 Tipos recursivos, cadenas y verificación de tipos.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 05 Declaraciones y bloques.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 06 Expresiones.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 07 Variables, almacén y comandos.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 08 Subprogramas y paso de parámetros.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 10 Programación funcional.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 11 Cálculo lambda.md",
+    "Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 12 Programación lógica y Prolog.md",
+    "Humano/Estudio/estructura/Observaciones/Estructura 2-2025 - Observaciones.md",
+    "Humano/Estudio/estructura/Practicas/Estructura 2-2025 - Práctica.md",
+    "Humano/Estudio/estructura/Simulacros/Estructura 2-2025 - Simulacro.md",
+    "Humano/Estudio/estructura/Soluciones/Estructura 2-2025 - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/estructura/Apuntes/Concepto - Calculo lambda.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Expresiones y comandos.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Nombres y alcances.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Paradigmas de programacion.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Parametros y evaluacion.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Programacion funcional.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Programacion logica.md",
+    "Humano/Estudio/estructura/Apuntes/Concepto - Valores y tipos.md",
+    "Humano/Estudio/estructura/Apuntes/curso-integrado.md",
+    "Humano/Estudio/estructura/Observaciones/curso-integrado.md",
+    "Humano/Estudio/estructura/Practicas/curso-integrado.md",
+    "Humano/Estudio/estructura/Simulacros/curso-integrado.md",
+    "Humano/Estudio/estructura/Soluciones/curso-integrado.md"
+  ]
+}

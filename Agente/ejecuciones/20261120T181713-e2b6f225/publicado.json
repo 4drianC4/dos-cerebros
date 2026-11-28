@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:25:53.235229+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo integrando las sesenta notas de ambos parciales. Se señalan notas vacías, enlaces del índice a otra materia y afirmaciones dudosas; ejemplos de esquema estrella, MapReduce y HQL marcados como propuesta de IA. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/bi-bigdata/Apuntes/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Observaciones/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Practicas/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Simulacros/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Soluciones/curso-integrado.md"
+  ]
+}

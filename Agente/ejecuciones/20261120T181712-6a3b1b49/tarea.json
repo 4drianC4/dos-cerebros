@@ -1,0 +1,75 @@
+{
+  "id": "20261120T181712-6a3b1b49",
+  "materia": "taller-grado-2",
+  "fecha_utc": "2026-11-20T18:17:12.844978+00:00",
+  "primaria": "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "c108f33312df",
+      "ruta": "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+      "sha256": "c82c13e0f65a62cbed25099c193a54ddd998d1aaf0df39b5d3bcdfab294eaf6c",
+      "bytes": 537,
+      "estado": "texto_markdown",
+      "caracteres": 534,
+      "extraccion": "Agente/estado/taller-grado-2/texto/c108f33312df.txt"
+    },
+    {
+      "id": "673ca1189ad3",
+      "ruta": "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+      "sha256": "b354f998e89b8c395a3c7a5627f7541f3e619f313442d012757cc528f8c4534d",
+      "bytes": 161,
+      "estado": "texto_markdown",
+      "caracteres": 158,
+      "extraccion": "Agente/estado/taller-grado-2/texto/673ca1189ad3.txt"
+    },
+    {
+      "id": "f33566080d88",
+      "ruta": "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+      "sha256": "e136aa41e05b108b67f2e98f955c53ccc7936ba2f5e1d667476010e1f5c25264",
+      "bytes": 1446,
+      "estado": "texto_markdown",
+      "caracteres": 1420,
+      "extraccion": "Agente/estado/taller-grado-2/texto/f33566080d88.txt"
+    },
+    {
+      "id": "06f1b057ab85",
+      "ruta": "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md",
+      "sha256": "ed34f0cd1ddfac75b198838b70552acfe7f7f5ba34f26a3c87e004f59a0f2397",
+      "bytes": 11640,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 555,
+      "extraccion": "Agente/estado/taller-grado-2/texto/06f1b057ab85.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-2/Apuntes/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/taller-grado-2/Observaciones/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/taller-grado-2/Practicas/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/taller-grado-2/Simulacros/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/taller-grado-2/Soluciones/curso-integrado.md",
+      "sha256": null
+    }
+  ],
+  "comentario": null,
+  "criterios_sha256": "d0ddd09e90bb8671d82c42dca5d3cf9b344164fe05f930271f2ab432e75bfdc0",
+  "motor": "agente-interactivo"
+}

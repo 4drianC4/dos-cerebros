@@ -1,0 +1,24 @@
+getInt (F) ^5TOiPRtV
+
+da un valor a un puntero y devuelve el siguiente ^gbpgXbte
+
+3 0 4 5 1 3 1 1 ^BqSfAcME
+
+F ^SiamX64r
+
+sqr n = n * n
+sqr (getInt(F))
+O.E. normal
+sqr(getInt(F)) => (getInt(F)) * n => 3 * (getInt(F)) => 3 * 0 => 0
+O.E voraz
+sqr(getInt(F)) => sqr(3) => 3*3 => 9 ^WoN2uINj
+
+pot4 n = n * n * n * n
+pot4 (a*2+c)
+orden de evaluacion normal
+    (a * 2 + c) * (a * 2 + c) * (a * 2 + c) * (a * 2 + c)
+=> (0 * 2 + 1) * (a * 2 + c) * (a * 2 + c) * (a * 2 + c)
+=>       1       * (a * 2 + c) * (a * 2 + c) * (a * 2 + c)
+=>       1       * (0 * 2 + 1) * (a * 2 + c) * (a * 2 + c)
+=> .........
+=> 1 ^1xrYVzSN

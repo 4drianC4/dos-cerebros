@@ -1,0 +1,7 @@
+reforzamiento: ^Qf8pdCLv
+
+debilitación: ^9rfF19q9
+
+P: precondición
+Q: postcondición
+S: proceso que lleva de P a Q ^4dfewcg3

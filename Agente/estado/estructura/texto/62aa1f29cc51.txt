@@ -1,0 +1,46 @@
+1. una de las diferencias entre ...
+e
+2. para programar en un lenguaje imperativo
+d
+3. Un comando colateral contiene
+c
+4. se porduce 
+a
+5. logica esta basado 
+c
+6. n elementos
+c
+7. b
+8. a
+9. d
+10. e ^9uuSY5FE
+
+verter ^5WR2YlXT
+
+    x         y       z ^eoLbxoIX
+
+4.0 ^7rtHwJxk
+
+6.0 ^qFgm2Yqa
+
+1.0 ^giLpERid
+
+v1         v2       v ^RBzwXacD
+
+el valor de x es: 3.0
+              y es: 7.0
+              z es: 1.0
+
+              x es: 0.0
+              y es: 7.0
+              z es: 1.0 ^SwRiaH8d
+
+3.0... 0.0 ^qW0VDmvr
+
+III
+({0...63} -> Caracteres) x Enteros x Entero ({0...2} -> Caracteres) x ({0...5} -> Caracteres) x ({0...32} -> Caracteres)
+(({0...31} -> Caracteres) x ({0...63} -> Caracteres) x stdireccion x ({0..9} -> caracteres) ^TntrezSv
+
+IV
+evaluacion voraz seria infinito 1,1,11
+ ^mD6ZsOuS

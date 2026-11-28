@@ -1,0 +1,27 @@
+EXAMEN PRIMER PARCIAL TEÓRICO ^5R0dW0rJ
+
+1. Un árbol de segmentos organiza los datos en un árbol binario balanceado. Se tienen muchos datos y en el afán de reducir la altura del árbol se ha pensado en manejar un árbol ternario como base de razonamiento. Indica como se modificaran las estrategias para buscar  la información en un rango y las modificaciones en el conjunto de datos. Analiza tu respuesta en términos de complejidad algorítmica ^XYTMFVSs
+
+2. Considera el problema de encontrar el mínimo elemento de una secuencia de n valores. Determina con claridad el conjunto de precondiciones P, el conjunto de poscondiciones Q, el proceso que lo resuelve y demuestra que es correcto. Para ello utiliza el método formal de correctitud planteada por Hoare ^5CipsL6e
+
+3. Dado el siguiente algoritmo, encuentra el tiempo de ejecución.
+    
+    1    int misterio (int n){
+
+    2        int res;
+
+    3        while (n < m){
+
+    4            for( i=1 ; i < n ; i++){
+
+    5                res = res + i;
+
+    6            }
+
+    7            n = n*2;
+
+    8        }
+
+    9        return res;
+
+    10   } ^An18td2Z

@@ -1,0 +1,23 @@
+{
+  "fecha_utc": "2026-11-26T09:51:06.505624+00:00",
+  "resumen": "Apuntes mejorados por tema (6) a partir de las diez notas de IHC, con correcciones y ampliaciones; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/ihc/Apuntes/IHC - 01 Introducción a la IHC.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 02 El factor humano y la psicología cognitiva.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 03 Memoria, carga cognitiva y heurísticas de usabilidad.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 04 Percepción visual, color y principios de la Gestalt.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 05 Diseño centrado en el usuario y evaluación.md",
+    "Humano/Estudio/ihc/Apuntes/IHC - 06 Arquitectura de información - rotulación, card sorting y búsqueda.md",
+    "Humano/Estudio/ihc/Observaciones/IHC - Observaciones.md",
+    "Humano/Estudio/ihc/Practicas/IHC - Práctica.md",
+    "Humano/Estudio/ihc/Simulacros/IHC - Simulacro.md",
+    "Humano/Estudio/ihc/Soluciones/IHC - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/ihc/Apuntes/curso-integrado.md",
+    "Humano/Estudio/ihc/Observaciones/curso-integrado.md",
+    "Humano/Estudio/ihc/Practicas/curso-integrado.md",
+    "Humano/Estudio/ihc/Simulacros/curso-integrado.md",
+    "Humano/Estudio/ihc/Soluciones/curso-integrado.md"
+  ]
+}

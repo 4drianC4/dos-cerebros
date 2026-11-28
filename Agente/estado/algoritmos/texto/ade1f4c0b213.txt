@@ -1,0 +1,54 @@
+Esta guía de estudio ha sido diseñada para profundizar en la comprensión de la programación lineal, basándose en los principios de optimización y métodos de resolución presentados en el material de referencia del Departamento de Informática - Sistemas de la UMSS.
+
+## Cuestionario de Repaso
+
+Responda a las siguientes preguntas basándose exclusivamente en el contenido de la fuente. Las respuestas deben tener una extensión de 2 a 3 frases.
+
+1. **¿Qué es la programación lineal según la definición general?**
+2. **¿Cuáles son los tres componentes fundamentales que definen un problema de programación lineal?**
+3. **¿Cómo se representan matemáticamente las restricciones en este método?**
+4. **¿A qué se refiere el término "región factible" en el contexto de un problema de optimización?**
+5. **¿Qué es un "politopo" y qué importancia tiene en el espacio de soluciones?**
+6. **Bajo la estrategia de resolución de problemas, ¿qué puntos específicos del politopo deben testearse para encontrar la solución óptima?**
+7. **¿Qué sucede cuando un problema se clasifica como "no factible" (LP factible)?**
+8. **¿Cuál es la función principal del Método Simplex?**
+9. **En el procedimiento Simplex, ¿qué criterio se utiliza para decidir el movimiento de un punto a otro?**
+10. **¿Cómo influye la cantidad de variables y restricciones en el cálculo de los vértices?**
+
+## Clave de Respuestas
+
+1. **Definición:** Es un método general diseñado para resolver problemas de optimización, permitiendo maximizar o minimizar una función específica. Este proceso se lleva a cabo dentro de un dominio delimitado por un conjunto de restricciones.
+2. **Componentes:** Los tres elementos son una lista de variables que representan valores reales (x1, x2, ...xn), una función objetivo lineal a optimizar y un conjunto de restricciones que limitan el espacio de las soluciones posibles.
+3. **Representación de restricciones:** Las restricciones se expresan como inecuaciones lineales siguiendo el formato a * x1 + b * x2 + ... + k * xn \text{ op val}. En esta fórmula, "op" representa un operador relacional que define el límite del espacio.
+4. **Región factible:** Es el área o espacio geométrico formado por la intersección de todas las restricciones del problema. Representa el conjunto de todos los puntos que cumplen simultáneamente con todas las condiciones impuestas.
+5. **Politopo:** Un politopo es un polígono convexo definido en un espacio de n dimensiones, donde n depende del número de variables del problema. Funciona como el contenedor geométrico de todas las soluciones factibles.
+6. **Puntos de testeo:** Si el problema es factible para programación lineal, la estrategia consiste en testear los vértices del politopo. El objetivo es hallar el vértice específico que maximice o minimice la función objetivo según se requiera.
+7. **No factibilidad:** Un problema se considera no factible (como se observa en el Ejemplo 6 de la fuente) cuando no existe un área común que satisfaga todas las restricciones impuestas. En estos casos, no es posible hallar una solución óptima dentro de los parámetros dados.
+8. **Método Simplex:** El Simplex es un método de carácter iterativo que busca sistemáticamente el vértice que representa el resultado óptimo. Comienza en un vértice factible y explora sus vecinos para mejorar el valor de la función.
+9. **Criterio de movimiento:** El procedimiento compara el valor de la función objetivo en el vértice actual f(v) con el de sus vecinos f(vi). Si un vecino ofrece un valor "mejor" (mayor para maximizar, menor para minimizar), el proceso se traslada a ese nuevo vértice.
+10. **Cálculo de vértices:** El número de vértices está determinado por la intersección de las restricciones en el hiperplano. Matemáticamente, si hay n variables y m restricciones, el esfuerzo para verificar los posibles vértices se define como O(mn).
+
+## Temas para Ensayo
+
+_Considere las siguientes propuestas para desarrollar una argumentación detallada sobre los conceptos de programación lineal._
+
+1. **Análisis de la dualidad entre Maximización y Minimización:** Utilizando como referencia los ejemplos 1 y 2, explique cómo un mismo conjunto de restricciones y variables puede producir resultados radicalmente distintos dependiendo del objetivo de la función.
+2. **La geometría de la optimización:** Describa la relación entre las inecuaciones lineales y la formación del politopo, analizando cómo cada restricción adicional altera el espacio de soluciones factibles.
+3. **Eficiencia del Método Simplex:** Explique el proceso iterativo del Simplex y cómo la evaluación de vértices vecinos garantiza un camino hacia la optimización sin necesidad de evaluar cada punto dentro de la región factible.
+4. **Impacto de las restricciones de no negatividad:** Discuta la importancia de establecer que las variables deben ser mayores o iguales a cero (x \ge 0) y cómo esto confina el problema al primer cuadrante del plano cartesiano.
+5. **Interpretación de resultados no factibles:** Analice las causas teóricas por las cuales un conjunto de restricciones puede no generar una región factible, utilizando el Ejemplo 6 como base para su explicación.
+
+## Glosario de Términos Clave
+
+|   |   |
+|---|---|
+|Término|Definición según el contexto de la fuente|
+|**Función Objetivo**|Función lineal (f(x1, x2, ...xn)) que se busca optimizar para encontrar los valores que maximicen o minimicen un resultado.|
+|**Inecuación Lineal**|Expresión matemática que utiliza operadores relacionales para definir los límites de las restricciones en el problema.|
+|**Método Simplex**|Procedimiento iterativo que examina vértices factibles y sus vecinos para encontrar el valor óptimo de la función objetivo.|
+|**Optimización**|Proceso de encontrar la mejor solución posible (máximo o mínimo) dentro de un dominio restringido.|
+|**Politopo**|Polígono convexo en un espacio n-dimensional formado por la intersección de las restricciones.|
+|**Región Factible**|Conjunto de puntos en el espacio de soluciones que satisfacen todas las restricciones del problema simultáneamente.|
+|**Restricciones**|Conjunto de condiciones limitantes que definen el espacio donde se pueden buscar soluciones válidas.|
+|**Variables**|Lista de valores reales (x1, x2, ...xn) que representan las incógnitas o decisiones a tomar en el modelo de optimización.|
+|**Vértice**|Punto de intersección de las restricciones en el hiperplano; son los puntos críticos evaluados para hallar la solución óptima.|

@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:22:17.557035+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo con las notas de Evaluación y Auditoría. Se marcan notas vacías, saltos en la lista de principios y diferencias terminológicas; las correcciones son propuestas de IA. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/auditoria/Apuntes/curso-integrado.md",
+    "Humano/Estudio/auditoria/Observaciones/curso-integrado.md",
+    "Humano/Estudio/auditoria/Practicas/curso-integrado.md",
+    "Humano/Estudio/auditoria/Simulacros/curso-integrado.md",
+    "Humano/Estudio/auditoria/Soluciones/curso-integrado.md"
+  ]
+}

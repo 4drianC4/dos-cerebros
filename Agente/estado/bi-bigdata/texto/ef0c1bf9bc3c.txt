@@ -1,0 +1,6 @@
+## Enfoques 
+La generalización de datos incluye la agregación basada en cubos de datos y la introducción orientada a atributos. 
+
+## Descripción de Conceptos
+La descripción de conceptos es una técnica básica que presenta propiedades generales interesamtes de los datos. 
+

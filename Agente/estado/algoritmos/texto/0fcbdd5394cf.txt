@@ -1,0 +1,61 @@
+# Generalidades
+![[Pasted image 20260528070921.png]]
+# Algoritmo inocentes
+es buscar un patron con recorridos, por ejemplo al buscar te devuelven las posiciones de las palabras y las pinta, al final eso es un emparejamiento de patrones exacto.
+![[Pasted image 20260528071613.png]]
+van avanzando de 1 a 1 recorriendo buscando coincidencias, lo peor que puede pasar que tengas bastantes incidencia dentro del texto que tengan una similitud del 90% como también que exista un solo carácter en la colección así como también en la cadena buscada.
+![[Pasted image 20260528071819.png]]
+
+# Rabin-Karp
+se usan los hash para retratamiento del texto al cual se quiere buscar y si el patrón tiene 6 caracteres y se van agarrando de 6 en 6 en la colección, es posible que existan falsos positivos pero se disminuyen a diferencia del algoritmo inocente.
+![[Pasted image 20260528072413.png]]
+para hacer el tratamiento o procesamiento no equivale a un algoritmo inocente ya que se usan diferentes parámetros para optimizar la búsqueda. Se agrega pesos a cada 5 conjuntos de cualquier tipo en este caso se suman todos sus valores y se modula por 13.
+![[Pasted image 20260528072909.png]]
+![[Pasted image 20260528072924.png]]
+![[Pasted image 20260528072953.png]]
+![[Pasted image 20260528073006.png]]
+![[Pasted image 20260528073138.png]]
+No se empareja-compara, solo se recorre la ventana para obtener los valores en tiempo constante.
+
+En corto, esto es:
+![[Pasted image 20260528073405.png]]
+reduciendo la complejidad a O(n)
+
+Ahora se pasará a buscar las coincidencias dentro de la lista que se genera
+![[Pasted image 20260528073741.png]]
+![[Pasted image 20260528074110.png]]
+En el peor caso $O(n * m)$ dependerá de la función que se use para que su tendencia sea menor
+# Autómatas Finitos
+Se basa en la construcción de una autómata de estados finitos para representar como se debería formar el patron, para poder recorrer "ababaca" saltaríamos de 6 en 6
+![[Pasted image 20260528074723.png]]
+si no se coincide en alguna arista se devuelve al segundo dato, primero con el primer caracter
+![[Pasted image 20260528075118.png]]
+de la misma manera, luego con la b y luego con la c
+![[Pasted image 20260528075153.png]]
+![[Pasted image 20260528075221.png]]
+![[Pasted image 20260528075407.png]]
+![[Pasted image 20260528075823.png]]
+![[Pasted image 20260528075841.png]]
+# Knuth-Morris-Pratt
+a diferencia del autómata de estados finitos, aquí se aplana la matriz y se maneja como una lista unidimencional.
+Cuando se busca una palabra no es necesario revisar todos los caracteres ya que muy pocas palabras tienen más de 23 caracteres diferentes o no los tienen.
+![[Pasted image 20260528081324.png]]
+![[Pasted image 20260528081336.png]]
+# Distancia de Edición
+Dadas dos cadenas se requiere saber cual es la mínima cantidad de operaciones de edición para que sean iguales.
+$$
+O(m*n)
+$$
+uno de sus usos es encontrar las cadenas de ADN para encontrar similitudes.
+El Algoritmo va comparando cadena por cadena, caracter por caracter y subcadena por subcaneda. 
+![[Pasted image 20260602071833.png]]
+ejemplo:
+a=amorosa
+b=morosa
+amor
+moro
+amor vs mor
+amo vs moro
+amo vs mor
+
+# Distancia de edición Neddleman Wunsch's

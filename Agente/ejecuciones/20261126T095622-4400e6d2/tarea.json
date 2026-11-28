@@ -1,0 +1,79 @@
+{
+  "id": "20261126T095622-4400e6d2",
+  "materia": "npl",
+  "fecha_utc": "2026-11-26T09:56:22.861192+00:00",
+  "primaria": "Humano/Materias/NPL/Teoría.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "ec87fb23a237",
+      "ruta": "Humano/Materias/NPL/Teoría.md",
+      "sha256": "459767e38993cf0a3295c52341da7534fa733c2bcc0b2fc7e8aafcd116fe1d09",
+      "bytes": 1114,
+      "estado": "texto_markdown",
+      "caracteres": 1095,
+      "extraccion": "Agente/estado/npl/texto/ec87fb23a237.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/curso-integrado.md",
+      "sha256": "039d6c95ed84833809bfd86ddda6765b239fb1f25cbba7aa367bccab4c6d3e7a"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/npl/Observaciones/PLN - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/npl/Observaciones/curso-integrado.md",
+      "sha256": "57d957dbcb355cedd91a91f7030cc7a8b164f07f3bdd946bb92c6bb840672220",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/npl/Practicas/PLN - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/npl/Practicas/curso-integrado.md",
+      "sha256": "b6c8b44f8f91f5125c1dd9fb02e7919618503c875ae06f0c22856505203906a1",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/npl/Simulacros/PLN - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/npl/Simulacros/curso-integrado.md",
+      "sha256": "f2b1b59ce193f16df240d7b0efac9373b6fadc003b34de3afa63fca815b3c2ad",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/npl/Soluciones/PLN - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/npl/Soluciones/curso-integrado.md",
+      "sha256": "4dd21dd9a99a3ea02a9c6ccc657f4fa4bd425941e59c9184367f585a7ce30e00",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

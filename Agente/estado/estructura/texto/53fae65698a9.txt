@@ -1,0 +1,33 @@
+Bajo Nivel
+
+Alto Nivel
+
+Lenguaje Máquina
+
+Lenguaje Natural
+
+Compilados (c/c++)
+
+Interpretados (python, haskell)
+
+Forma de tipado
+
+Estáticos
+
+Dinámicos
+
+Nivel de abstracción
+
+Forma de ejecución
+
+Hiibridos (Java)
+
+Por su Propósito
+
+General
+
+Específico
+
+R. Octave, Fortran. SQL
+
+Java, c#

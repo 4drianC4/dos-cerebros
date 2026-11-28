@@ -1,0 +1,292 @@
+paso de parametros
+por copia ^GqDiCLHI
+
+PROCEDIMIENTOS ^svGGNcmB
+
+a) ^c0vWgOiL
+
+a
+
+b
+
+c ^2qxk2qFw
+
+1 | 2 | 3 ^kBhwieLW
+
+2 | 3 | 4 ^EAPlCrix
+
+0 | 0 | 0 ^RY32blji
+
+luego de adicionar
+a 1 2 3
+b 2 3 4
+c 3 5 7
+luego de normal
+c 1/5 1/3 1/7 ^uCX7Y6wE
+
+b) 
+en punto 2 el ambiente es = {Vector -> arreglo, a -> var tipo vector, int
+                                    i -> entero, adicionar -> procedimiento
+                                    u -> vector, i -> {1,2,3}, s -> float
+ ^pHWLLQgP
+
+2. una función estricta es aquella que necesita evaluar sus parámetros formales para producir el resultado ^LFHAbGQF
+
+3. Explique y muestre ejemplos del orden de evaluación normal y el orden de evaluación perezoso
+en el orden de evaluación normal:
+    - en la llamada a una función o procedimiento, los parámetros actuales se evalúan solo cuando se necesitan y cada vez que se necesitan
+en el orden de evaluación floja:
+    - En la llamada a la abstracción, los parámetros actuales se evalúan cuando se necesitan y solo una vez, la siguiente que se encuentre con la evaluación recordará lo anteriormente evaluado ^OJ08wbgs
+
+oe perezoso
+f x y = x + (4.0 * x)
+f (inc 5.0) (7.0/0.0) = x + (4.0 * x)
+f ......... = inc 5.0 + (4.0*inc 5.0)
+f ......... = 6.0 + 4.0 * 6.0
+f ......... = 6.0 + 24.0
+f ......... = 30 ^vvdxNv74
+
+SOBRECARGA INDEPENDIENTE DEL CONTEXTO
+SOBRECARGA DEPENDIENTE DEL CONTEXTO ^55QtiEwE
+
+en java si no existe parentesis que separe la impresion de las cadenas no se hace la funcion aritmentica ^OdDUeHw3
+
+casting ^zJi4djqP
+
+cual es al caracteristica tipica de los lenguajes de programacion logica como prolog
+inferencia logica y resolucion de consultas
+que tipo de sub programa devuelve un valor y puede utilizarse en una expresion para obtener un resultado
+funcion
+cuales de las siguientes afirmaciones no son verdaderas acerca de la prog fun
+se basa en el uso extensivo de bucles y condiciones
+permite el uso de variables locales y globales
+es mas adecuada para tareas de programacion de bajo nivel 
+
+en el siguiente codigo en c++ que tipo de subprograma es saludar?
+procedimiento pq no devuelve nada
+
+void saludar (){
+    std: cout << "hola mundo"
+}
+
+cual es el resultado de la fun py
+def operacion(ab):
+    return a*b
+resultado =operacion (3, operacion (4,2))
+24
+
+IV:
+function f(x){
+    print ("f")
+    return x + 1
+}
+
+function g(x){
+    print("g")
+    return x*2
+}
+if f(3) > 4 then g 4 else g 6
+
+voraz f g g
+flojo f g` ^y7lYgHIc
+
+con el flujo de ejecucion sin importar el orden de evaluacion
+la evaluacion de g 4 g 6 dependen del resto de f 3  ^25clM7OQ
+
+Cap1 Introducción
+Qué es un lenguaje de programacion? ^WFKMkH99
+
+traductores ^zrCskolN
+
+compiladores ^4nblLqoH
+
+interpretes ^SJQ5Sz6e
+
+sintaxis ortografia ^JcSQGL53
+
+semántica significado ^hlltbETv
+
+Entornos de programacion o herramientas 
+para programar mas rapido
+    - VisualStudio ^0n8KJqmp
+
+por que interesa estudiar conceptos? ^pZDtdw70
+
+paradigmas LP ^zwJX8TL0
+
+Imperativo C pascal, hibridos como Java, c++, go
+
+Funcional ML, Haskell, Gofer, Miranda, F#
+
+O.O Simula, smalltalk, eiffel
+
+Logico Prolog ^z3ONCgth
+
+LP procedurales ^52U2sEBK
+
+LP declarativos ^jjrVKcWQ
+
+CAP2 Teoría de valores y tipos ^AaTJII5j
+
+Tipo
+
+Clase de tipos ^kLr887EV
+
+Primitivos ^4zS7VXWF
+
+Compuestos ^DDo7HeAI
+
+LP int bool char... ^V4HB0m0E
+
+Programador (enum) ^oMuuMqQA
+
+conceptos formales: ^j4gUxuuh
+
+Producto cartesiano x
+
+Uniones Disyuntas +
+
+Mapas -> (funciones/arreglos)
+
+Conjunto Potencia
+
+Recursivos T = ...T... ^2q1gJSqj
+
+# Cardinalidad ^iMYPBXX9
+
+Cadenas ^YCUxMw5u
+
+Primitivos (Snobol)
+
+        Compuestos ^EM6Ukorh
+
+Listas
+
+Arreglos 
+
+Clases/objetos ^WphqUXMW
+
+VALORES DE PRIMERA CLASE ^jXgSBgp0
+
+Verificacion de tipos
+     - LP con tipado estatico
+     - LP con tipado dinamico ^yYfLvjHV
+
+CONVERSION AUTOMATICA DE TIPOS
+    System.out.println("hola"+3+2.5) //ES UNA CADENA
+    sqrt(5) -> convertira a 5.0
+
+El casting a = (int) real;
+El pragramador explicitamente cambia los tipos.
+La coercion convierte implicita o explicitamente un elemento de un tipo de datos en otro sin 
+tener en cuenta la comprobacion de tipos ^CjCz769Q
+
+Politipo, contiene al menos una variable tipo (familia de tipos) ^bzX1DvMB
+
+id x = x ^SKU9JyOM
+
+variable tipo ^liLKEQ6o
+
+second:: int -> a
+Entero -> ^ai6HmGvN
+
+CAP 3 nombre enlaces y ambientes ^skjBTl9a
+
+Declaración, elaborando enlace, el enlace tiene un alcance (ámbito)
+    Ambientes = conjunto de enlaces
+    Bloques = Conjunto enlaces
+    Bloques delimitan los alcances de las declaraciones ^2iiOssRU
+
+desde donde es el ambito? ^QQyENfFm
+
+int x; ^WY0a6HTb
+
+enlace ^HtURwXHB
+
+alcance
+
+ambiente ^enSxhIZV
+
+clasificacion ^rTMk8h8R
+
+Definicion
+
+tipos / variables
+
+Declaracion colateral
+D1 and D2 ^ETAFDgO4
+
+Reglas sobre los alcances ^OONWhjbP
+
+estatico
+
+
+
+
+dinamico ^lmDjIENI
+
+Bloques segun su contenido ^nf5Y6C4B
+
+Bloque expresion
+
+
+Bloque comando ^UCg4BXLs
+
+Bloques segun su estructura ^YIWYNUNW
+
+Monolitico
+
+llano
+
+Anidado ^uaEYJH92
+
+CAP 4 Expresiones y asignaciones
+
+LP. Declarativos
+    Orientados a las expresiones
+LP. Imperativos
+    Memoria, Secuencia de las instrucciones (comandos / asignaciones) ^RXqiHEnc
+
+Expresion ^CvwDjiE8
+
+Comando ^zSv0n9qk
+
+Es una frase de programacion que 
+es evaluada para producir un valor ^azyID6cz
+
+Es una frase de programacion que es ejecutada
+para modificar el almacen ^mA39zvJs
+
+a+b ^QSSfpVpN
+
+a=b ^fx7YKZgE
+
+expresion colateral = expresion + comando ^bQtzsLqt
+
+comando colateralt ^lm6JP0rd
+
+Variable arreglo ^Jkj3tEm9
+
+arreglo estatico
+
+
+arreglo dinamico
+
+
+arreglo flexible ^ukM2zByx
+
+CAP 5 ^vOkYJox3
+
+almacen abstracto ^Oj4oDGiB
+
+celdas de
+memoria ^OuqDRdDX
+
+Estado  contenido ^BnNpnSOo
+
+libre
+asignado ^17AoAQuy
+
+almacenable
+
+?? ^ra5Px7f8

@@ -1,0 +1,40 @@
+{
+  "alcance": "Comprobación numérica puntual; no valida todos los materiales ni la fidelidad a fuentes.",
+  "LIS": {
+    "dp": [
+      1,
+      2,
+      1,
+      3,
+      3,
+      2,
+      4,
+      1,
+      2,
+      3,
+      5,
+      5,
+      4,
+      6,
+      2,
+      3
+    ],
+    "maximo": 6,
+    "coincide_con_solucion_P8": true
+  },
+  "corte_barra": {
+    "optimos": [
+      0,
+      2,
+      5,
+      8,
+      10
+    ],
+    "coincide_con_solucion_P7": true
+  },
+  "area_triangulo": {
+    "determinante": 6,
+    "Heron": 6,
+    "coincide_con_solucion_S6": true
+  }
+}

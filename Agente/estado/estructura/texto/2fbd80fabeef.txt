@@ -1,0 +1,108 @@
+Estructura y semántica de Lenguajes
+de Programación
+Capítulo 1. INTRODUCCIÓN
+Docente: Patricia Elizabeth Romero R.
+Ingeniería Informática
+UMSS
+Agenda
+Concepto de Lenguaje de Programación
+Traductores
+Entornos de programación
+Lenguaje de programación
+Un lenguaje de programación es aquel que comprende una
+serie de notaciones para describir instrucciones en forma
+legible tanto para la computadora como para otros
+profesionales del área (ingenieros de software, ingenieros de
+control de calidad, etc).
+Traductores
+Primero, repasemos algunos conceptos:
+ El código fuente es el texto original escrito por el programador en un
+ lenguaje de programación de alto nivel.
+ El código objeto está compuesto por un conjunto de datos escritos en un
+ lenguaje de tipo binario o código máquina obtenidos de la traducción del
+ código fuente.
+ El código ejecutable es el conjunto de códigos generados que la máquina
+ entiende.
+Traductores
+Hay dos tipos de traductores:
+- Un compilador es un programa que traduce un lenguaje de alto nivel al
+lenguaje máquina de una computadora. Un compilador traduce un
+programa en bloque. Un programa compilado indica que ha sido
+traducido y está listo para ser ejecutado.
+- Un intérprete realiza la operación de compilación paso a paso, los
+intérpretes ejecutan un programa línea por línea. Para cada sentencia
+que compone el código fuente, se realiza una traducción, se ejecuta la
+sentencia y se vuelve a iniciar el proceso con la sentencia siguiente.
+Entornos de programación
+Un entorno de programación es una colección de herramientas
+usadas en la producción de software, esta colección de herramientas
+pueden comprender desde un editor de texto, enlazador, compilador,
+etc.
+¿Porqué estudiar los conceptos de
+lenguajes de programación?
+• Cada vez hay más requerimientos de software, ya sea para resolver
+ nuevos problemas o porque la tecnología sigue avanzando, para cada
+ situación un lenguaje de programación será más adecuado que otro.
+• Relacionar los conceptos con el diseño del lenguaje de programación,
+ incrementaría la habilidad para aprender nuevos lenguajes.
+¿Porqué estudiar los conceptos de
+lenguajes de programación?
+• Es difícil expresar y precisar las ideas, cuando el conocimiento del
+ vocabulario es limitado, lo mismo sucede con los programadores, a
+ veces están restringidos o condicionados por las particularidades o por
+ las facilidades del poder expresivo de los lenguaje de programación que
+ están utilizando.
+• Aumenta el conocimiento para diseñar nuevos lenguajes.
+• Actualización constante, entender los conceptos de los lenguajes de
+ programación ayudarían a comprender los lenguajes del futuro.
+Propagación de los lenguajes de
+programación
+• Para comprobar la validez de las ideas en la computadora surgen también nuevos
+ lenguajes de programación.
+• Problemas específicos. Hasta ahora existen una infinidad de sistemas informáticos
+ que realizan desde tareas poco usuales (como el control de misiles) hasta tareas de
+ la vida cotidiana (como el manejo de un horno microondas en el hogar).
+• Nuevos lenguajes han surgido conforme a nuevos requerimientos
+   • R análisis estadístico, para la programación de técnicas de Machine Learning
+Programming Languages evolution
+
+https://www.youtube.com/watch?v=qQXXI5QFUfw
+Paradigmas de lenguajes de programación
+ Un paradigma de programación implica una metodología o filosofía
+ para la construcción de un programa, como consecuencia de ello, se
+ tienen estilos de programación distintos y variadas formas de pensar la
+ solución de problemas.
+ Paradigma Imperativo. Describe la programación como una secuencia
+ instrucciones o comandos que cambian el estado de un programa.
+Paradigmas de lenguajes de
+programación
+Orientado a objetos
+Encapsular el estado y las operaciones en objetos, la programación se
+resuelve comunicando dichos objetos a través de mensajes. Su principal
+ventaja es la reutilización de código y la facilidad para pensar soluciones a
+determinados problemas.
+Funcional
+La computación es la evaluación de funciones matemáticas, evita declarar y
+cambiar datos. Permite resolver ciertos problemas de forma. Haskell, ML,
+Gofer.
+Paradigmas de lenguajes de programación
+ Lógico.
+    Se basa en la definición de reglas lógicas para luego, a través de un
+    motor de inferencias lógicas, responder consultas planteadas al
+    sistema y así resolver los problemas. Los conceptos fundamentales
+    que deben considerarse para la programación lógica son:
+    Aserciones o confirmaciones, cláusulas de Horn y relaciones
+    Prolog
+Preguntas de repaso y ejercicios
+1.   Argumente al menos 4 razones por las que debe estudiarse los conceptos de los
+     lenguajes de programación.
+2.   Investigue otras formas de clasificar a los lenguajes de programación.
+3.   ¿A qué paradigma de programación pertenece el lenguaje Kotlin y cuales son sus
+     principales características?
+4.   Concepto de transpilador, el caso Javascript.
+5.   “Es prácticamente imposible enseñar programación correctamente a estudiantes que
+     han estado expuestos al lenguaje BASIC con anterioridad. Como potenciales
+     programadores, tienen la mente mutilada sin esperanza alguna de regeneración.“ —
+       Edsger Dijkstra (Fuente: https://citas.in/autores/edsger-dijkstra/). Analiza la reflexión de
+     Dijkstra, ¿porqué lo dijo?
+

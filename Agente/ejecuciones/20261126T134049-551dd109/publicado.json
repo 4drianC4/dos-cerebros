@@ -1,0 +1,41 @@
+{
+  "fecha_utc": "2026-11-26T13:40:49.660190+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema (7 temas); simulacro con soluciones propias; apuntes sin cambios de contenido (se conserva la edición humana del apunte 04).",
+  "archivos": [
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 01 Evaluación de sistemas, métricas y calidad.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 02 Defectos y principios de las pruebas.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 03 Ciclo de vida y proceso de pruebas.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 04 Pruebas de caja blanca y complejidad ciclomática.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 05 Pruebas de caja negra.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad.md",
+    "Humano/Estudio/auditoria/Apuntes/Auditoría - 07 Auditoría de sistemas de información.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 01 Evaluación de sistemas, métricas y calidad - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 02 Defectos y principios de las pruebas - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 03 Ciclo de vida y proceso de pruebas - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 04 Pruebas de caja blanca y complejidad ciclomática - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 05 Pruebas de caja negra - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad - Observaciones.md",
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - 07 Auditoría de sistemas de información - Observaciones.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 01 Evaluación de sistemas, métricas y calidad - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 02 Defectos y principios de las pruebas - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 03 Ciclo de vida y proceso de pruebas - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 04 Pruebas de caja blanca y complejidad ciclomática - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 05 Pruebas de caja negra - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad - Práctica.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - 07 Auditoría de sistemas de información - Práctica.md",
+    "Humano/Estudio/auditoria/Simulacros/Auditoría - Simulacro.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 01 Evaluación de sistemas, métricas y calidad - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 02 Defectos y principios de las pruebas - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 03 Ciclo de vida y proceso de pruebas - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 04 Pruebas de caja blanca y complejidad ciclomática - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 05 Pruebas de caja negra - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 06 Pruebas de sistema, aceptación y usabilidad - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - 07 Auditoría de sistemas de información - Soluciones.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/auditoria/Observaciones/Auditoría - Observaciones.md",
+    "Humano/Estudio/auditoria/Practicas/Auditoría - Práctica.md",
+    "Humano/Estudio/auditoria/Soluciones/Auditoría - Soluciones.md"
+  ]
+}

@@ -1,0 +1,81 @@
+String Matching ^RpviWJOD
+
+Generalidades ^aBS7Dw9g
+
+Algoritmos ^wmF3yoiW
+
+Distancia de Edición ^RnDxsedA
+
+Estructuras de Datos ^xERIvJJA
+
+Cadenas P y T ^Hj2cvZH6
+
+Alfabeto () ^hQbZoaQc
+
+Prefijos ^hQENFEQQ
+
+Sufijos ^EXWArxHn
+
+Inocente (Naive) ^wsYIuMxj
+
+Rabin-Karp ^0MICvzrK
+
+Knuth Morris Pratt (KMP) ^sWlcGgjA
+
+Autómatas Finitos ^dMdwi52d
+
+Recorrido uno a uno ^Yn3Av0Ue
+
+Shift secuencial ^SXJ2KoeQ
+
+Aritmética Modular ^JrAA1QqT
+
+Función Hash ^bCu6TwpY
+
+Complejidad O(n) ^mP1CZsvT
+
+Arreglo de prefijos (PI) ^zwKh4DW6
+
+Salto de caracteres ^1ygjj00L
+
+Trie ^EwQbCEj4
+
+Suffix Tree ^wbEJXZcG
+
+Arreglo de Sufijos ^SJCInAUk
+
+Diccionario de palabras ^bidi8a1E
+
+Prefijos comunes ^u1AAVoAx
+
+Trie Compacto ^kFymwnOC
+
+Búsqueda O(n) ^chlyZGiY
+
+Cadenas largas ^PKSW4GiS
+
+Sufijos autocontenidos ^L8IpWPNz
+
+Algoritmo Ukkonen ^vfiSbAlZ
+
+Suffix Tree Compacto ^Og0oRxqd
+
+Sufijos ordenados Alfabéticamente ^ICUS6mLv
+
+Búsqueda binaria ^juhslAyN
+
+Complejidad O(m log n) ^kBXFWzoX
+
+Operaciones ^X8vXuH2o
+
+Programación Dinámica ^Uba12LEo
+
+Eliminar ^EwJmlZGy
+
+Insertar ^ND6t56Mn
+
+Cambiar/Sustituir ^kCpG3Apr
+
+Sistema de scoring ^Gg5Zn6ZZ
+
+Costo  O(m*n) ^sS6KxY4T

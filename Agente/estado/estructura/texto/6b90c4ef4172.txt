@@ -1,0 +1,55 @@
+Apellido(s)_________________________________ Nombre(s)_____________________________________
+
+I. LEE CON CUIDADO Y ENCIERRA EN UN CIRCULO LA RESPUESTA CORRECTA (3 puntos c/u)
+
+¿Cuál de las siguientes afirmaciones es correcta sobre el polimorfismo paramétrico?
+a) Es ideal para todas las operaciones matemáticas.
+b) No permite realizar operaciones que dependen de los tipos específicos.
+c) No puede ser usado en lenguajes funcionales puros.
+d) Siempre genera código más eficiente que el polimorfismo ad-hoc.
+
+Dada la expresión (λx. λy. (λz. + x z)) 3 4, ¿Cuál es su forma normal?
+    a) 7       b) λz. 3 + z        c) λy. (3 + y)       d) (λz. x + z) e) λz. + 3 z
+
+En Prolog ¿Cuál será el resultado de la consulta? member(X, [1, _, 3, _]).
+a) Solo se retornan los elementos que no son _.
+b) Retorna false porque _ no tiene valor asignado.
+c) X=1; true ; X=3 ; true
+d) Error de sintaxis.
+
+¿Qué resultado da la siguiente expresión en Ruby? (1..5).map { |x| x * 2 }
+a) [1, 2, 3, 4, 5]    b) [2, 4, 6, 8, 10]  c) 10    d) Error de sintaxis.
+
+En Prolog ¿Cuál será el resultado de la consulta? member(X, [1, 2, 3]), write(X), fail.
+a) Se detiene inmediatamente al encontrar la primera solución.
+b) Falla sin intentar buscar soluciones.
+c) Produce un error de ejecución.
+d) Todas las soluciones posibles se unifican con X y luego falla.
+
+II. Explica ¿Cuál es uno de los objetivos principales de Matz para el futuro de Ruby, según su
+exposición? (10 puntos)
+
+III. Explica las ventajas y desventajas de los lenguajes no code, low code y code
+
+IV. Para la función que calcula el máximo común divisor mediante el algoritmo de Euclides
+         mcd x 0 = x
+         mcd x y = mcd y (mod x y)
+
+    a) Escribir mcd en el lenguaje de programación Prolog. (5 puntos)
+
+        mcd(X, 0, X) :- X > 0.
+        mcd(X, Y, R) :-
+          Y > 0,
+          Z is X mod Y,
+          mcd(Y, Z, R).
+
+    b) Escribir la función mcd en cálculo lambda
+    c) Probar para función del inciso (b) con mcd 2 3.
+
+V. En Scheme o ML, escribir un programa que dada una lista de enteros, sume los elementos de la lista.
+
+(define (sum-list lst)
+ (if (null? lst)
+    0
+    (+ (car lst) (sum-list (cdr lst)))))
+

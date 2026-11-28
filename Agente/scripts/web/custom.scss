@@ -1,0 +1,61 @@
+@use "./base.scss";
+
+// Estilos propios de la web privada de apuntes (copiado por construir_web.sh).
+
+// En celular, el explorador cerrado dejaba asomar 16 px de carpetas abiertas en el borde
+// izquierdo: las carpetas abiertas declaran `visibility: visible` y pisan el ocultamiento.
+@media all and (max-width: 800px) {
+  .explorer.collapsed > .explorer-content,
+  .explorer.collapsed > .explorer-content * {
+    visibility: hidden !important;
+  }
+}
+
+// Lectura rápida en celular: barra superior de una sola línea y encabezado de nota compacto.
+@media all and (max-width: 800px) {
+  // Barra fija: de 98 px a ~44 px.
+  .page > #quartz-body .sidebar.left:has(.explorer) {
+    padding: 0.35rem 0 !important;
+    gap: 0.5rem !important;
+    align-items: center;
+  }
+  .sidebar.left .page-title {
+    font-size: 1.05rem !important;
+    line-height: 1.2;
+    margin: 0 !important;
+    white-space: nowrap;
+  }
+  .sidebar.left .search .search-button {
+    height: 1.9rem;
+    padding: 0 0.5rem !important;
+    p { display: none; } // solo la lupa
+  }
+  .sidebar.left .darkmode,
+  .sidebar.left .readermode {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+  .sidebar.left .mobile-explorer {
+    padding: 2px !important;
+  }
+
+  // Encabezado de la nota: la ruta y las etiquetas se ocultan (la línea de navegación
+  // de cada nota y el menú ☰ ya permiten moverse); título y fecha más pequeños.
+  .breadcrumb-container,
+  .page-header .tags,
+  article > .tags {
+    display: none !important;
+  }
+  .article-title {
+    font-size: 1.35rem !important;
+    margin: 0.5rem 0 0 0 !important;
+    line-height: 1.25;
+  }
+  .content-meta {
+    font-size: 0.8rem;
+    margin: 0 0 0.5rem 0 !important;
+  }
+  .center > .page-header {
+    margin-top: 0.25rem !important;
+  }
+}

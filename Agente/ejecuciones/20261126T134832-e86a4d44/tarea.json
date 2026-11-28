@@ -1,0 +1,90 @@
+{
+  "id": "20261126T134832-e86a4d44",
+  "materia": "ia2",
+  "fecha_utc": "2026-11-26T13:48:32.129256+00:00",
+  "primaria": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "f3046d955934",
+      "ruta": "Humano/Materias/Inteligencia Artificial 2/Inteligencia Artificial.md",
+      "sha256": "b765b9cad8e213eba7fb0647d2ba41c1fce6e9532aafc0dd9b0a3443fcbe52ab",
+      "bytes": 1862,
+      "estado": "texto_markdown",
+      "caracteres": 1840,
+      "extraccion": "Agente/estado/ia2/texto/f3046d955934.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 01 Qué es la inteligencia artificial y organización del curso.md",
+      "sha256": "5c9c289819ab9d488f5394309c4b6293e5427c3c92f046d13bdfaffd207ed6db",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 02 Teorías del aprendizaje automático.md",
+      "sha256": "bef8c2d593b9e12f1842f845908261a184674399b85b8685b58dcb04c05de0e3",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 03 Redes neuronales y algoritmos genéticos.md",
+      "sha256": "d0ebafa17e2b8db079ae3f3997aadc8592a4d552422d8457397fdb4a7c6b25ee",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 04 Razonamiento con reglas y sistemas expertos.md",
+      "sha256": "baa3931f47d1a9699c2dd82bc2ae719ba90ef96654812f40fe31387a8fff6566",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 05 Razonamiento probabilístico y redes bayesianas.md",
+      "sha256": "49fc26bd78c5a6d1e49a34d9fb1a9a1cba9e4bd0e16f66a0431f84a88dfc4495",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/ia2/Apuntes/IA 2 - 06 Machine learning, deep learning y áreas aplicadas.md",
+      "sha256": "71d86d5eab33e642e686d7e15d2c28dcde79aa87d0676f171ce24de220e6708d",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/ia2/Observaciones/IA 2 - Observaciones.md",
+      "sha256": "919ae2a5c76fc843bfee234fbabc1e6cedbc1dc93dbd10b575cd5b088882d325",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/ia2/Practicas/IA 2 - Práctica.md",
+      "sha256": "9d5594cd733649818828f041685c5ac70213e3c74b4f45f8b3183f63080c0f3a",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/ia2/Simulacros/IA 2 - Simulacro.md",
+      "sha256": "a70595415676c7fcea249a91338298a27a67b356e78a8b2de1910e48005014dc",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/ia2/Soluciones/IA 2 - Soluciones.md",
+      "sha256": "9565d829e137112dddf81bd5749d515fffe59a798ed74bb0ec0fc8b09133f187",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,29 @@
+{
+  "fecha_utc": "2026-11-26T09:45:35.782903+00:00",
+  "resumen": "Apuntes mejorados por tema (12) integrando las 60 notas de ambos parciales, con correcciones y ampliaciones; productos de práctica reutilizados con nombres nuevos.",
+  "archivos": [
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 01 Fundamentos de Business Intelligence.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 02 Componentes, implementación y herramientas de BI.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 03 Tipos de datos y proceso de analítica.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 04 Minería de datos y descubrimiento de conocimiento.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 05 Data warehouse - arquitectura y modelo multidimensional.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 06 OLAP - operaciones, servidores y generalización.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 07 Calidad y preprocesamiento de datos.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 08 Big Data - concepto, 5 V y relación con BI.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 09 MapReduce.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 10 Hadoop, HDFS y YARN.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 11 Hive y Pig.md",
+    "Humano/Estudio/bi-bigdata/Apuntes/BI y Big Data - 12 Data lake y Big Data on-premise o en la nube.md",
+    "Humano/Estudio/bi-bigdata/Observaciones/BI y Big Data - Observaciones.md",
+    "Humano/Estudio/bi-bigdata/Practicas/BI y Big Data - Práctica.md",
+    "Humano/Estudio/bi-bigdata/Simulacros/BI y Big Data - Simulacro.md",
+    "Humano/Estudio/bi-bigdata/Soluciones/BI y Big Data - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/bi-bigdata/Apuntes/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Observaciones/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Practicas/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Simulacros/curso-integrado.md",
+    "Humano/Estudio/bi-bigdata/Soluciones/curso-integrado.md"
+  ]
+}

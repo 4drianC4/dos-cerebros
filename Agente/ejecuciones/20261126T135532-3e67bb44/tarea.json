@@ -1,0 +1,99 @@
+{
+  "id": "20261126T135532-3e67bb44",
+  "materia": "taller-grado-2",
+  "fecha_utc": "2026-11-26T13:55:32.505810+00:00",
+  "primaria": "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "c108f33312df",
+      "ruta": "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+      "sha256": "c82c13e0f65a62cbed25099c193a54ddd998d1aaf0df39b5d3bcdfab294eaf6c",
+      "bytes": 537,
+      "estado": "texto_markdown",
+      "caracteres": 534,
+      "extraccion": "Agente/estado/taller-grado-2/texto/c108f33312df.txt"
+    },
+    {
+      "id": "673ca1189ad3",
+      "ruta": "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+      "sha256": "b354f998e89b8c395a3c7a5627f7541f3e619f313442d012757cc528f8c4534d",
+      "bytes": 161,
+      "estado": "texto_markdown",
+      "caracteres": 158,
+      "extraccion": "Agente/estado/taller-grado-2/texto/673ca1189ad3.txt"
+    },
+    {
+      "id": "f33566080d88",
+      "ruta": "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+      "sha256": "e136aa41e05b108b67f2e98f955c53ccc7936ba2f5e1d667476010e1f5c25264",
+      "bytes": 1446,
+      "estado": "texto_markdown",
+      "caracteres": 1420,
+      "extraccion": "Agente/estado/taller-grado-2/texto/f33566080d88.txt"
+    },
+    {
+      "id": "06f1b057ab85",
+      "ruta": "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md",
+      "sha256": "ed34f0cd1ddfac75b198838b70552acfe7f7f5ba34f26a3c87e004f59a0f2397",
+      "bytes": 11640,
+      "estado": "texto_parcial_dibujo",
+      "caracteres": 555,
+      "extraccion": "Agente/estado/taller-grado-2/texto/06f1b057ab85.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación.md",
+      "sha256": "18686ecc43c4329a044551a07f8e988a504adff8eafd8a4b0441fcaba4481cda",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad.md",
+      "sha256": "77a5e8e2a894e6387238f3700898b3f6109a52a855272505d1f450cfca042941",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances.md",
+      "sha256": "05d49ce2883379a6f0023f7f17f423b82f52e539be459449bb4b972824d1406c",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - Observaciones.md",
+      "sha256": "3207f7b6ff0be912894c67af2d95a491aff0279dc65909705fe29cd055ad9c6c",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - Práctica.md",
+      "sha256": "de8bae117f3aa2490001aea79a2db3b34f8b5655dd6ad6390c52f635a8174de2",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/taller-grado-2/Simulacros/Taller de Grado 2 - Simulacro.md",
+      "sha256": "e1cfe81c599121b92b6fa8387ef6c7a2702357b67ae65ff997b80681ed33ab72",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - Soluciones.md",
+      "sha256": "6fc0ddc0e88bc4d494a906c26eac37a581de17960808667ef8d54a26e0bc7c7f",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

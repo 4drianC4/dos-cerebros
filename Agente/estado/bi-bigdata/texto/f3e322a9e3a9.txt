@@ -1,0 +1,63 @@
+# Introduccion a Apache Pig
+Apache Pig es una plataforma de alto nivel para crear programas que Ejecutan análisis de datos en grandes conjuntos de datos usando hadoop. Ofrece un lenguaje de scripting llamado Pig latín que simplifica el procesamiento de datos en entornos de Big Data. 
+# Arquitectura y conceptos básicos de Pig
+## Datos estructurados, no estructurados y semiestructurados
+Pig maneja diversos formatos de datos desde registros con Campos bien definidos hasta textos informatos y datos semi estructurados como Json. 
+## Almacenamiento de datos en hadoop
+Pig se integra perfectamente con el ecosistema de Hadoop, permitiendo el procesamiento de datos almacenados en hdfs, H base y otras fuentes. 
+## Pig latín
+es el lenguaje de escrito de Pig, que facilita la ejecución de tareas de etl y análisis de datos de manera declarativa.
+## Funciones y operadores
+Pig ofrece una amplia gama de funciones y operadores integrados para manipular y analizar datos.
+# Análisis de Datos con Pig
+## 1. Cargar y extraer datos
+Pig permite cargar datos de diversas fuentes, Como hdfs, H base y bases de datos relacionales, y extraer los resultados de análisis.
+## 2. Unir y agregar Datos
+Pig ofrece operaciones de Unión y agregación para combinar y resumir datos de múltiples Fuentes.
+## 3. Filtrado y Ordenación 
+Los datos pueden ser filtrados y ordenados de acuerdo a criterios específicos para facilitar el análisis.
+# Optimización y casos de uso de Pig
+## Optimización de Pig 
+puede ser optimizado Ajustando los flujos de datos, monitoreando el rendimiento Y utilizando técnicas de optimización del almacenamiento. 
+## Integración con otras herramientas
+Pig se integra con herramientas como Hadoop, Spark, hive y bases de datos NoSQL (mongodb, Apache, Cassandra, coachDB, neon4j, bd documentales, grafos) para ampliar sus capacidades de análisis. 
+## Casos de uso 
+Pig se utiliza en una amplia gama de casos de uso, Como análisis de registros, análisis de clientes, detección de fraude y análisis de redes sociales. 
+# Carga y Extracción de datos con Pig
+## 1. Cargar datos 
+Pig permite cargar datos de múltiples Fuentes, Como archivos planos, bases de datos relacionales y no sql, y procesarlos de manera eficiente. 
+## 2. Manipulación de datos 
+Pig ofrece ofrece operaciones de filtrado, ordenación, Unión y agregación para transformar y analizar los datos cargados. 
+## 3. Extracción desde resultados 
+Los resultados del Análisis pueden ser almacenados en diferentes formatos, Como archivos hdfs o bases de datos, para su posterior uso. 
+
+# Análisis avanzado con Pig
+## 1. Análisis de series temporales 
+Pig permite realizar análisis de series temporales, como la detención de tendencias y patrones estacionales.
+## 2. Análisis de sentimientos 
+Pig puede ser utilizado para analizar el sentimiento expresado en texto, como en datos de redes sociales.
+## 3. Minería de texto 
+Pig puede aplicar técnicas de minería de texto, Como la extracción de entidades y la clasificación de documentos.
+
+# Casos de uso de Pig
+## análisis de registros 
+Pig se utiliza para procesar y analizar grandes volúmenes de registros, Como logs de aplicaciones y eventos de sistemas. 
+## Análisis de clientes 
+Pig ayuda a las empresas a analizar el comportamiento y las preferencias de sus clientes a escala. 
+## Detección de fraude 
+Pig se emplea para detectar patrones de fraude en transacciones financieras y otros datos. 
+## Análisis de redes sociales 
+Pig se utiliza para analizar y extraer insight valiosos de datos de redes sociales. 
+# Recursos y comunidad de Pig
+## documentación
+La documentación oficial de Pig proporciona información detallada sobre el uso y la configuración de la herramienta. 
+## tutoriales y cursos
+Existen numerosos tutoriales y cursos en línea que ayudan a aprender Pig de manera práctica. 
+## Comunidad 
+La comunidad de Apache Pig ofrece foros, listas de correos y otros recursos para obtener soporte y compartir conocimientos. 
+# Diferencias entre Hive y Pig
+Hive y Pig son dos herramientas utilizadas en el ecosistema de Hadoop para procesar grandes volúmenes de datos, pero están diseñadas con propósitos y enfoques ligeramente diferentes.
+![[IMG-20240607-WA0008.jpg]]
+
+![[IMG-20240607-WA0009.jpg]]
+En resumen, Hive es más adecuado para usuarios que necesitan realizar consultas tipo sql sobre datos almacenados en hadoop y prefieren una sintaxis familiar. Por otro lado, Pig es mejor para desarrolladores y Data engineers que necesitan crear flujos de procesamiento de datos más complejos y están cómodos con un lenguaje de scripting específico que ofrece gran flexibilidad para manipular datos. Ambas herramientas son poderosas para procesar Big Data pero se adaptan a diferentes necesidades y habilidades de los usuarios. 

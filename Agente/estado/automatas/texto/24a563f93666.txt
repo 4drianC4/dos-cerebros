@@ -1,0 +1,101 @@
+S -> Sac
+S -> SSccA
+S -> ScSa
+S -> bbCB
+S -> bbcS
+A -> bbcS
+A -> BBBb
+A -> bAAA
+A -> bAc
+B -> ba
+A -> BccA
+B -> BBBa ^t3lWBEOc
+
+1. ordenar ^3dFrMcgU
+
+S -> Sac
+S -> SSccA
+S -> ScSa
+S -> bbCB
+S -> bbcS
+A -> bbcS
+A -> BBBb
+A -> bAAA
+A -> bAc
+A -> BccA
+B -> ba
+B -> BBBa ^TJ9wy4Wd
+
+2. identificar problemas
+
+Recursividad izquierda en S
+Factorizacion a izquierda en S
+Factorizacion a izquierda en A
+Recursividad izquierda en B ^AsDFiqlq
+
+S -> Sac
+S -> SSccA
+S -> ScSa
+S -> bbCB
+S -> bbcS
+A -> bbcS
+A -> BBBb
+A -> bAAA
+A -> bAc
+A -> BccA
+B -> ba
+B -> BBBa ^kRlmGRrs
+
+3. Recursividad a izquierda en S ^6xdGqqn2
+
+S -> bbcB
+S -> bbcS
+S -> bbcBZ
+S -> bbcSZ
+Z -> ac
+Z -> SccA
+Z -> cSa
+Z -> acZ
+Z -> SccAZ
+Z -> cSaZ ^5uEcLgZj
+
+S -> bbcX
+X -> B | S | BZ | SZ
+Z -> ac
+Z -> SccA
+Z -> cSa
+Z -> acZ
+Z -> SccAZ
+Z -> cSaZ ^6B2cCHOi
+
+2. ^sWBCMFgW
+
+S -> Signo? Digs R NT
+Signo -> - | +
+R -> . Digs
+NT -> E Signo? Dig Dig
+Digs -> Dig+
+Dig -> 0 | 1 | 2 | ... | 9
+
+(E es terminal) ^z38SXnv7
+
+data S = S1 Signo Digs R NT
+
+data  Signo = Signo1
+                | Signo2
+
+data R = R1 Digs
+
+data NT = NT1 Signo Dig Dig
+
+data Digs = Digs1 [Dig] ^onDtnHa3
+
+3.
+a) {E} u LL* = L*
+b) LL* = L+
+c) 0* = {E}
+
+4.
+S -> xSyS
+D -> ySxS
+S -> E ^JLoj4t1B

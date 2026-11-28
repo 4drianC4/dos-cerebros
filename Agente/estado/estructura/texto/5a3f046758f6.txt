@@ -1,0 +1,50 @@
+en que momento se definen el rango de indices? ^kM3cDHqU
+
+Se define en tiempo de compilacion -> arreglo estático
+"              " de ejecución ^mmXkFU0P
+
+int a[4]; ^fFXLBokg
+
+cuando la variable es creada -> Arreglo dinámico ^z4lEGYuw
+
+Se activa 
+el bloque ^pqn2qDgz
+
+v[m] ^5FTLv1yy
+
+0 ^5mncbduz
+
+m ^2nmk0afT
+
+.... ^oUIa043R
+
+1 ^z3nhPJue
+
+2 ^4tbwvnDo
+
+3 ^QfKfuTyf
+
+rango de índices NO es fijo ^Wu26nLmX
+
+los indices son de tipo entero y el rango de indices no esta definido ^U5rOpaIS
+
+declara v1 de tipo vector ^SpdVsNYS
+
+2.0 3.0 4.0 5.0 7.0 ^VeiCweYH
+
+1    2    3   4   5 ^57OOdR55
+
+define el procedimiento ^8jJHhmcr
+
+put = impresion
+begin = {
+end = } ^vEDlmn3D
+
+no define el tamaño ^AyD3HPjq
+
+v1 = {2.0, 3.0, 5.0, 7.0} ^zDxsfnJo
+
+v2 = {...}
+el tamaño de v2 es m ^Z0XOojA0
+
+este es el arreglo dinamico ^5An8i13r

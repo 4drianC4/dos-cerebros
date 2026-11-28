@@ -1,0 +1,17 @@
+T=SxS+(ZXY)xT ^nC9waTjx
+
+Una lista en funcional, pensamos primero en el caso base:
+ lista vacía y el caso recursivo ^YW1WBYH7
+
+constructores ^GRwumirZ
+
+producto
+cartesiano ^DgOr7Uuc
+
+(2, [1,3,4]) ^RrP5RyiZ
+
+#(S*)=#Unit+[#SX#(S*)]
+        = 1+[#Sx(1+[#Sx#(S*)]]
+lista indeterminada ^xnNAZ29e
+
+Lenguaje de programación multiparadigma ^UkySi89J

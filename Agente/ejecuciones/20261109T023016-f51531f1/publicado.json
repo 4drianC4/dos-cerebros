@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-09T02:41:17.986414+00:00",
+  "resumen": "Se generan cinco productos en español con integración temática del texto entregado, conservación de ejemplos, fórmulas y preguntas, y registro de contradicciones y límites visuales. La fuente principal es una extracción parcial de Excalidraw. No se usaron herramientas ni fuentes externas. El contenido generado está pendiente de revisión humana; esta respuesta no acredita validación ni publicación.",
+  "archivos": [
+    "Humano/Estudio/algoritmos/Apuntes/curso-integrado.md",
+    "Humano/Estudio/algoritmos/Observaciones/curso-integrado.md",
+    "Humano/Estudio/algoritmos/Practicas/curso-integrado.md",
+    "Humano/Estudio/algoritmos/Simulacros/curso-integrado.md",
+    "Humano/Estudio/algoritmos/Soluciones/curso-integrado.md"
+  ]
+}

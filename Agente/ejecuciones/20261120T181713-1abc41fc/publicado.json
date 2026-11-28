@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:27:37.086450+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo integrando dos capítulos y cuatro investigaciones de Robótica. Se marcan fechas y nombres dudosos como propuesta de IA pendiente de contrastar. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/robotica/Apuntes/curso-integrado.md",
+    "Humano/Estudio/robotica/Observaciones/curso-integrado.md",
+    "Humano/Estudio/robotica/Practicas/curso-integrado.md",
+    "Humano/Estudio/robotica/Simulacros/curso-integrado.md",
+    "Humano/Estudio/robotica/Soluciones/curso-integrado.md"
+  ]
+}

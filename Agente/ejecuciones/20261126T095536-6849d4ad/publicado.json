@@ -1,0 +1,23 @@
+{
+  "fecha_utc": "2026-11-26T09:55:36.296866+00:00",
+  "resumen": "Apuntes por tema (6) que desarrollan el temario de IA 2 (la fuente es solo el temario: el desarrollo está marcado como ampliación); productos de práctica reutilizados.",
+  "archivos": [
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 01 Qué es la inteligencia artificial y organización del curso.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 02 Teorías del aprendizaje automático.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 03 Redes neuronales y algoritmos genéticos.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 04 Razonamiento con reglas y sistemas expertos.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 05 Razonamiento probabilístico y redes bayesianas.md",
+    "Humano/Estudio/ia2/Apuntes/IA 2 - 06 Machine learning, deep learning y áreas aplicadas.md",
+    "Humano/Estudio/ia2/Observaciones/IA 2 - Observaciones.md",
+    "Humano/Estudio/ia2/Practicas/IA 2 - Práctica.md",
+    "Humano/Estudio/ia2/Simulacros/IA 2 - Simulacro.md",
+    "Humano/Estudio/ia2/Soluciones/IA 2 - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/ia2/Apuntes/curso-integrado.md",
+    "Humano/Estudio/ia2/Observaciones/curso-integrado.md",
+    "Humano/Estudio/ia2/Practicas/curso-integrado.md",
+    "Humano/Estudio/ia2/Simulacros/curso-integrado.md",
+    "Humano/Estudio/ia2/Soluciones/curso-integrado.md"
+  ]
+}

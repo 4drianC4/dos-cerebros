@@ -1,0 +1,247 @@
+{
+  "id": "20261109T025352-16495977",
+  "materia": "algoritmos",
+  "fecha_utc": "2026-11-09T02:53:52.540624+00:00",
+  "primaria": "Material/Carrera/Algoritmos/Teoria/9.2 Divide para vencer.md",
+  "modo": "correccion",
+  "fuentes": [
+    {
+      "id": "5941bd996762",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica segundo parcial/Problemas Resueltos.md",
+      "sha256": "06d4283916c47c4924671819d939bc37e9a21f8f606901500558007eb05eb34d",
+      "bytes": 23316,
+      "estado": "texto_markdown",
+      "caracteres": 22956,
+      "extraccion": "Agente/estado/algoritmos/texto/5941bd996762.txt"
+    },
+    {
+      "id": "aaa9cb8d6dbf",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/0. Index Apuntes para el parcial.md",
+      "sha256": "1fa00135f2ddebbd874f09b9972c38a9e893a5694bb69c6ca1621df1688d79e2",
+      "bytes": 642,
+      "estado": "texto_markdown",
+      "caracteres": 628,
+      "extraccion": "Agente/estado/algoritmos/texto/aaa9cb8d6dbf.txt"
+    },
+    {
+      "id": "21a16f177710",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/1. Guía de Estudio de Grafos.md",
+      "sha256": "c27b04df7d8f1773bffb35f602eb0a04333c191e672bf25d95fc70fa6c79c24d",
+      "bytes": 7094,
+      "estado": "texto_markdown",
+      "caracteres": 6976,
+      "extraccion": "Agente/estado/algoritmos/texto/21a16f177710.txt"
+    },
+    {
+      "id": "e629ac78c905",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/2. Cadenas.md",
+      "sha256": "d3ef1260cc7c9f4d4d50efe19fff894857dab338ddc3c60c6bfd7baa0dfbba21",
+      "bytes": 8958,
+      "estado": "texto_markdown",
+      "caracteres": 8822,
+      "extraccion": "Agente/estado/algoritmos/texto/e629ac78c905.txt"
+    },
+    {
+      "id": "5987119660b0",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/3. Optimización Estratégica de Capacidades mediante el Teorema Max-Flujo Min-Cut.md",
+      "sha256": "63de113eaaaec820ecb4fb7d612c2ce5f9ae1ac33ffd2ee14baadc3766d443ae",
+      "bytes": 8113,
+      "estado": "texto_markdown",
+      "caracteres": 7974,
+      "extraccion": "Agente/estado/algoritmos/texto/5987119660b0.txt"
+    },
+    {
+      "id": "6ce8019ce4c8",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/4. Flujos Máximos y el Método de Ford-Fulkerson en Redes de Transporte.md",
+      "sha256": "96bc8a6293891218f43698fbce212feb07d2042e37af52493cbc4c8b22c15637",
+      "bytes": 6333,
+      "estado": "texto_markdown",
+      "caracteres": 6247,
+      "extraccion": "Agente/estado/algoritmos/texto/6ce8019ce4c8.txt"
+    },
+    {
+      "id": "781ddd05115d",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/5. Informe de Briefing Fundamentos y Aplicación de la Programación Lineal.md",
+      "sha256": "332552bbc7c17b913c88bf1c05c8569ceac36c4043ea2ad31dcd2f372703489d",
+      "bytes": 4291,
+      "estado": "texto_markdown",
+      "caracteres": 4218,
+      "extraccion": "Agente/estado/algoritmos/texto/781ddd05115d.txt"
+    },
+    {
+      "id": "f35d2a9681c9",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/6. Guía de Estudio Fundamentos de la Programación Lineal.md",
+      "sha256": "bb8220c3ae8c954e203374ea9534eefa6a65263350c7cf95b45a8dceb24ea071",
+      "bytes": 6601,
+      "estado": "texto_markdown",
+      "caracteres": 6450,
+      "extraccion": "Agente/estado/algoritmos/texto/f35d2a9681c9.txt"
+    },
+    {
+      "id": "f72c81da3ffa",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/7. Geometría Computacional Fundamentos, Algoritmos y Aplicaciones.md",
+      "sha256": "d8fd0598d990d9695e055bc2ebb904cb49b92592f06a51eb46e83d3b4f2fde1e",
+      "bytes": 6954,
+      "estado": "texto_markdown",
+      "caracteres": 6830,
+      "extraccion": "Agente/estado/algoritmos/texto/f72c81da3ffa.txt"
+    },
+    {
+      "id": "62405493e3b0",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/8. Guía de Estudio Geometría Computacional.md",
+      "sha256": "e01d8b7cb5cf6e9a8426837b619c17e18b31d5cbb069920c3aea3916ba5f2832",
+      "bytes": 7591,
+      "estado": "texto_markdown",
+      "caracteres": 7417,
+      "extraccion": "Agente/estado/algoritmos/texto/62405493e3b0.txt"
+    },
+    {
+      "id": "1a0a7947fb4e",
+      "ruta": "Material/Carrera/Algoritmos/Practica para parciales/Practica tercer parcial/Grafos.md",
+      "sha256": "c41a20c741da092c512f228a2ba55536e66bc5c404fc89cb28e7c2dd31102c02",
+      "bytes": 4932,
+      "estado": "texto_markdown",
+      "caracteres": 4860,
+      "extraccion": "Agente/estado/algoritmos/texto/1a0a7947fb4e.txt"
+    },
+    {
+      "id": "b83dae360660",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/1. Correctitud.md",
+      "sha256": "af53bd84dcc7613ca5217fd70e217d6643c4ee7d8b6917e40cecf51eab2fdead",
+      "bytes": 3342,
+      "estado": "texto_markdown",
+      "caracteres": 3297,
+      "extraccion": "Agente/estado/algoritmos/texto/b83dae360660.txt"
+    },
+    {
+      "id": "4f95c4faa817",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/10.1 String Matching.md",
+      "sha256": "94cee7bd0b5ae4673d30fa51256cc6ec584a345fe37ef7a6128042422835a04b",
+      "bytes": 3202,
+      "estado": "texto_markdown",
+      "caracteres": 3178,
+      "extraccion": "Agente/estado/algoritmos/texto/4f95c4faa817.txt"
+    },
+    {
+      "id": "7595f22ed601",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/10.2 String Matching.md",
+      "sha256": "bcf48ea02368616e15b80ca79d8c479a5fbeefa784f9eea49ef450578d73d8bc",
+      "bytes": 201,
+      "estado": "texto_markdown",
+      "caracteres": 196,
+      "extraccion": "Agente/estado/algoritmos/texto/7595f22ed601.txt"
+    },
+    {
+      "id": "5ca82c34a21d",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/11.1 Geometría computacional.md",
+      "sha256": "a1a4f2a84e9d143f8807575acb9850e04ad3cb520bc8e67c1f086989d40af001",
+      "bytes": 1099,
+      "estado": "texto_markdown",
+      "caracteres": 1081,
+      "extraccion": "Agente/estado/algoritmos/texto/5ca82c34a21d.txt"
+    },
+    {
+      "id": "f9b5c2c50118",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/2. Eficiencia.md",
+      "sha256": "cec8fa3fea46d65c598e3d9c9821531e37cfe9a6e458262e00706fffea970466",
+      "bytes": 457,
+      "estado": "texto_markdown",
+      "caracteres": 451,
+      "extraccion": "Agente/estado/algoritmos/texto/f9b5c2c50118.txt"
+    },
+    {
+      "id": "e8b30c6b2874",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/8. Búsquedas y Ordenamiento.md",
+      "sha256": "a23742762042a2fa3cbf28e77e2750d1ba19515ed8b3f7fc37c2ff3311a5c21c",
+      "bytes": 3927,
+      "estado": "texto_markdown",
+      "caracteres": 3889,
+      "extraccion": "Agente/estado/algoritmos/texto/e8b30c6b2874.txt"
+    },
+    {
+      "id": "53f685b11565",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/9.1 Busqueda Exaustiva.md",
+      "sha256": "8b92ce2b44ebb86d18a8315ec2d3e9ad4acb89ef75645a95aba5e7d258268119",
+      "bytes": 1816,
+      "estado": "texto_markdown",
+      "caracteres": 1784,
+      "extraccion": "Agente/estado/algoritmos/texto/53f685b11565.txt"
+    },
+    {
+      "id": "1e941ba114eb",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/9.2 Divide para vencer.md",
+      "sha256": "06aad8c11d27e1f3accab71c36ff09f66d5a5de724edbf809d13cb31cb7d29f3",
+      "bytes": 1783,
+      "estado": "texto_markdown",
+      "caracteres": 1759,
+      "extraccion": "Agente/estado/algoritmos/texto/1e941ba114eb.txt"
+    },
+    {
+      "id": "59d40c80607c",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/9.3 Algoritmos Avaros (Greedy Algorithms).md",
+      "sha256": "2e5e359550d71f6851415e372b87c822846bf978cfa9a58ff1ce3dcf51e3d48a",
+      "bytes": 1497,
+      "estado": "texto_markdown",
+      "caracteres": 1468,
+      "extraccion": "Agente/estado/algoritmos/texto/59d40c80607c.txt"
+    },
+    {
+      "id": "40045fa11895",
+      "ruta": "Material/Carrera/Algoritmos/Teoria/9.4 Programación Dinámica.md",
+      "sha256": "fb915a9c8a469071abbcc0a6575ec07adfbdec73fe77f7f889fc18b6ffaaa77b",
+      "bytes": 1819,
+      "estado": "texto_markdown",
+      "caracteres": 1785,
+      "extraccion": "Agente/estado/algoritmos/texto/40045fa11895.txt"
+    },
+    {
+      "id": "89e713f77ebd",
+      "ruta": "Material/Carrera/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/Ejercicio Recursivo.md",
+      "sha256": "e966abf57e2a8d37ffa4d04c0a0c69c0f775185ee18517b9cf7b2b09ee6021f3",
+      "bytes": 1834,
+      "estado": "texto_markdown",
+      "caracteres": 1824,
+      "extraccion": "Agente/estado/algoritmos/texto/89e713f77ebd.txt"
+    },
+    {
+      "id": "4164952d820e",
+      "ruta": "Material/Carrera/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/For y For.md",
+      "sha256": "4cbd0ef97bfe9f79a263c6067d8b03ba5a48065eb01540abb968272c06aaf5e0",
+      "bytes": 1459,
+      "estado": "texto_markdown",
+      "caracteres": 1438,
+      "extraccion": "Agente/estado/algoritmos/texto/4164952d820e.txt"
+    },
+    {
+      "id": "ff329c3f022b",
+      "ruta": "Material/Carrera/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/While y For.md",
+      "sha256": "7a35e99a4cc1774a9bd68da98e7272f23de7933246ff3b59cb435c53d0039f10",
+      "bytes": 3461,
+      "estado": "texto_markdown",
+      "caracteres": 3387,
+      "extraccion": "Agente/estado/algoritmos/texto/ff329c3f022b.txt"
+    },
+    {
+      "id": "59d05227f3c4",
+      "ruta": "Material/Carrera/Algoritmos/examenesPasados/PP/Algoritmos Avanzados/While y While.md",
+      "sha256": "55d9d9a3dd1316b57af4e73fd0634f527f1a9f2886b3f565ebbd35b53e32c672",
+      "bytes": 2153,
+      "estado": "texto_markdown",
+      "caracteres": 2082,
+      "extraccion": "Agente/estado/algoritmos/texto/59d05227f3c4.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/algoritmos/Apuntes/Concepto - Divide para vencer.md",
+      "sha256": "76bf3371880ce07d9b694e34e64781e5e820ff2b8f705f9357605ed2740a4055"
+    }
+  ],
+  "comentario": {
+    "ruta": "Humano/Comentarios/C-218e4d1df3.md",
+    "sha256": "61ade2a1f7467249272504375d33dbf79bf5b015e72c8d9e885d05c2931a1443",
+    "texto": "DEMOSTRACIÓN TÉCNICA creada durante la preparación del prototipo, no comentario real del estudiante. Añade un ejemplo paso a paso de cómo combinar [1,4] y [2,3] en MergeSort. Identifica el ejemplo como propuesta de IA y conserva las secciones y enlaces existentes."
+  },
+  "criterios_sha256": "65a42fc77c508eb4b24e75e05909c4da79ed40e57d5d646ac1b5c8cf665078d9"
+}

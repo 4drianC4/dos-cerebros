@@ -1,0 +1,133 @@
+{
+  "id": "20261126T095308-e3182189",
+  "materia": "simulacion",
+  "fecha_utc": "2026-11-26T09:53:08.994695+00:00",
+  "primaria": "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "3ec9c0aa616b",
+      "ruta": "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+      "sha256": "a34aebbe14c6c4902177041cdd0403ee1e90f7655f9243b2e54a3960fcd2683f",
+      "bytes": 706,
+      "estado": "texto_markdown",
+      "caracteres": 693,
+      "extraccion": "Agente/estado/simulacion/texto/3ec9c0aa616b.txt"
+    },
+    {
+      "id": "8f8eb9d19855",
+      "ruta": "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md",
+      "sha256": "188151be9e82fda7a6fa730ec4f36b79c0609a764ee5378353507232926a4faa",
+      "bytes": 999,
+      "estado": "texto_markdown",
+      "caracteres": 987,
+      "extraccion": "Agente/estado/simulacion/texto/8f8eb9d19855.txt"
+    },
+    {
+      "id": "54c37816a07c",
+      "ruta": "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md",
+      "sha256": "6d1c7bc99cfa0f4edd66062f557560f69442dc7fc15e216fc3b5fb63733faaf3",
+      "bytes": 1007,
+      "estado": "texto_markdown",
+      "caracteres": 993,
+      "extraccion": "Agente/estado/simulacion/texto/54c37816a07c.txt"
+    },
+    {
+      "id": "579658f1b749",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md",
+      "sha256": "1cf1139441ecaa6636831bc899b6a1bec25769ec7eb808799d849a23b5804db5",
+      "bytes": 818,
+      "estado": "texto_markdown",
+      "caracteres": 808,
+      "extraccion": "Agente/estado/simulacion/texto/579658f1b749.txt"
+    },
+    {
+      "id": "3a45daa5caf8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md",
+      "sha256": "ab07928c4c3d0d08e53f1eb5b5640e7c48adb86b98154dcb3fa7f0f695192082",
+      "bytes": 238,
+      "estado": "texto_markdown",
+      "caracteres": 235,
+      "extraccion": "Agente/estado/simulacion/texto/3a45daa5caf8.txt"
+    },
+    {
+      "id": "dfb686df3523",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 2.md",
+      "sha256": "afc4de5fdfd0ad160dd99497a47c0491771aef2f2819db6b3e043037c9ca8b28",
+      "bytes": 2316,
+      "estado": "texto_markdown",
+      "caracteres": 2290,
+      "extraccion": "Agente/estado/simulacion/texto/dfb686df3523.txt"
+    },
+    {
+      "id": "9160478018e8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 3.md",
+      "sha256": "0b138e7af233fcffbc78ebd9bcacc2c1d267d50b87045a3c7ea5de23f323654a",
+      "bytes": 1453,
+      "estado": "texto_markdown",
+      "caracteres": 1442,
+      "extraccion": "Agente/estado/simulacion/texto/9160478018e8.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/simulacion/Apuntes/curso-integrado.md",
+      "sha256": "7e54c24b2ed58a6d8086623c891bbc522572d2922ef01cf674a4294f21233e01"
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/simulacion/Observaciones/Simulación - Observaciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/simulacion/Observaciones/curso-integrado.md",
+      "sha256": "0a5c9f11e98a66c7081b77be9cf4fe60575871c083168599920fa869007c7be0",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/simulacion/Practicas/Simulación - Práctica.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/simulacion/Practicas/curso-integrado.md",
+      "sha256": "d2adf4e021e71830d3def467444641a8b50fd77964c0e5e8b2e3343c29929fbb",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/simulacion/Simulacros/Simulación - Simulacro.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/simulacion/Simulacros/curso-integrado.md",
+      "sha256": "e9dac190173054ee70a029798f5c44b694f04cffec33060b69b41b44226f0bba",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/simulacion/Soluciones/Simulación - Soluciones.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/simulacion/Soluciones/curso-integrado.md",
+      "sha256": "c95e4cfe1220f1d1b675705d2c2fd1a90cb1abda0daa5a552c63d8c1aba764bd",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "5f89dd633bbed76b401b79af5900cd0804b4ed6f4fe9f3da67cddc2c11d30708",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,149 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Representar texto con vectores",
+      "contenido": "## Por qué vectores\nLos modelos solo operan con números. Los **vectores** son **representaciones numéricas** de los datos: la forma de **traducir la información a un lenguaje que el modelo entienda**.\n\n## Definición\n- En física: cantidad con **magnitud y dirección**.\n- En álgebra: una **matriz de escalares** de una fila o una columna (1 × n o n × 1).\n- En PLN ➕: cada documento (o palabra) es un punto `v = (v₁, …, vₙ)` en un espacio de n dimensiones; cada dimensión representa una característica (por ejemplo, una palabra del vocabulario).\n\n## Utilidad en PLN\n- **Separar o clasificar textos** con una frontera definida en el espacio vectorial (spam / no spam).\n- **Agrupar documentos** parecidos (noticias del mismo tema quedan cerca).\n- ➕ Buscar documentos relevantes para una consulta (la consulta también se vuelve vector).\n\n## ➕ Similitud entre vectores\n**Similitud del coseno:** `cos(a, b) = (a · b) / (‖a‖ · ‖b‖)`\n- 1: misma dirección (mismo contenido proporcional).\n- 0: ortogonales (no comparten palabras, con conteos no negativos).\nSe prefiere al producto punto porque no depende de la **longitud** del documento.\n\nEjemplo: `a = (1, 1, 0)`, `b = (1, 0, 1)` → `a · b = 1`; `‖a‖ = ‖b‖ = √2` → `cos = 1/2 = 0,5`.\n\n**Distancia euclidiana:** `√Σ (aᵢ − bᵢ)²`; sensible a la longitud del texto.\n\n## ➕ Representaciones dispersas y densas\n| | Dispersa (one-hot, bolsa de palabras) | Densa (embeddings) |\n|---|---|---|\n| Dimensión | tamaño del vocabulario (miles) | 100–1000 |\n| Valores | casi todo ceros | todos con valor |\n| Significado | no capta sinónimos | palabras parecidas quedan cerca |\nLos temas 03 y 04 desarrollan cada una.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Tokenización y normalización",
+      "contenido": "## Tokenización\nProceso de **dividir un texto en partes pequeñas** (**tokens**) para comprender mejor el lenguaje. Es el primer paso de casi todo procesamiento.\n\n| Tipo | Ejemplo | Ventaja | Desventaja |\n|---|---|---|---|\n| **Por palabras** | `hola`, `mundo`, `a`, `veces` | tokens con significado | vocabulario enorme; palabras desconocidas |\n| **Por caracteres** | `a`, `b`, `c`, `1`, `!`, `=` | vocabulario mínimo, sin desconocidas | secuencias muy largas; poco significado por token |\n| **Por subpalabras** | `automóvil` → `auto` + `móvil` | equilibrio; maneja palabras nuevas | tokens menos intuitivos |\n\n➕ Detalles prácticos: signos de puntuación como tokens propios (`¡Hola, mundo!` → `¡`, `Hola`, `,`, `mundo`, `!`), contracciones, números, emojis, URLs.\n➕ Las subpalabras se aprenden con algoritmos como **BPE** (*byte pair encoding*: fusionar repetidamente el par de símbolos más frecuente) o **WordPiece**; son las que usan los modelos tipo transformer. Ejemplo: `desordenadamente` → `des` + `orden` + `ada` + `mente`.\n\n## ➕ Normalización\nReducir variantes superficiales para que «Casa», «casa» y «CASA» cuenten igual:\n- **Minúsculas.**\n- Quitar **signos** y, a veces, **tildes**.\n- **Stopwords:** eliminar palabras muy frecuentes y poco informativas (el, la, de, y). Cuidado: en análisis de sentimiento, «no» es importante.\n- **Stemming:** recortar a la raíz (`corriendo`, `corrí` → `corr`); rápido pero tosco.\n- **Lematización:** llevar a la forma de diccionario (`corrí` → `correr`; `mejores` → `bueno`); más precisa, necesita análisis morfológico.\n\n## ➕ Pipeline típico\n```python\nimport re\ntexto = \"¡Los perros corren rápido! El perro corre.\"\ntokens = re.findall(r\"\\w+\", texto.lower())\nstop = {\"los\", \"el\"}\ntokens = [t for t in tokens if t not in stop]\n# ['perros', 'corren', 'rápido', 'perro', 'corre']\n```\nCon un lematizador (spaCy): `['perro', 'correr', 'rápido', 'perro', 'correr']`.\n\n## ➕ N-gramas\nSecuencias de n tokens consecutivos. Bigramas de «me gusta el café»: `me gusta`, `gusta el`, `el café`. Recuperan algo del **orden** que la bolsa de palabras pierde (tema 03).",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Bolsa de palabras, método de conteo y TF-IDF",
+      "contenido": "## Bolsa de palabras (Bag of Words, BoW)\nTécnica que **transforma texto en números**: cada documento se representa por las palabras que contiene, **sin considerar el orden**. Sirve para buscar palabras y comparar documentos.\n\n## Método de conteo\nConvierte texto en vectores donde **cada palabra del vocabulario es una dimensión**; el valor es cuántas veces aparece. El **tamaño del vocabulario** determina la **dimensión** de los vectores.\n\n### Ejemplo\nD1 = «el gato come», D2 = «el perro come el hueso». Vocabulario ordenado: `[come, el, gato, hueso, perro]`.\n| | come | el | gato | hueso | perro |\n|---|---:|---:|---:|---:|---:|\n| D1 | 1 | 1 | 1 | 0 | 0 |\n| D2 | 1 | 2 | 0 | 1 | 1 |\n\n**Pérdida del orden:** «el perro come el hueso» y «el hueso come el perro» tienen el **mismo vector**, aunque significan cosas distintas.\n\n> [!warning] Precisión\n> La nota dice que en la bolsa de palabras «un conjunto de palabras se transforma en números diferentes» y que el conteo «sirve para procesar el tamaño del vocabulario». Más preciso: **cada palabra del vocabulario ocupa una posición fija** del vector y su valor es la frecuencia; el tamaño del vocabulario es la **dimensión** del vector. El método de conteo es una forma de **construir** la bolsa de palabras.\n\n➕ Variantes: **binaria** (1 si aparece, 0 si no) y **frecuencia normalizada** (conteo / total de palabras del documento).\n\n## ➕ TF-IDF\nLas palabras que aparecen en casi todos los documentos («el») no ayudan a distinguirlos. TF-IDF pondera:\n- `tf(t, d)`: frecuencia del término t en el documento d.\n- `idf(t) = log(N / df(t))`: N documentos, df = cuántos contienen t.\n- `tfidf(t, d) = tf(t, d) · idf(t)`.\nEn el ejemplo (N = 2): «el» y «come» aparecen en ambos → idf = log(2/2) = 0 → peso 0. «gato» solo en D1 → idf = log 2 ≈ 0,69 (logaritmo natural).\n\n## ➕ Limitaciones de BoW y TF-IDF\n1. Pierden el **orden** (se mitiga con n-gramas).\n2. Vectores **enormes y dispersos**.\n3. No captan **sinónimos**: «auto» y «coche» son dimensiones distintas sin relación.\nEstas limitaciones motivan los **embeddings** (tema 04).\n\n## ➕ En código\n```python\nfrom sklearn.feature_extraction.text import CountVectorizer, TfidfVectorizer\ndocs = [\"el gato come\", \"el perro come el hueso\"]\ncv = CountVectorizer(); X = cv.fit_transform(docs)\nprint(cv.get_feature_names_out(), X.toarray())\n```",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Embeddings y modelos de lenguaje",
+      "contenido": "> [!note] Este tema no está en la nota de clase; amplía hacia dónde lleva lo visto (vectores, tokens, bolsa de palabras) ➕.\n\n## Embeddings de palabras\nVectores **densos** (por ejemplo, de 300 dimensiones) aprendidos de grandes corpus, donde palabras usadas en contextos parecidos quedan **cerca**. Hipótesis distribucional: «conocerás una palabra por las compañías que frecuenta» (Firth).\n- **Word2Vec** (2013): predice palabras vecinas (skip-gram) o la palabra central (CBOW).\n- **GloVe:** a partir de estadísticas de coocurrencia.\n- **FastText:** usa subpalabras, así representa palabras nuevas.\nPropiedad famosa: `rey − hombre + mujer ≈ reina` (las relaciones se vuelven direcciones del espacio).\n\n## Embeddings contextuales y transformers\nEn Word2Vec «banco» tiene un único vector (de sentarse o de dinero). Los modelos **contextuales** (ELMo, **BERT**) dan un vector distinto según la oración. Se basan en el **transformer** (2017) y su mecanismo de **atención**, que pondera qué otras palabras importan para interpretar cada una.\n\n## Modelos de lenguaje\nEstiman la probabilidad de la siguiente palabra (token) dado el contexto: `P(wₙ | w₁ … wₙ₋₁)`.\n- Clásicos: **n-gramas** con conteos (`P(café | el) = conteo(el café) / conteo(el)`).\n- Neuronales: RNN, LSTM y hoy **modelos de lenguaje grandes** (GPT, Claude, Llama), entrenados con enormes corpus de **tokens de subpalabras** (tema 02).\n\n## Tareas de PLN\nClasificación de texto (spam, sentimiento), reconocimiento de entidades (personas, lugares), traducción automática, resumen, respuesta a preguntas, chatbots, búsqueda semántica (comparar embeddings con la similitud del coseno del tema 01).\n\n## Del curso a la práctica\n| Paso | Clase | Hoy |\n|---|---|---|\n| Dividir texto | tokenización por palabras | subpalabras (BPE) |\n| Representar | bolsa de palabras / conteo | embeddings contextuales |\n| Comparar | vectores de conteo | coseno entre embeddings |",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Representar texto con vectores",
+      "contenido": "## Ideas clave\n- Los algoritmos trabajan con números: para procesar texto hay que **representarlo como vectores**.\n- Un vector de una palabra o documento es una lista de números; cada posición corresponde a una dimensión (una palabra del vocabulario, o una característica aprendida).\n- **Similitud del coseno:** `cos(a, b) = a·b / (‖a‖ ‖b‖)`; mide el ángulo entre vectores, sin importar su longitud. Para conteos (no negativos) va de 0 a 1.\n- Representaciones **dispersas** (one-hot, conteos: muchas dimensiones, casi todo ceros) frente a **densas** (embeddings: pocas dimensiones, todas con valores, capturan significado).\n\n## Confusiones y errores frecuentes\n- Usar la distancia euclidiana para comparar documentos de distinta longitud (un documento largo parece lejano aunque trate lo mismo).\n- Creer que en one-hot «perro» y «gato» son parecidos: todos los vectores one-hot son ortogonales.\n- Confundir la dimensión del vector con el número de documentos.\n\n## Lo que el original deja flojo\nLa nota de clase introduce la idea de vector; la similitud y las representaciones densas las añadió el apunte. PLN tiene poco material de clase: revisa esta materia con más cuidado.\n\n## Conexiones\n- Tema 03: BoW y TF-IDF producen vectores dispersos. Tema 04: embeddings densos.\n- IHC, tema 06: los buscadores comparan vectores.\n\n## Autoevaluación rápida\n1. ¿Por qué hay que vectorizar el texto?\n2. ¿Qué mide la similitud del coseno?\n3. ¿Qué problema tiene la representación one-hot?",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Tokenización y normalización",
+      "contenido": "## Ideas clave\n- **Tokenizar** es dividir el texto en unidades (tokens): palabras, signos, subpalabras o caracteres.\n- **Normalizar** reduce la variación: minúsculas, quitar tildes (con cuidado), números y signos, **palabras vacías** (stopwords), **stemming** (cortar a la raíz: «corriendo» → «corr») y **lematización** (forma de diccionario: «corriendo» → «correr»).\n- Pipeline típico: limpieza → tokenización → normalización → representación (BoW, TF-IDF, embeddings).\n- **N-gramas:** secuencias de `n` tokens consecutivos; capturan algo de orden («no bueno»). Un texto de `N` tokens tiene `N − n + 1` n-gramas.\n\n## Confusiones y errores frecuentes\n- Quitar las stopwords siempre: en análisis de sentimiento, «no» cambia el sentido.\n- Confundir stemming con lematización.\n- Quitar tildes en español sin pensar: «papá» y «papa» son palabras distintas.\n\n## Lo que el original deja flojo\nLa clase menciona la tokenización; la normalización, el pipeline y los n-gramas son añadidos del apunte.\n\n## Conexiones\n- Tema 03: los tokens normalizados forman el vocabulario de BoW.\n- Tema 04: los transformers usan tokenización por subpalabras.\n\n## Autoevaluación rápida\n1. ¿Qué diferencia hay entre stemming y lematización?\n2. ¿Cuántos bigramas tiene una frase de 6 palabras?\n3. ¿Cuándo no conviene quitar las stopwords?",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Bolsa de palabras, método de conteo y TF-IDF",
+      "contenido": "## Ideas clave\n- **Bolsa de palabras (BoW):** cada documento es un vector con una posición por palabra del vocabulario; se ignora el orden.\n- **Método de conteo:** el valor es cuántas veces aparece la palabra (o 0/1 en la versión binaria).\n- **TF-IDF:** pondera cada palabra por su frecuencia en el documento (**TF**) y por su rareza en la colección (**IDF** `= log(N / df)`). Las palabras que aparecen en todos los documentos pesan 0.\n- Limitaciones: ignora el orden y el contexto, vocabularios enormes y dispersos, no captura sinónimos.\n\n## Confusiones y errores frecuentes\n- Calcular IDF con el número de apariciones totales en lugar del número de **documentos** que contienen la palabra.\n- Olvidar que la base del logaritmo cambia los valores, pero no el orden.\n- Creer que TF-IDF entiende el significado: solo pondera coincidencias.\n\n## Lo que el original deja flojo\nEl ejemplo de conteo es de clase; TF-IDF y el código los añadió el apunte. La práctica incluye un cálculo completo.\n\n## Conexiones\n- Tema 02: el vocabulario sale del pipeline de normalización. Tema 04: los embeddings resuelven sinónimos.\n\n## Autoevaluación rápida\n1. ¿Qué información pierde la bolsa de palabras?\n2. ¿Cuánto vale el IDF de una palabra que aparece en todos los documentos?\n3. ¿Qué es `df` en la fórmula de IDF?",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Embeddings y modelos de lenguaje",
+      "contenido": "## Ideas clave\n- **Embeddings de palabras** (word2vec, GloVe, fastText): vectores densos aprendidos de modo que palabras que aparecen en contextos parecidos queden cerca (hipótesis distribucional). Permiten analogías: `rey − hombre + mujer ≈ reina`.\n- word2vec: **CBOW** (predice la palabra a partir del contexto) y **skip-gram** (predice el contexto a partir de la palabra).\n- **Embeddings contextuales** (ELMo, BERT, GPT): el vector depende de la oración; «banco» tiene vectores distintos en «banco de peces» y «banco financiero». Los **transformers** usan **atención** para relacionar todas las palabras.\n- **Modelo de lenguaje:** asigna probabilidad a secuencias o predice la siguiente palabra. Los n-gramas estiman `P(wᵢ | wᵢ₋₁)` con conteos; los grandes modelos actuales usan transformers.\n- Tareas: clasificación, análisis de sentimiento, reconocimiento de entidades, traducción, resumen, preguntas y respuestas.\n\n## Confusiones y errores frecuentes\n- Creer que word2vec distingue los sentidos de una palabra polisémica (asigna un solo vector).\n- Pensar que un modelo de lenguaje «sabe» lo que dice: predice texto probable y puede inventar datos.\n- Olvidar el suavizado en los modelos de n-gramas (un bigrama no visto da probabilidad 0).\n\n## Lo que el original deja flojo\nLa clase llega a la idea de embedding; los transformers y modelos de lenguaje son ampliación del apunte.\n\n## Conexiones\n- Tema 01: vectores densos. IA 2, tema 06: deep learning.\n\n## Autoevaluación rápida\n1. ¿Qué dice la hipótesis distribucional?\n2. ¿Qué diferencia hay entre CBOW y skip-gram?\n3. ¿Por qué BERT resuelve mejor la polisemia que word2vec?",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Representar texto con vectores",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● One-hot\nCon el vocabulario `[gato, perro, come, duerme]`, escribe los vectores one-hot de cada palabra. ¿Cuál es la similitud del coseno entre «gato» y «perro»?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Coseno\nCalcula la similitud del coseno entre `a = (1, 2, 0)` y `b = (2, 1, 1)`, y entre `a` y `c = (2, 4, 0)`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Coseno o euclidiana\nUn documento A tiene los conteos `(1, 1, 0)` y un documento B, diez veces más largo, `(10, 10, 0)`. Calcula la distancia euclidiana y el coseno. ¿Cuál refleja mejor que tratan el mismo tema?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Dispersa o densa\nCompara una representación de conteos con un vocabulario de 50 000 palabras y un embedding de 300 dimensiones: tamaño, significado y palabras fuera del vocabulario.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Tokenización y normalización",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Pipeline\nAplica minúsculas, tokenización por palabras y eliminación de signos y stopwords (`el, la, de, en, y, a, los`) a: «Los estudiantes de la UMSA llegaron a la Biblioteca y estudiaron en grupo.»\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Stemming y lematización\nDa el resultado aproximado de stemming y de lematización para: corriendo, corrieron, mejores, estudiantes, fue.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● N-gramas\nEscribe los bigramas y trigramas de «el gato no come pescado». ¿Cuántos hay de cada uno?\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Decisiones según la tarea\nPara (a) un clasificador de temas de noticias y (b) un analizador de sentimiento de reseñas, decide si quitas stopwords, si usas n-gramas y si lematizas. Justifica.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Bolsa de palabras, método de conteo y TF-IDF",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Matriz de conteo\nDocumentos: d1 «el gato come», d2 «el perro come», d3 «el gato duerme». Construye el vocabulario y la matriz de conteo.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● TF-IDF\nCon los documentos de P1, TF = conteo bruto e IDF = `log₁₀(N / df)`, calcula el vector TF-IDF de d1 y de d2.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Orden\nMuestra dos frases con significados opuestos que tengan el mismo vector BoW.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Buscador\nCon la consulta «gato come», ¿qué documento de P1 es más similar según el coseno sobre los vectores TF-IDF? Explica el resultado.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Embeddings y modelos de lenguaje",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Analogías\nCon los embeddings de dos dimensiones `rey = (5, 5)`, `hombre = (4, 1)`, `mujer = (4, 3)` y `reina = (5, 7)`, calcula `rey − hombre + mujer` y comprueba qué palabra está más cerca.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Modelo de bigramas\nCorpus: «el gato come», «el perro come», «el gato duerme» (con marcas de inicio `<s>` y fin `</s>`). Estima `P(gato | el)`, `P(come | gato)` y la probabilidad de la oración «el gato come».\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Polisemia\nExplica qué vector asigna word2vec y qué vectores asigna BERT a «banco» en «me senté en el banco del parque» y «deposité en el banco».\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Elegir enfoque\nPara clasificar 500 reclamos en 5 categorías, compara TF-IDF + regresión logística frente a ajustar un modelo tipo BERT: datos necesarios, costo y precisión esperada.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "**Simulación del sistema, no predicción del examen.** 30 minutos, 50 puntos.\n\n**S1 (10).** Define vector y explica dos usos en PLN. [Ver solución](#solucion-s1)\n\n**S2 (10).** Compara tokenización por palabras, caracteres y subpalabras. [Ver solución](#solucion-s2)\n\n**S3 (15).** Corpus: D1 = «el sol sale», D2 = «sale el sol», D3 = «la luna sale». Construye la matriz de conteo e indica qué documentos tienen el mismo vector y por qué. [Ver solución](#solucion-s3)\n\n**S4 (15).** Explica por qué la palabra «el» no ayuda a distinguir documentos y propone una técnica para reducir su peso. [Ver solución](#solucion-s4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Representar texto con vectores",
+      "contenido": "### Solución P1\ngato `(1,0,0,0)`, perro `(0,1,0,0)`, come `(0,0,1,0)`, duerme `(0,0,0,1)`. Coseno(gato, perro) = **0**: one-hot no captura que ambos son animales.\n\n### Solución P2\n`a·b = 2 + 2 + 0 = 4`; `‖a‖ = √5`, `‖b‖ = √6` → `4 / √30 ≈` **0,730**.\n`c = 2a` → coseno **1** (misma dirección).\n\n### Solución P3\nEuclidiana: `√(81 + 81) ≈ 12,7` (parecen muy distintos). Coseno: **1** (misma proporción). El coseno refleja mejor el tema; la euclidiana castiga la longitud.\n\n### Solución P4\n| | Conteos (50 000) | Embedding (300) |\n|---|---|---|\n| Tamaño | enorme y disperso | compacto y denso |\n| Significado | solo coincidencia exacta de palabras | palabras similares quedan cerca |\n| Fuera del vocabulario | no se representan | tampoco con word2vec; sí con subpalabras (fastText, transformers) |",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Tokenización y normalización",
+      "contenido": "### Solución P1\nTokens tras minúsculas y quitar signos: `los estudiantes de la umsa llegaron a la biblioteca y estudiaron en grupo`.\nSin stopwords: **`[estudiantes, umsa, llegaron, biblioteca, estudiaron, grupo]`**.\n\n### Solución P2\n| Palabra | Stemming (aprox.) | Lematización |\n|---|---|---|\n| corriendo | corr | correr |\n| corrieron | corr | correr |\n| mejores | mejor | mejor (o bueno) |\n| estudiantes | estudi | estudiante |\n| fue | fue | ser / ir (ambiguo) |\n\n### Solución P3\nBigramas (4): el gato · gato no · no come · come pescado.\nTrigramas (3): el gato no · gato no come · no come pescado.\nEn general, `5 − n + 1`.\n\n### Solución P4\na) Quitar stopwords (no aportan al tema), lematizar (agrupa variantes); los bigramas ayudan poco.\nb) **No** quitar negaciones («no», «nunca»); usar bigramas para capturar «no bueno»; lematizar es opcional.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Bolsa de palabras, método de conteo y TF-IDF",
+      "contenido": "### Solución P1\nVocabulario: `[el, gato, come, perro, duerme]`.\n\n| | el | gato | come | perro | duerme |\n|---|---|---|---|---|---|\n| d1 | 1 | 1 | 1 | 0 | 0 |\n| d2 | 1 | 0 | 1 | 1 | 0 |\n| d3 | 1 | 1 | 0 | 0 | 1 |\n\n### Solución P2\n`df`: el 3, gato 2, come 2, perro 1, duerme 1 → IDF: el `log 1 = 0`; gato y come `log 1,5 ≈ 0,176`; perro y duerme `log 3 ≈ 0,477`.\n- d1: **`(0; 0,176; 0,176; 0; 0)`**\n- d2: **`(0; 0; 0,176; 0,477; 0)`**\n«el» desaparece por estar en todos.\n\n### Solución P3\n«el perro mordió al hombre» y «el hombre mordió al perro»; también «no es bueno, es malo» y «no es malo, es bueno».\n\n### Solución P4\nConsulta `(0; 0,176; 0,176; 0; 0)` = d1 → coseno **1** con d1. Con d2 comparte solo «come»: `0,176² / (0,249 · 0,508) ≈ 0,25`. Con d3 comparte solo «gato»: también ≈ 0,25. Gana **d1**.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Embeddings y modelos de lenguaje",
+      "contenido": "### Solución P1\n`(5, 5) − (4, 1) + (4, 3) = (5, 7)` → coincide con **reina**.\n\n### Solución P2\nBigramas con `el`: `el gato` 2, `el perro` 1 → `P(gato | el) = 2/3`. `gato come` 1, `gato duerme` 1 → `P(come | gato) = 1/2`.\n`P(<s> el gato come </s>) = P(el | <s>) · P(gato | el) · P(come | gato) · P(</s> | come) = 1 · 2/3 · 1/2 · 1 =` **1/3**.\n\n### Solución P3\nword2vec da **un solo** vector a «banco», mezcla de ambos sentidos. BERT calcula un vector **por ocurrencia** según el contexto: el de «parque» queda cerca de «asiento» y el de «deposité» cerca de «entidad financiera».\n\n### Solución P4\n- **TF-IDF + regresión logística:** funciona con pocos datos, entrena en segundos, es interpretable; precisión aceptable si las categorías tienen palabras distintivas.\n- **BERT ajustado:** mejor con sinónimos y contexto; necesita GPU y más tiempo; con 500 ejemplos puede sobreajustar si no se cuida.\nRecomendación: empezar con TF-IDF como línea base y pasar a BERT si el error es alto.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "### Solución S1\nRepresentación numérica (magnitud y dirección / matriz de escalares). Usos: separar o clasificar textos, agrupar documentos.\n\n### Solución S2\nPalabras: interpretables, vocabulario grande. Caracteres: vocabulario mínimo, secuencias largas. Subpalabras: compromiso, manejan palabras nuevas.\n\n### Solución S3\nVocabulario `[el, la, luna, sale, sol]`: D1 = (1,0,0,1,1), D2 = (1,0,0,1,1), D3 = (0,1,1,1,0). D1 y D2 coinciden porque la bolsa de palabras no considera el orden.\n\n### Solución S4\nAparece en casi todos los documentos, así que no discrimina. TF-IDF le asigna peso bajo; también se puede eliminar como *stopword* (Propuesta de IA pendiente de contrastar).\n\n**Rúbrica:** concepto correcto 50 %, procedimiento 30 %, justificación 20 %.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    }
+  ]
+}

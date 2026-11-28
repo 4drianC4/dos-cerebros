@@ -1,0 +1,93 @@
+{
+  "id": "20261120T181713-477f1676",
+  "materia": "estructura-1-2025",
+  "fecha_utc": "2026-11-20T18:17:13.235363+00:00",
+  "primaria": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "e1ca2125759f",
+      "ruta": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+      "sha256": "5b47dc476f89a45de630382385d7462fdb5d0b24520aae241e67cde22820754f",
+      "bytes": 1410,
+      "estado": "texto_markdown",
+      "caracteres": 1389,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/e1ca2125759f.txt"
+    },
+    {
+      "id": "7a956627ef54",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+      "sha256": "de0bef00921d5a8a19b2dc2d92bae3fccddd051c371e315433fefb736273a5de",
+      "bytes": 9365,
+      "estado": "texto_markdown",
+      "caracteres": 9219,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/7a956627ef54.txt"
+    },
+    {
+      "id": "06e9ea98111b",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+      "sha256": "0a2d479d99eb96db5ff240ab234fa8cefead2a066f89844183fa719a70d8b831",
+      "bytes": 1258,
+      "estado": "texto_markdown",
+      "caracteres": 1255,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/06e9ea98111b.txt"
+    },
+    {
+      "id": "6bfce1d60df9",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP3..md",
+      "sha256": "fbede88f572bfd99352a1a10711a5f928dcd3fede87d0734ae3916c5ab8c5f35",
+      "bytes": 1144,
+      "estado": "texto_markdown",
+      "caracteres": 1135,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/6bfce1d60df9.txt"
+    },
+    {
+      "id": "9c14b19b9e2e",
+      "ruta": "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+      "sha256": "e46be81c47efb6f1f2bdcbec04e67aee0c6cbbcc53a546c6c0e75679b3ccdc82",
+      "bytes": 455,
+      "estado": "texto_markdown",
+      "caracteres": 446,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/9c14b19b9e2e.txt"
+    },
+    {
+      "id": "ae7a1f8f2cd6",
+      "ruta": "Humano/Materias/Estructura y Semantica/Presentación.md",
+      "sha256": "63e1e28f8ab7ebf00c28378091e1523a70c7ad1afe39958bbacaffd0a81e4975",
+      "bytes": 211,
+      "estado": "texto_markdown",
+      "caracteres": 208,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/ae7a1f8f2cd6.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/estructura-1-2025/Apuntes/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Observaciones/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/estructura-1-2025/Practicas/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/estructura-1-2025/Simulacros/curso-integrado.md",
+      "sha256": null
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/estructura-1-2025/Soluciones/curso-integrado.md",
+      "sha256": null
+    }
+  ],
+  "comentario": null,
+  "criterios_sha256": "d0ddd09e90bb8671d82c42dca5d3cf9b344164fe05f930271f2ab432e75bfdc0",
+  "motor": "agente-interactivo"
+}

@@ -1,0 +1,17 @@
+Se compone de varios elementos clave que trabajan juntos para facilitar el análisis de datos y la toma de decisiones. Entre estos:
+1. Extracción, transformación y carga de datos: 
+	proceso de recopilación de datos, limpieza y organización de los datos para su análisis. Se debe hacer limpieza de datos, solo subir lo que se necesita. 
+2. Almacén de datos. 
+	Bases de datos donde se almacenan los datos empresariales para su posterior análisis. Datawerehouse para Datamarts. 
+3. Herramientas de visualizar datos. 
+	Aplicaciones que presentan los datos de manera gráfica para facilitar su comprensión. Es aquí donde se hace la analítica. 
+4. Herramientas de análisis de datos.
+	Software utilizado para analizar datos y descubrir patrones, tendencias y relaciones.
+
+## PARTE ESPECÍFICA
+
+Se compone de varias herramientas y tecnologías que ayudan en la recolección, análisis y visualización de datos. Estos incluyen:
+1. Data Warehouse: un repositorio centralizado de datos Estructuradose e integrados de diferentes fuentes. 
+2. ETL(Extract, Transform, Load): El proceso de diferentes fuentes, transformarlos en un formato consistente y cargarlos en un almacen de datos. 
+3. Business Analytics: La práctica de exploración iterativs y metódica de los datos de una organización con énfasis en el análisis estadístico. 
+4. Data Visualization : la representación de datls en formatos visuales, como tablas y gráficos. 

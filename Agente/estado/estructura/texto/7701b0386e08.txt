@@ -1,0 +1,25 @@
+esto es el producto cartesiano t1 x t2 ^VWoBha9R
+
+si se tiene swap(5, true) -> (true, 5) ^TacDeMPs
+
+sum_two_pairs((5,7),(2,1)) -> 15 ^xlxIXg9C
+
+div_mod (3,2) -> (3,2) -> (1,1) ^1hza0a63
+
+sort_pair(2,3)->(2,3)
+sort_pair(3,5)->(3,5) ^DgxPwJSQ
+
+countdown (3) -> [3,2,1] ^eMzsPoTq
+
+append([3,1,0],[2,4]) -> [3,1,0,2,4] ^TsETJBk4
+
+sum_pair_list ([(5,2),(1,0),(3,6)]) -> 7 + sumpair_list([(1,0),(3,6)]) -> 7 + 1 + sumpair_list([3,6]) -> 7 + 1 + 9 = 17 ^gVLsdDeH
+
+3 ^e3LOhSQq
+
+4 ^5wEr48kZ
+
+7 ^E3mOgi4O
+
+si es del 1 al 3 es una lista
+[1,2,3] ^ZsEXVizQ

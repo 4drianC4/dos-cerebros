@@ -1,0 +1,28 @@
+Puede devolver
+Error por s identificador def
+(Alcance estatico/ambito estatico)
+2,2 Estático
+3,2 Dinámico
+
+Si s=0.5
+alcance estatico
+2 puede ser error, redondeo a 0
+1 no se sabe
+alcance dinamico
+en 2 = 3
+en 1 no se sabe
+ ^VhCRykgh
+
+Tipado estático vs alcance dinámico ^NeUdBgLn
+
+Smalltalk ^tQgWIdwi
+
+tipado dinámico
+Alcance dinámico ^VeUfIlMY
+
+en el ámbito estático el ambiente en definición es:
+{s->2,h->var, escala...} ^IvtC6Kpl
+
+en el ámbito dinámico el ambiente en definición es:
+en (2)->{s->3, h->var, escala->función}
+en (1)->{s->2, h->...} ^XRnLwH0e

@@ -1,0 +1,31 @@
+predicado corte: ^zXO4cszB
+
+a) aprueba_examen(Juan):- preparado_para_examen(Juan) ^6iaCtml4
+
+sabe_todo(Juan) ^QkpO2Yi7
+
+falla ^W8MgKr6B
+
+fallar ^sPk9uYLF
+
+respuesta: True ^Elu8hfch
+
+b) preparado_para_examen(susana):- preparado_para_examen(Y), tutor(Y,X). ^YodQ2P8z
+
+susana ^wWj48tiG
+
+y = tomas, tutor(tomas,susana). ^qHf60ZAU
+
+falla ^kk1Ncf2F
+
+y = alfredo, totor(alfredo, sussana). ^bh5RBW1s
+
+falla ^TfXmrOa6
+
+y = maria, tutor(maria, susana). ^p4FXNA1H
+
+falla ^z4k8DFxD
+
+RESPUESTA: Truett ^sOBWFmwC
+
+c) tomas ^WaXt37t3

@@ -1,0 +1,92 @@
+# Tipo de búsquedas
+## Secuencial: lenta- ideal cuando no hay orden - O(n)
+## Secuencial acotado - lenta- en colecciones ordenadas- O(n) -> listas
+## Binaria - rápida - en colecciones ordenadas - O(log n) existe tambien la busqueda ternaria donde se tiene mas de 1 pivote -> arreglos
+como se llama un arbol de 4 para matrices 2 elevado a la k y si no se tiene cual sería la forma de buscar, ver balance de arboles, acceso directo y acceso secuencial cual busqueda es mejor para cual arreglos y listas
+
+# Búsqueda secuencial
+Búsqueda exhaustiva, no se debe olvidar de nada entonces debe recorrer toda la lista
+La búsqueda secuencial el filtro de finalización es cuando encuentre el dato, aun que se debe pasar por todos los datos para saber que es correcto
+
+# Búsqueda binaria
+se divide a la mitad, debe tener si o si una lista ordenada, de cualquier tipo, se potencia en colecciones con acceso directo
+
+
+---
+
+# Ordenamiento
+La Misión es ordenar secuencias de datos. 
+- Condición: los datos deben ser ordenables
+comparación y reubicación 
+
+Existen varios métodos de ordenamiento
+
+# Selección
+Mejora tiene menos cambios
+Es de acceso directo
+
+# Estrategia Burbuja, Selección
+son estrategias de búsqueda exhaustiva, 
+## Mejoras
+se evita intercambios 
+# Inserción
+Parte de que la colección ya se encuentra ordenada, para luego insertar el elemento en donde le corresponde
+$$
+Complejidad: O(n²/2)
+$$
+# Métodos rápidos
+## Quicksort
+- selecciona un pivote (intenta que los dos lados sean uniformes)
+- menores a la izquierda del pivote
+- mayores a la derecha del pivote
+Lo peor que puede pasar que el primer elemento sea el menor elemento. Tiene complejidad logaritmica, afectada por la cantidad de elementos que existen.
+
+Cada vez se ubica el elemento del medio 
+
+## Mergesort
+Para usarlo la lista debe tener una cantidad de elementos par
+- dividir lista en dos nuevas listas del mismo tamaño
+- ordena cada lista por separado
+- intercalar las listas ordenadas
+un merge partido en 2 partes es O(n log n) con base de log = 2 y un merge partido en 3 partes es tambien O(n log n) pero la base del logaritmo es 3
+
+## Estrategia de Quick y Merge
+Estas dos estrategias se basan en divide para vencer
+
+## Montículo Hipsort
+Almacena los elementos en una estructura de tipo árbol binario en el que:
+- Parcialmente ordenado: padre menor que sus hijos
+- Parcialmente lleno: se llena por niveles
+Se va generando orden al insertar un elemento, se puede recorrer por amplitud, de izquierda a derecha, no deben existir agujeros o nodos padres vacíos
+- Para hacer una inserción se "empuja" hacia abajo cada nodo, el nodo agregado se compara con el padre validando que el dato agregado sea menor al padre, si se cumple se "sube" el dato agregado
+- para eliminar consiste en 3 partes:
+	- se elimina el elemento
+	- se sube el ultimo elemento recorriendo por amplitud
+	- se va por el menor de las 2 descendencias de manera recursiva
+su complejidad como método de ordenamiento es:
+$$
+O(n log n)
+$$
+su complejidad como estructura dependerá del lenguaje
+
+# Métodos
+los anteriores métodos internos usan la memora primaria mientras que un método externo se usa la memoria secundaria por la gran cantidad de datos que se tiene.
+para una gran cantidad de datos mejor usar métodos rápidos
+
+# Ordenamientos Lineales
+## Counting sort
+Ideal cuando se sabe que los elementos están en un rango predeterminado [0.k], y este rango es considerablemente pequeño.
+Se utilizan 3 arreglos:
+- A
+- B
+- C
+no se pueden repetir posiciones por el conteo ya que el tercer arreglo tendrá posiciones fijas para cada dato
+El espacio que usa es grande ¿se puede reducir?
+## Radix sort
+Las claves se generan sobre un alfabeto, cada dígito puede tener 10 distintos valores. Los alfabetos tienden a ser int, se ordena primero por unidad, decena y centena.
+## Bouquet sort
+Su complejidad es lineal
+
+Primer parcial hasta aqui
+
+hacer un arbol de 3 octotri

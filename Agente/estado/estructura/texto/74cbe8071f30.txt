@@ -1,0 +1,7 @@
+Declarar un tipo:       type vector = array [1...5] of integer;
+Declarar una variable: var a : vector: ^tk6k5zhl
+
+declaración
+secuencial ^fV7mhUwu
+
+1  2  3  4  5 ^OK4wSsIT

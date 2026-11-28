@@ -1,0 +1,241 @@
+{
+  "materia": "simulacion",
+  "fecha_utc": "2026-11-20T18:16:28.255187+00:00",
+  "fuentes": [
+    {
+      "id": "3ec9c0aa616b",
+      "ruta": "Humano/Materias/Simulación de sistemas/Etapas para seguir un proyecto de simulación..md",
+      "sha256": "a34aebbe14c6c4902177041cdd0403ee1e90f7655f9243b2e54a3960fcd2683f",
+      "bytes": 706,
+      "estado": "texto_markdown",
+      "caracteres": 693,
+      "extraccion": "Agente/estado/simulacion/texto/3ec9c0aa616b.txt"
+    },
+    {
+      "id": "8f8eb9d19855",
+      "ruta": "Humano/Materias/Simulación de sistemas/Factores a considerar en un estudio de simulación.md",
+      "sha256": "188151be9e82fda7a6fa730ec4f36b79c0609a764ee5378353507232926a4faa",
+      "bytes": 999,
+      "estado": "texto_markdown",
+      "caracteres": 987,
+      "extraccion": "Agente/estado/simulacion/texto/8f8eb9d19855.txt"
+    },
+    {
+      "id": "54c37816a07c",
+      "ruta": "Humano/Materias/Simulación de sistemas/Fundamentos de la simulación.md",
+      "sha256": "6d1c7bc99cfa0f4edd66062f557560f69442dc7fc15e216fc3b5fb63733faaf3",
+      "bytes": 1007,
+      "estado": "texto_markdown",
+      "caracteres": 993,
+      "extraccion": "Agente/estado/simulacion/texto/54c37816a07c.txt"
+    },
+    {
+      "id": "579658f1b749",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 1 Generación de variables aleatorias.md",
+      "sha256": "1cf1139441ecaa6636831bc899b6a1bec25769ec7eb808799d849a23b5804db5",
+      "bytes": 818,
+      "estado": "texto_markdown",
+      "caracteres": 808,
+      "extraccion": "Agente/estado/simulacion/texto/579658f1b749.txt"
+    },
+    {
+      "id": "3a45daa5caf8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Segundo Parcial Modulo 2.md",
+      "sha256": "ab07928c4c3d0d08e53f1eb5b5640e7c48adb86b98154dcb3fa7f0f695192082",
+      "bytes": 238,
+      "estado": "texto_markdown",
+      "caracteres": 235,
+      "extraccion": "Agente/estado/simulacion/texto/3a45daa5caf8.txt"
+    },
+    {
+      "id": "dfb686df3523",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 2.md",
+      "sha256": "afc4de5fdfd0ad160dd99497a47c0491771aef2f2819db6b3e043037c9ca8b28",
+      "bytes": 2316,
+      "estado": "texto_markdown",
+      "caracteres": 2290,
+      "extraccion": "Agente/estado/simulacion/texto/dfb686df3523.txt"
+    },
+    {
+      "id": "9160478018e8",
+      "ruta": "Humano/Materias/Simulación de sistemas/Tema 3.md",
+      "sha256": "0b138e7af233fcffbc78ebd9bcacc2c1d267d50b87045a3c7ea5de23f323654a",
+      "bytes": 1453,
+      "estado": "texto_markdown",
+      "caracteres": 1442,
+      "extraccion": "Agente/estado/simulacion/texto/9160478018e8.txt"
+    },
+    {
+      "id": "5f27239e497e",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240313_074343.jpg",
+      "sha256": "d02f752d4a39d5e34af2dda9326e5958926428f27f88a86993cb16fbfaaa3d34",
+      "bytes": 2030526,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/5f27239e497e.txt"
+    },
+    {
+      "id": "dcd7e900aead",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240313_080257.jpg",
+      "sha256": "3250dc00f723c3c4369097193a9121386d6a1acbef77b62dc348a5a64ef8028a",
+      "bytes": 1975336,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/dcd7e900aead.txt"
+    },
+    {
+      "id": "bf8966b2d8f6",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240318_143136.jpg",
+      "sha256": "d29308d2b7763e543317168929789e843d0fa250570ead39cd726bbf593edd66",
+      "bytes": 1940115,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/bf8966b2d8f6.txt"
+    },
+    {
+      "id": "08ece0e89ea4",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240318_144505.jpg",
+      "sha256": "31cb41d2521e3145d4cd3d65469f76e77241556f89d01c04af23d1f74dd28321",
+      "bytes": 2522876,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/08ece0e89ea4.txt"
+    },
+    {
+      "id": "e056c6dd16d3",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240320_070209.jpg",
+      "sha256": "b9f4fda8d11f82fd6211c9fd3534242638c10140edbd1f46a157be118208dd35",
+      "bytes": 1892094,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/e056c6dd16d3.txt"
+    },
+    {
+      "id": "c18206751a3b",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240320_070627.jpg",
+      "sha256": "ad49df38b194523787c76adaf85d15d6f977a35f0da21315f186faf5631bbd56",
+      "bytes": 2009999,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/c18206751a3b.txt"
+    },
+    {
+      "id": "aa34efd7066b",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240320_074436.jpg",
+      "sha256": "f6dd33c34073ac0ffd3b2bd11d20cd651666034ae5a6ebdb9e65e76b133d08bd",
+      "bytes": 2603277,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/aa34efd7066b.txt"
+    },
+    {
+      "id": "efb561a2d757",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240320_074440 1.jpg",
+      "sha256": "bab1f8b1016664df0023aa3a38cdfa8649305889c779ff226810c8c9e12a0d2a",
+      "bytes": 2255009,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/efb561a2d757.txt"
+    },
+    {
+      "id": "5898b94d2c99",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240320_074440.jpg",
+      "sha256": "bab1f8b1016664df0023aa3a38cdfa8649305889c779ff226810c8c9e12a0d2a",
+      "bytes": 2255009,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/5898b94d2c99.txt"
+    },
+    {
+      "id": "b61d586a6fe3",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240401_145218.jpg",
+      "sha256": "24b48e95e81f80a8bb82ea6095bbb80fed798edbc449236a3a073b94e8a04ada",
+      "bytes": 2885541,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/b61d586a6fe3.txt"
+    },
+    {
+      "id": "b8e65a8bbcc4",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240401_145536.jpg",
+      "sha256": "c57083cfd21812c57a7d648a743cbf736b83a2b58b4ce600e226a0356674087b",
+      "bytes": 4229051,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/b8e65a8bbcc4.txt"
+    },
+    {
+      "id": "6550ea020b41",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240401_145955.jpg",
+      "sha256": "21d68250c9ca8e0d73fce66d64c7224a80e6fe1f4f4a8643f37768bea9b4c84e",
+      "bytes": 1574396,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/6550ea020b41.txt"
+    },
+    {
+      "id": "a4a8f694e9d1",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240403_071103.jpg",
+      "sha256": "ba2241dd8c55fca7a2b7955e76f4f6876884907ba4dbb48b12b94b8c464ee2fe",
+      "bytes": 2270810,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/a4a8f694e9d1.txt"
+    },
+    {
+      "id": "471e7cb1a7d5",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240403_071357.jpg",
+      "sha256": "c098936d33dbb2a5110baba0e8828c74503ddf59e84d685e122980df27b861dd",
+      "bytes": 3800632,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/471e7cb1a7d5.txt"
+    },
+    {
+      "id": "0d217bc4f73e",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240403_072911.jpg",
+      "sha256": "3a6ecdd8eea3747c5eac54f3d68bd5465b93080d767b372c3df6e66e9ced39a1",
+      "bytes": 3883102,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/0d217bc4f73e.txt"
+    },
+    {
+      "id": "9e491987b462",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240513_150255.jpg",
+      "sha256": "87e6d45078a750719cf19866f61b85f361f371b8273da8c3186f0fd405d292ab",
+      "bytes": 2001993,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/9e491987b462.txt"
+    },
+    {
+      "id": "9c6cdb68d000",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240513_150553_edit_243427517973752.jpg",
+      "sha256": "fdef485120fb82457e18f4828e656c542f34b07db6376b5aa366cf266cbae3ea",
+      "bytes": 336590,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/9c6cdb68d000.txt"
+    },
+    {
+      "id": "c9ca2f3e8386",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240513_151510.jpg",
+      "sha256": "21582330529af74e0363179065dbe22cb752d00951f979354b8bc66bb3564a91",
+      "bytes": 1656428,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/c9ca2f3e8386.txt"
+    },
+    {
+      "id": "bd12e3376ebc",
+      "ruta": "Humano/Materias/Simulación de sistemas/images/IMG_20240513_151917.jpg",
+      "sha256": "1867dc8edc1ec3bbfc364b634593663fed29af239e4781427aaa6763225462df",
+      "bytes": 2185102,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/simulacion/texto/bd12e3376ebc.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

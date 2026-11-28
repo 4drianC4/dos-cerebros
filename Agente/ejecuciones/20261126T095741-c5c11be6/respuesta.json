@@ -1,0 +1,75 @@
+{
+  "resumen": "Apuntes mejorados por tema (3) a partir de las tres clases y el cronograma de Taller de Grado 2; productos de práctica reutilizados.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Objetivos, productos y cronograma de titulación",
+      "contenido": "## Objetivos de Taller de Grado 2\n- **Seguimiento** de los proyectos propuestos **hasta la defensa**.\n- Primer mes: presentar **instrumentos y técnicas** para trabajar en los productos.\n- Se admiten **cambios de tema** o cambios leves (justificados).\n- El trabajo tiene **dos productos**: el **documento** y el **software** (o el producto que prometa el objetivo general).\n\n## Proceso de titulación\n1. **Perfil** aprobado con al menos **30 %** de avance (logrado en Taller de Grado 1).\n2. **Revisar el cronograma** de actividades y reajustar fechas.\n3. **Informes al docente de la materia:** informe 1 e informe 2 (fechas de la gestión registradas en la nota; históricas).\n4. **Asignación de tribunales** y **defensa**.\n\n## Cronograma (texto recuperado del dibujo)\nActividades: teoría y procesos → cronograma de revisiones de avances → **seguimientos individuales con cita** → tribunales y cartas de aceptación → presentación → **defensas**.\n> [!note] Del dibujo solo se recupera el texto; qué fecha corresponde a cada actividad requiere ver el original.\n\n### Requisitos para la asignación de tribunales\n- Carta del **tutor** dirigida al director de carrera.\n- Carta del **docente de la materia**.\n- Carta del **estudiante** solicitando tribunales.\n- **Anillados** del documento del trabajo de grado.\n\n## ➕ Cómo planificar el semestre\nCon un cronograma tipo **Gantt** por semanas, alineado con los informes:\n| Semanas | Actividad | Entregable |\n|---|---|---|\n| 1–4 | ajustar perfil, instrumentos, requisitos | informe 1 |\n| 5–10 | diseño y construcción por iteraciones | demostraciones al tutor |\n| 11–13 | pruebas y validación | informe 2 con resultados |\n| 14–16 | correcciones, cartas y anillados | solicitud de tribunales |\nDejar holgura: las revisiones del tutor y del tribunal suelen pedir cambios.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+        "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Matriz de trazabilidad y criterios de calidad",
+      "contenido": "## Matriz de trazabilidad\nEncadena todo el trabajo: **Problema → Objetivos → Desarrollo del producto → Revisión/Validación → Conclusiones**. Si un objetivo no tiene desarrollo, validación o conclusión, el trabajo tiene un hueco.\n\n➕ **Cómo armarla:** una fila por objetivo específico.\n| Causa del problema | Objetivo específico | Desarrollo (módulo, capítulo) | Validación (prueba, evidencia) | Conclusión |\n|---|---|---|---|---|\n| información dispersa en planillas | centralizar los registros | módulo de registro (cap. 5) | prueba con 3 usuarios: 100 % de registros migrados | objetivo cumplido |\n| demora en reportes | generar reportes automáticos | módulo de reportes (cap. 5) | tiempo de reporte de 2 h a 5 min | objetivo cumplido |\n| errores de digitación | validar datos al ingreso | validaciones de formulario | 0 errores en 200 registros de prueba | cumplido parcialmente |\n\nEl **reglamento de titulación** (sección vacía en la nota de la segunda clase) define requisitos formales que conviene revisar con el tutor.\n\n## Fundamentaciones para el control de calidad\nEl trabajo se defiende en tres planos:\n| Parte | Pregunta | Dónde se ve |\n|---|---|---|\n| **Científica** | ¿en qué conceptos se apoya? | marco conceptual o teórico |\n| **Metodológica** | ¿cómo se hizo? | metodología, plan de trabajo |\n| **Técnica** | ¿con qué y cómo se construyó? | ruta tecnológica (tema 03) |\n\nCalidad del **documento:** cumplir las normas de la carrera (plantilla, **APA 7**). Calidad del **producto:** según lo prometido: **prototipos**, **algoritmos o programas**, o **sistemas de información** (con usuarios reales en trabajo dirigido o adscripción). **El producto prometido en el objetivo general determina cómo se evaluará.**\n\n## Criterios generales de evaluación\n1. **Cumplir los objetivos** y **demostrarlo** en el documento y en el producto.\n2. **Confiabilidad:** resultados verdaderos y válidos (➕ pruebas repetibles con datos y procedimiento descritos).\n3. **Veracidad:** la información reportada existe y es real (no inventar datos ni usuarios).\n\n## Aplicabilidad\n- ¿**Resuelve** un problema?\n- ¿**Qué** problema resuelve?\n- ¿**Lo resolvió**? (con evidencia)\n- **Coherencia** entre problema, objetivos, producto y conclusiones.\n\n➕ **Preguntas típicas del tribunal:** ¿cómo sabe que el sistema resolvió el problema?, ¿por qué eligió esa tecnología?, ¿qué limitaciones tiene?, ¿qué pasa si crece el número de usuarios?",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Ruta tecnológica, documentación y avances",
+      "contenido": "## Recomendaciones de trabajo\n- Usar la **plantilla** del documento de la carrera y la guía de normas **APA 7.ª edición**.\n- **Documentar el proceso** de la propuesta mientras se avanza (no al final).\n- **Tomar decisiones y justificarlas en el documento**, incluidos los cambios pedidos por el tutor o el supervisor (➕ registrar fecha, motivo y alternativa descartada).\n\n## Ruta tecnológica\nLa tecnología se documenta en el orden del modelo de desarrollo (ágil) elegido:\n1. **Requisitos** (funcionales y no funcionales; historias de usuario).\n2. **Diseños** (arquitectura, base de datos, interfaz).\n3. **Construcción / integración** (iteraciones, repositorio, integración de módulos).\n4. **Pruebas / validación** (funcionales, usabilidad, rendimiento; con los usuarios cuando corresponde).\n\n➕ Con **Scrum**, cada sprint deja evidencia documentable: backlog, incremento, revisión con el tutor (actúa como interesado) y retrospectiva. Con **RUP**, las fases inicio, elaboración, construcción y transición ordenan los capítulos.\n\n## Avances: a quién y cómo\n| Destinatario | Qué se presenta |\n|---|---|\n| **Tutor** | avances técnicos y del documento |\n| **Supervisor** (institución, en trabajo dirigido o adscripción) | avances del producto según sus requerimientos |\n| **Docente de la materia** | **informe 1**, **informe 2** y consultas individuales |\n\n➕ **Formato útil para cada avance:** qué se planificó, qué se hizo (con evidencia: capturas, enlaces, pruebas), qué falta, problemas y decisiones, próximos pasos.\n\n## ➕ Lista de verificación antes de pedir tribunales\n- [ ] Cada objetivo específico está en la matriz con su validación.\n- [ ] Capítulo de pruebas con resultados medibles.\n- [ ] Conclusiones responden uno por uno a los objetivos.\n- [ ] Referencias en APA 7, todas citadas en el texto.\n- [ ] Cartas del tutor, docente y estudiante; anillados.\n- [ ] Producto funcionando y demostrable sin conexión si es posible.\n\n## Relación con el póster de esta bóveda\nEl proyecto [[Humano/Demostracion/02 - Avance cientifico|Dos cerebros]] aplica esta misma lógica: problema, objetivos, producto, validación técnica y evaluación pendiente.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "Taller de Grado 2: observaciones",
+      "contenido": "- **Extracción parcial:** [[Humano/Materias/Taller de Grado 2/cronograma.excalidraw]] solo aporta rótulos; no se sabe qué fecha corresponde a qué actividad.\n- **Sección vacía:** «Reglamento de titulación / Pautas importantes» en la segunda clase.\n- **Enlace roto:** la tercera clase enlaza «Fundamentaciones para control de calidad» como nota, pero es un encabezado de la misma nota.\n- **Datos personales:** la primera clase incluye correo del docente y código de aula; no se reproducen en los productos.\n- **Erratas:** «maetira» → materia.\n- **Pauta:** construir la matriz de trazabilidad del propio proyecto (por ejemplo, el de [[Humano/Demostracion/02 - Avance cientifico]]) es el mejor ejercicio; verifica que cada objetivo tenga validación.\n- **Propuesta de IA pendiente de contrastar:** los criterios de confiabilidad y veracidad pueden operacionalizarse con pruebas reproducibles y evidencias anexas.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+        "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+        "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "Taller de Grado 2: práctica",
+      "contenido": "**P1.** ¿Cuáles son los dos productos del trabajo de grado y qué determina cómo se evalúa el producto? [Ver solución](#solucion-p1)\n\n**P2.** Escribe en orden los cinco elementos de la matriz de trazabilidad. [Ver solución](#solucion-p2)\n\n**P3.** Enumera las tres partes de las fundamentaciones para control de calidad. [Ver solución](#solucion-p3)\n\n**P4.** Ordena la ruta tecnológica: pruebas, requisitos, construcción, diseños. [Ver solución](#solucion-p4)\n\n**P5.** ¿Qué documentos se presentan para solicitar tribunales? [Ver solución](#solucion-p5)\n\n**P6.** Completa una fila de matriz de trazabilidad para tu propio proyecto. [Ver solución](#solucion-p6)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+        "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+        "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Taller de Grado 2: simulacro de defensa de avance",
+      "contenido": "**Simulación del sistema.** 30 minutos, 100 puntos.\n\n**S1 (25).** Explica a quién se reportan avances y con qué mecanismo. [Ver solución](#solucion-s1)\n\n**S2 (25).** Un tutor pide cambiar la base de datos a mitad del proyecto. ¿Qué debe hacerse en el documento? [Ver solución](#solucion-s2)\n\n**S3 (25).** Formula las tres preguntas de aplicabilidad para un sistema de inventarios. [Ver solución](#solucion-s3)\n\n**S4 (25).** Explica confiabilidad y veracidad con un ejemplo de resultados de pruebas. [Ver solución](#solucion-s4)",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+        "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+        "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Taller de Grado 2: soluciones",
+      "contenido": "### Solución P1\nDocumento y software. El producto prometido en el objetivo general determina cómo se evalúa.\n\n### Solución P2\nProblema → Objetivos → Desarrollo del producto → Revisión/Validación → Conclusiones.\n\n### Solución P3\nCientífica (marco conceptual), metodológica (cómo) y técnica.\n\n### Solución P4\nRequisitos → Diseños → Construcción/integración → Pruebas/validación.\n\n### Solución P5\nCarta del tutor al director de carrera, carta del docente de la materia, carta del estudiante y anillados del documento.\n\n### Solución P6\nRespuesta abierta. Debe vincular una causa del problema, un objetivo específico, el módulo que lo implementa, su prueba y la conclusión.\n\n### Solución S1\nTutor y supervisor (avances); docente de la materia (informe 1, informe 2 y consultas individuales).\n\n### Solución S2\nDocumentar la decisión y justificarla en el documento, indicando que proviene del tutor.\n\n### Solución S3\n¿Resuelve un problema? ¿Qué problema (control de existencias)? ¿Lo resolvió (evidencia de pruebas)?\n\n### Solución S4\nConfiabilidad: resultados verdaderos y válidos (pruebas repetibles). Veracidad: la información reportada existe y es real (no inventar datos de usuarios).\n\n**Rúbrica:** fidelidad a la clase 60 %, aplicación al caso 40 %.",
+      "fuentes": [
+        "Humano/Materias/Taller de Grado 2/Primera Clase.md",
+        "Humano/Materias/Taller de Grado 2/Segunda Clase.md",
+        "Humano/Materias/Taller de Grado 2/Tercera Clase.md",
+        "Humano/Materias/Taller de Grado 2/cronograma.excalidraw.md"
+      ]
+    }
+  ]
+}

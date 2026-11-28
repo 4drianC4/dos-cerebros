@@ -1,0 +1,45 @@
+{
+  "resumen": "Cinco productos redactados por el agente interactivo desde la única nota de la materia. Ejemplos numéricos y TF-IDF marcados como propuesta de IA. Pendiente de revisión humana.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "Procesamiento de Lenguaje Natural: apunte integrado",
+      "contenido": "## Alcance y procedencia\n\nFuente única: [[Humano/Materias/NPL/Teoría]] (vectores, bolsa de palabras, método de conteo y tokenización). Las secciones marcadas **Propuesta de IA pendiente de contrastar** amplían lo visto en clase con conocimiento general; no provienen de la fuente.\n\n## 1. Vectores\n\n**Fuente:** los vectores son representaciones numéricas de datos; son la forma de traducir la información a un lenguaje que el modelo entienda. Se definen como una cantidad con magnitud y dirección, o como una matriz de escalares. En PLN sirven para separar (clasificar) texto según un vector y para agrupar documentos. [[Humano/Materias/NPL/Teoría#Vectores]] [[Humano/Materias/NPL/Teoría#Utilidad de vectores en PLN]]\n\n**Propuesta de IA pendiente de contrastar:**\n- Un documento se representa como `v = (v1, …, vn)`, donde `n` es el tamaño del vocabulario.\n- La similitud entre documentos se mide con el **coseno**: `cos(a,b) = (a·b) / (‖a‖·‖b‖)`. Vale 1 si apuntan en la misma dirección y 0 si no comparten palabras (con conteos no negativos).\n- «Matriz de escalares» es precisa para un vector fila o columna (matriz 1×n o n×1).\n\n## 2. Tokenización\n\n**Fuente:** dividir un texto en partes pequeñas para comprender mejor el lenguaje. Tipos: por palabras (`hola`, `mundo`), por caracteres (`a`, `!`, `=`) y por subpalabras (`automóvil` → `auto` + `móvil`). [[Humano/Materias/NPL/Teoría#Tokenización]]\n\n**Propuesta de IA pendiente de contrastar:** la tokenización suele ir acompañada de normalización (minúsculas, quitar signos, eliminar *stopwords*, lematizar o derivar). Las subpalabras (BPE, WordPiece) equilibran vocabulario pequeño y capacidad de representar palabras nuevas; es lo que usan los modelos tipo transformer.\n\n| Tipo | Ventaja | Desventaja |\n|---|---|---|\n| Palabras | Interpretables | Vocabulario enorme; palabras desconocidas |\n| Caracteres | Vocabulario mínimo | Secuencias largas; poco significado por token |\n| Subpalabras | Compromiso; maneja palabras nuevas | Tokens menos intuitivos |\n\n## 3. Bolsa de palabras (Bag of Words)\n\n**Fuente:** técnica que transforma texto en números; **no considera el orden de las palabras**; ayuda a buscar palabras. [[Humano/Materias/NPL/Teoría#Bolsa de Palabras]]\n\n## 4. Método de conteo\n\n**Fuente:** conversión de texto a vectores donde cada palabra representa una dimensión del vector; sirve para procesar el tamaño del vocabulario. [[Humano/Materias/NPL/Teoría#Metodo de conteo]]\n\n**Ejemplo (Propuesta de IA pendiente de contrastar):**\n\nDocumentos: D1 = «el gato come», D2 = «el perro come el hueso».\nVocabulario ordenado: `[come, el, gato, hueso, perro]`.\n\n| | come | el | gato | hueso | perro |\n|---|---:|---:|---:|---:|---:|\n| D1 | 1 | 1 | 1 | 0 | 0 |\n| D2 | 1 | 2 | 0 | 1 | 1 |\n\n«el perro come el hueso» y «el hueso come el perro» producen el **mismo vector**: así se ve que la bolsa de palabras ignora el orden.\n\n**Ampliación (propuesta de IA):** TF-IDF pondera cada conteo por la rareza de la palabra: `tfidf(t,d) = tf(t,d) · log(N / df(t))`. Las palabras presentes en todos los documentos (como «el») reciben peso cercano a 0.\n\n## 5. Relación entre los conceptos\n\nTexto → **tokenización** → vocabulario → **método de conteo / bolsa de palabras** → **vectores** → similitud, clasificación o agrupamiento.\n\n## Información que falta\n\nLa fuente no incluye ejercicios, fórmulas, n-gramas, embeddings (Word2Vec) ni evaluación. Todo ejemplo numérico de este apunte es propuesta de IA.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "Procesamiento de Lenguaje Natural: observaciones",
+      "contenido": "## Evidencia\nUna sola nota breve: [[Humano/Materias/NPL/Teoría]]. Define conceptos, pero sin ejemplos ni fórmulas.\n\n## Imprecisiones posibles\n- «Bolsa de palabras … donde un conjunto de palabras se transforma en números diferentes»: la idea usual es que cada palabra del vocabulario corresponde a una posición del vector y su valor es la frecuencia o presencia (Propuesta de IA pendiente de contrastar).\n- «Método de conteo … sirve para procesar el tamaño de vocabulario»: el tamaño del vocabulario determina la **dimensión** del vector; la frase de la fuente es ambigua.\n- Bolsa de palabras y método de conteo aparecen como técnicas separadas; en la práctica el conteo es una forma de construir la bolsa de palabras.\n- El nombre de la carpeta es «NPL»; la sigla habitual en español es PLN y en inglés NLP.\n\n## Vacíos\nN-gramas, normalización, stopwords, TF-IDF, embeddings, modelos de lenguaje y métricas de evaluación no aparecen.\n\n## Pautas\n1. Practicar a mano la construcción de vocabulario y vectores de conteo con 2–3 frases.\n2. Comprobar con un ejemplo que el orden se pierde.\n3. Calcular una similitud del coseno sencilla.\n4. Añadir a la carpeta de la materia cualquier diapositiva o código de clase y regenerar.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "Procesamiento de Lenguaje Natural: práctica",
+      "contenido": "**P1.** ¿Por qué un modelo necesita vectores para trabajar con texto? [Ver solución](#solucion-p1)\n\n**P2.** Tokeniza «¡Hola, mundo!» por palabras y por caracteres. [Ver solución](#solucion-p2)\n\n**P3.** Da un ejemplo de tokenización por subpalabras distinto del de clase. [Ver solución](#solucion-p3)\n\n**P4.** Construye el vocabulario y los vectores de conteo de: D1 = «me gusta el café», D2 = «el café me gusta mucho». [Ver solución](#solucion-p4)\n\n**P5.** Con los vectores de P4, ¿qué limitación de la bolsa de palabras se observa? [Ver solución](#solucion-p5)\n\n**P6.** Calcula la similitud del coseno entre `a = (1,1,0)` y `b = (1,0,1)`. [Ver solución](#solucion-p6)\n\n**Criterios:** procedimiento visible, vocabulario ordenado, conclusión explicada.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Procesamiento de Lenguaje Natural: simulacro",
+      "contenido": "**Simulación del sistema, no predicción del examen.** 30 minutos, 50 puntos.\n\n**S1 (10).** Define vector y explica dos usos en PLN. [Ver solución](#solucion-s1)\n\n**S2 (10).** Compara tokenización por palabras, caracteres y subpalabras. [Ver solución](#solucion-s2)\n\n**S3 (15).** Corpus: D1 = «el sol sale», D2 = «sale el sol», D3 = «la luna sale». Construye la matriz de conteo e indica qué documentos tienen el mismo vector y por qué. [Ver solución](#solucion-s3)\n\n**S4 (15).** Explica por qué la palabra «el» no ayuda a distinguir documentos y propone una técnica para reducir su peso. [Ver solución](#solucion-s4)",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Procesamiento de Lenguaje Natural: soluciones",
+      "contenido": "### Solución P1\nLos modelos operan con números; el vector traduce el texto a una representación numérica que pueden procesar (fuente: [[Humano/Materias/NPL/Teoría#Vectores]]).\n\n### Solución P2\nPalabras: `¡`, `Hola`, `,`, `mundo`, `!` (o `Hola`, `mundo` si se quitan signos). Caracteres: `¡ H o l a , ␣ m u n d o !`.\n\n### Solución P3\n`desordenado` → `des` + `orden` + `ado`; `programación` → `program` + `ación`.\n\n### Solución P4\nVocabulario: `[café, el, gusta, me, mucho]`. D1 = (1,1,1,1,0); D2 = (1,1,1,1,1).\n\n### Solución P5\nSe ignora el orden: «me gusta el café» y «el café me gusta» tendrían el mismo vector; solo «mucho» los diferencia.\n\n### Solución P6\n`a·b = 1`; `‖a‖ = ‖b‖ = √2`; `cos = 1/2 = 0,5`.\n\n### Solución S1\nRepresentación numérica (magnitud y dirección / matriz de escalares). Usos: separar o clasificar textos, agrupar documentos.\n\n### Solución S2\nPalabras: interpretables, vocabulario grande. Caracteres: vocabulario mínimo, secuencias largas. Subpalabras: compromiso, manejan palabras nuevas.\n\n### Solución S3\nVocabulario `[el, la, luna, sale, sol]`: D1 = (1,0,0,1,1), D2 = (1,0,0,1,1), D3 = (0,1,1,1,0). D1 y D2 coinciden porque la bolsa de palabras no considera el orden.\n\n### Solución S4\nAparece en casi todos los documentos, así que no discrimina. TF-IDF le asigna peso bajo; también se puede eliminar como *stopword* (Propuesta de IA pendiente de contrastar).\n\n**Rúbrica:** concepto correcto 50 %, procedimiento 30 %, justificación 20 %.",
+      "fuentes": [
+        "Humano/Materias/NPL/Teoría.md"
+      ]
+    }
+  ]
+}

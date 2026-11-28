@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-09T02:52:06.874004+00:00",
+  "resumen": "Cinco productos de estudio elaborados exclusivamente con el paquete entregado. Se integran los temas del texto disponible, las notas, los ejemplos y un catálogo de ejercicios; se separan las soluciones para consultarlas después del intento. Persisten vacíos de OCR, dibujos no revisados y pasajes deteriorados o contradictorios. Resultado generado, pendiente de revisión humana; no se afirma exhaustividad semántica ni publicación validada.",
+  "archivos": [
+    "Humano/Estudio/automatas/Apuntes/curso-integrado.md",
+    "Humano/Estudio/automatas/Observaciones/curso-integrado.md",
+    "Humano/Estudio/automatas/Practicas/curso-integrado.md",
+    "Humano/Estudio/automatas/Simulacros/curso-integrado.md",
+    "Humano/Estudio/automatas/Soluciones/curso-integrado.md"
+  ]
+}

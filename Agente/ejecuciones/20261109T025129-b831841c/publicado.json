@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-09T03:04:55.877227+00:00",
+  "resumen": "Se generaron cinco productos: apunte integrado por temas, observaciones, práctica, simulacro y soluciones. Se incorporó el texto conceptual, los ejemplos, las fórmulas, las preguntas y los registros administrativos de las fuentes entregadas, conservando discrepancias y fragmentos incompletos. Los dibujos, canvas y PDF requieren revisión visual; no se afirma exhaustividad semántica ni validación humana. No se consultaron fuentes externas ni se ejecutó código.",
+  "archivos": [
+    "Humano/Estudio/estructura/Apuntes/curso-integrado.md",
+    "Humano/Estudio/estructura/Observaciones/curso-integrado.md",
+    "Humano/Estudio/estructura/Practicas/curso-integrado.md",
+    "Humano/Estudio/estructura/Simulacros/curso-integrado.md",
+    "Humano/Estudio/estructura/Soluciones/curso-integrado.md"
+  ]
+}

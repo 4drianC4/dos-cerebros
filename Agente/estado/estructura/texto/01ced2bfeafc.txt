@@ -1,0 +1,91 @@
+EJERCICIOS
+
+
+
+1. Describa que hacen los siguientes programas:
+
+
+
+
+fun get_nth( cadenas: string list, n: int) =       if n=0 then "" else
+                                                           if n=1 then hd cadenas
+                                                                  else get_nth(tl cadenas, n-1)
+
+
+
+
+a = [1,2,3,4]
+b = a.map {|x| x*x }
+c = a.select {|x| x%2==0 }
+a.inject do |sum,x|
+  sum + x
+end
+
+
+
+
+p, q = m, n
+while p % q != 0:
+       p, q = q, p % q
+res = q
+
+
+
+
+2. En Prolog, escribir un programa que elimine los elementos repetidos que están en una lista. Por
+ejemplo: (puedes usar el predicado member(X,L).
+
+? – eliminaRep([2,4,3,5,3,2],L).
+L=[2,4,3,5].
+
+
+
+
+3. En calculo lambda, los números naturales se pueden representar de la siguiente forma:
+
+0  λf. λx.x , 1  λf. λx.f.x , 2  λf. λx.f.(f x) ….
+
+La suma  λx. λy. λp. λq. x p (y p q)
+
+Verifica que suma 0 1 = 1, utilizando las definiciones de las expresiones λ.
+4. Explique el siguiente programa en Ruby.
+(Hint. to_i convierte una cadena de caracteres a enteros. to_s convierte un objeto a una cadena)
+
+
+def crapulo ( numeroCadena )
+    suma = 0
+    numeroCadena.each_char do |digito|
+        suma += digito.to_i
+    end
+
+      if ( suma.to_s.length > 1 ) then
+          crapulo(suma.to_s)
+      else
+          return suma
+      end
+end
+
+numeroEntrada = '847'
+if ( numeroEntrada.to_i > 0) then
+    puts " #{numeroEntrada} -> #{crapulo(numeroEntrada)}"
+end
+
+5. En Prolog, escribir un programa que calcule el n-ésimo elemento de una lista.
+
+6. Dado que Twice=λf . λx . (f (f x)), encontrar la forma normal de: Twice (λn . (+ n 1)) 5 , siguiendo el
+orden de evaluación: (a) Voraz, (b) perezosa.
+
+
+
+7. Muestre un par de ejemplos y explique cuáles son las ventajas del polimorfismo
+paramétrico en un Lenguaje de Programación Funcional.
+
+8. Para la función que calcula el máximo común divisor mediante el algoritmo de Euclides:
+
+        mcd x 0 = x
+
+       mcd x y = mcd y (mod x y)
+
+Escriba en un Lenguaje de programación imperativo: a) un programa en estilo funcional. b)
+Un programa en estilo imperativo.
+

@@ -1,0 +1,17 @@
+suponer que L es regular
+sea n E N ^tmtwS3ue
+
+decrece ^L7rxdWco
+
+crece ^4Kez1KpQ
+
+el cuadrado creado debe ser menor al siguiente cuadrado a encontrar ^aPFHweLN
+
+q es menor a 2n+1 ya que p+q+r es igual a n ^iTicDqgD
+
+pumping lema para lenguajes libres de contexto ^YocBdeb5
+
+suponer que L es LC
+Sean c,d E naturales ^Y1R1i1Lk
+
+no existe el sexto caso en este ejemplo por que supera al tamaño de d y no se conserva el lenguaje ^op7wP8aD

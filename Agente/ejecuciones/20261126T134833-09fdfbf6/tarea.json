@@ -1,0 +1,78 @@
+{
+  "id": "20261126T134833-09fdfbf6",
+  "materia": "npl",
+  "fecha_utc": "2026-11-26T13:48:33.554270+00:00",
+  "primaria": "Humano/Materias/NPL/Teoría.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "ec87fb23a237",
+      "ruta": "Humano/Materias/NPL/Teoría.md",
+      "sha256": "459767e38993cf0a3295c52341da7534fa733c2bcc0b2fc7e8aafcd116fe1d09",
+      "bytes": 1114,
+      "estado": "texto_markdown",
+      "caracteres": 1095,
+      "extraccion": "Agente/estado/npl/texto/ec87fb23a237.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/PLN - 01 Representar texto con vectores.md",
+      "sha256": "31f613e7c0d4819fd909e724023f0db1a6798c790b4d4dcedd6b91f6b0d2d57b",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/PLN - 02 Tokenización y normalización.md",
+      "sha256": "71de51c9ea0edd494fa98f869f1e608625ffdf14438b360fb102206fb603070c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/PLN - 03 Bolsa de palabras, método de conteo y TF-IDF.md",
+      "sha256": "b09cc2332b23940695b7b2299cd18f85dff212a946b9af200a13f0e0fe1016c3",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/npl/Apuntes/PLN - 04 Embeddings y modelos de lenguaje.md",
+      "sha256": "b3ad68fbf6cce469013ee9c0ab32560ab0134087af1e85a3bf2e8ffc487b816b",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/npl/Observaciones/PLN - Observaciones.md",
+      "sha256": "d90676b8e181ab14249c7cabb08f55fcfe8773eb5d8b2a80c19e1e61344f1f02",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/npl/Practicas/PLN - Práctica.md",
+      "sha256": "f0dfdd7ff34336ab17d8bc16ba71b8832ae9659f5445ca0d26e95012a77d3db3",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/npl/Simulacros/PLN - Simulacro.md",
+      "sha256": "00ae2f36d3f017fcb8145d5b15a481b4f1afbb1441e09e70309c401686279264",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/npl/Soluciones/PLN - Soluciones.md",
+      "sha256": "568f78e4ef766c5236eb4b289fe2c8abde8e3b45b893df0ed03c216068044ee3",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

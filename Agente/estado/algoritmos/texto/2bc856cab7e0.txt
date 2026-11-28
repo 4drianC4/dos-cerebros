@@ -1,0 +1,19 @@
+por ejemplo, si la matriz es: ^fQYrp3or
+
+la subsecuencia es de 6 elementos: ^BdM9hJeN
+
+2    4    1    8 ^tc74zp1l
+
+5    2    7    0 ^yDoJ8CeG
+
+1    5    9    8 ^qkflCQwq
+
+7    9    1    2 ^YGWedtlq
+
+2    4    1    8 ^N2c3hW0B
+
+5    2    7    0 ^k4yIN4K0
+
+1    5    9    8 ^o7Lwerho
+
+7    9    1    2 ^JNoFO4cp

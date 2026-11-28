@@ -1,0 +1,5 @@
+## Roll-up y Desglosar 
+para resumir y desglosar dstos a diferentes niveles de detalles. 
+
+## Cortar y Pivotar
+para Reorganizar y analizar dstos desde diferentes perspectivas. 

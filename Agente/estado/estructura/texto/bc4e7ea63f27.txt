@@ -1,0 +1,29 @@
+f (x,y){
+    .... x
+}
+f a+b/2, c*10 ^eR7WOCmY
+
+evaluación voraz o de orden aplicado:
+srq(p+q) => srq(2+q) => srq(2+5) => sqr(7) => 7 * 7 = 49 
+
+evaluación de orden normal:
+solo se evalua cuando se necesita, retrasa las evaluaciones
+sqr(p+q) => (p+q) * (p+q) => (2+5) * (p+q) => (7) * (p+q) => 7 * (2+5)
+=> 7 * 7 => 49 ^N9Psqvt0
+
+en que momento se evalua f? ^cXLXSU93
+
+p+q no se evalua en la llamada ^5RZpT8aK
+
+considerando: fun cand(b1:bool, b2:bool) = if b1 then b2 else false
+                      cand (0>0, 0.8/0>0.5)
+
+evaluacion voraz
+    cand(false, division entre 0 error) -> no entra por error
+
+evaluacion normal
+    cand(0>0, 0.8/0>0.5) -> if 0 > 0 then b2 else false
+                               -> if false then b2 else false
+                               -> false ^V9eYSgip
+
+no se cumple la propiedad por que existe un error en un resultado ^zmcGx1rp

@@ -1,0 +1,175 @@
+{
+  "resumen": "Observaciones, práctica y soluciones por tema (4 temas); simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "productos": [
+    {
+      "tipo": "apunte",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "> [!tip] Esta gestión comparte temario con Estructura 2/2025. Para más profundidad: [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 01 Lenguajes, traductores y paradigmas|Estructura 2-2025 · 01]].\n\n## Estructura y semántica\n- **Estructura (sintaxis):** la forma, la «ortografía» del lenguaje: qué secuencias de símbolos son programas válidos.\n- **Semántica:** el **significado**: cómo se comporta el programa al ejecutarse.\n➕ Ejemplo: `x = x + 1` es sintácticamente válido en C y en Python; su semántica (incrementar x) coincide. `x =+ 1` también es válido en C, pero significa `x = (+1)`: misma forma parecida, otro significado.\n\n## Lenguaje de programación\nNotaciones para describir instrucciones **legibles para la computadora y para otros profesionales**.\n\n## Código y traductores\n- **Código fuente:** texto en alto nivel escrito por el programador.\n- **Código objeto:** binario o código máquina obtenido al traducir el fuente.\n- **Código ejecutable:** lo que la máquina ejecuta (tras enlazar).\n- **Compilador:** traduce el programa **en bloque** a lenguaje máquina; queda listo para ejecutar.\n- **Intérprete:** traduce y ejecuta **sentencia por sentencia**.\n➕ **Ejemplos:** C y Rust (compilados), Python y Ruby (interpretados), Java y C# (compilan a bytecode que ejecuta una máquina virtual con JIT).\n\n**Entorno de programación:** editor, enlazador, compilador, depurador (integrados en un IDE).\n\n## Por qué estudiar conceptos de lenguajes\nElegir el lenguaje adecuado; aprender nuevos lenguajes más fácilmente; expresar mejor las ideas (el lenguaje condiciona cómo pensamos); diseñar lenguajes; entender los lenguajes del futuro; validar ideas nuevas que dan origen a lenguajes nuevos.\n\n## Paradigmas\n| Paradigma | Idea | Palabras clave |\n|---|---|---|\n| **Imperativo** | secuencia de comandos que cambian el estado | memoria, proceso secuencial |\n| **Orientado a objetos** | objetos que encapsulan estado y operaciones y se envían mensajes | abstracción, encapsulación, polimorfismo, herencia, reutilización |\n| **Funcional** | evaluar funciones matemáticas sin cambiar datos | cálculo lambda, recursividad, polimorfismo |\n| **Lógico** | reglas lógicas y un motor de inferencia que responde consultas | aserciones, cláusulas de Horn, Prolog |\n| **Multiparadigma** | combina varios | Python, Kotlin, Scala |\n\n➕ El mismo problema en dos paradigmas, factorial:\n```c\nint fact(int n) { int r = 1; for (int i = 2; i <= n; i++) r *= i; return r; }   // imperativo\n```\n```haskell\nfact 0 = 1\nfact n = n * fact (n - 1)                                                       -- funcional\n```\n\n## Organización del curso (histórico)\nParadigmas: imperativo, POO, funcional y lógico. Primer parcial hasta el capítulo 5; segundo parcial hasta programación lógica.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "02 Criterios de evaluación de lenguajes",
+      "contenido": "¿Cómo elegir un lenguaje? Con criterios (Sebesta): **legibilidad**, **escribibilidad**, **fiabilidad** y ➕ **costo**.\n\n## Legibilidad\nFacilidad para **leer y entender** programas. Antes de los años 70 los lenguajes se diseñaban pensando en la máquina; con el concepto de **ciclo de vida del software** se vio que el **mantenimiento** depende sobre todo de la legibilidad, y se pasó a una orientación **hacia el ser humano**.\n\nFactores:\n- **Simplicidad:** pocas construcciones básicas se aprenden mejor. La complica la **multiplicidad** (varias formas de hacer lo mismo). En Java, incrementar un entero: `count = count + 1`, `count += 1`, `count++`, `++count`.\n- **Sobrecarga de operadores:** un símbolo con varios significados (`+` para números, cadenas, arreglos). Útil, pero si el usuario define sobrecargas sin sentido, reduce la legibilidad.\n- **Ortogonalidad:** un conjunto pequeño de primitivas que se combinan de pocas maneras para construir todas las estructuras, **sin excepciones**. Ejemplo de falta: en C los `struct` se pueden devolver desde funciones pero los arreglos no; si un lenguaje con punteros no permite apuntar a arreglos, faltan estructuras útiles. Más ortogonal = menos excepciones = más simple. (➕ Demasiada ortogonalidad, como en Algol 68, también complica.)\n- **Tipos de datos adecuados:** `timeout = true` se entiende mejor que `timeout = 1` (C original no tenía booleanos).\n- **Diseño sintáctico:** palabras clave claras (`end if` frente a `}`), que la forma sugiera el significado.\n\n## Escribibilidad\nFacilidad para **crear** programas en un dominio. Comparte factores con la legibilidad:\n- **Simplicidad y ortogonalidad:** pocas primitivas y reglas consistentes; con un conjunto simple se resuelven problemas complejos.\n- **Expresividad:** operadores potentes y formas convenientes de especificar cálculos: el `for` de Java escribe bucles de conteo más fácil que `while`; ➕ en Python, `sum(x*x for x in v)`.\n\n## Fiabilidad\nUn programa es **fiable** si funciona según su especificación **en todas las condiciones**. Factores:\n- **Comprobación de tipos:** detectar errores de tipo, en compilación o ejecución. Java comprueba casi todo en compilación y elimina casi todos los errores de tipo en ejecución. Cuanto antes se detecta, más barato.\n- **Manejo de excepciones:** interceptar errores en ejecución, corregir y continuar (Ada, C++, Java, C#).\n- **Aliasing:** dos o más nombres para la misma celda de memoria; se considera **peligroso** (un cambio por un nombre sorprende al otro).\n- **Legibilidad y escribibilidad:** lo fácil de escribir tiende a ser correcto; lo difícil de leer es difícil de modificar sin errores.\n\n## ➕ Costo\nFormación de programadores, escritura, compilación, ejecución, implementación (licencias), fiabilidad deficiente (costo de fallos) y **mantenimiento** (el mayor a largo plazo).\n\n## ➕ Tabla resumen\n| Característica | Legibilidad | Escribibilidad | Fiabilidad |\n|---|:-:|:-:|:-:|\n| Simplicidad | ✔ | ✔ | ✔ |\n| Ortogonalidad | ✔ | ✔ | ✔ |\n| Tipos de datos | ✔ | ✔ | ✔ |\n| Diseño sintáctico | ✔ | ✔ | ✔ |\n| Expresividad | | ✔ | ✔ |\n| Comprobación de tipos | | | ✔ |\n| Manejo de excepciones | | | ✔ |\n| Aliasing restringido | | | ✔ |\n\n> [!warning] Corrección\n> El apunte escribe `Count + 1 = 1` entre las formas de incrementar; la forma correcta es `count += 1`.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "03 Valores y tipos",
+      "contenido": "> [!tip] Ampliación con más ejemplos: [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 02 Valores y tipos compuestos|Estructura 2-2025 · 02]].\n\n## Tipo y valor\n- **Tipo:** conjunto de valores (con operaciones): `{true, false}`, `{0, 1, 2, 3, 4}`, `{'a', 'b', 'c'}`.\n- **Valor:** cantidad que puede **evaluarse**, **almacenarse**, formar parte de una **estructura** y pasarse como **parámetro** de entrada o salida.\n\n## Valores de primera clase\n> [!warning] Corrección\n> El apunte dice que los valores de primera clase «no pueden ser salida». Es al revés: un valor de **primera clase** puede usarse **sin restricciones**: evaluarse, almacenarse, pasarse como argumento **y devolverse como resultado**. En C las funciones no son de primera clase (solo punteros a función); en Haskell, JavaScript o Python sí.\n\n## Tipos primitivos\nNo están compuestos de otros tipos.\n| | Java | C# | Ada |\n|---|---|---|---|\n| Entero | `int` | `int` | `Integer` |\n| Booleano | `boolean` | `bool` | `Boolean` |\n| Carácter | `char` | `char` | `Character` |\nEn SNOBOL (orientado al manejo de cadenas) las cadenas son primitivas.\n\n## Tipos compuestos\n### Producto cartesiano (×)\nEstructuras y registros:\n```c\nstruct empleado { int codigo; char* nombre; float salario; };\n```\nFormalmente `Entero × Cadena × Real`; en extenso: `{…, (10102, \"Juan Morales\", 2300.5), (20210, \"Silvia Anaya\", 10000), …}`.\n**Tuplas homogéneas:** `Sⁿ = S × … × S` con cardinalidad `#(Sⁿ) = (#S)ⁿ`. **Tupla cero:** `S⁰` tiene un único valor (➕ el tipo `Unit`, `()`).\n\n### Unión disyunta (+)\nUn valor de uno de varios tipos, con etiqueta: uniones de C++, **registros variantes** de Ada, **constructores** en ML (`datatype num = Ent of int | Real of real`). `EntOReal = Entero + Real`; cardinalidad `#(S + T) = #S + #T`.\n➕ Respuesta a la tarea «diferencia entre registros y uniones»: un **registro** (producto) contiene **todos** sus campos a la vez; una **unión** contiene **uno** de ellos a la vez (y en la unión disyunta se sabe cuál).\n\n### Mapeo (→)\nFunciones o arreglos: transforman valores de un tipo en otro. `par : Entero → Bool`.\nCardinalidad: `#(S → T) = (#T)^(#S)`.\n\n> [!warning] Corrección\n> El apunte concluye `#(par) = 2`. Con dominio `{−3, …, 3}` (7 enteros) y codominio Bool (2 valores), hay `2⁷ = 128` funciones posibles de ese tipo; el 2 es la cardinalidad de **Bool**, no la del mapeo.\n\n### Politipo\nFamilia de tipos representada con **letras griegas**: `length : [α] → Int` (polimorfismo paramétrico).\n\n## ➕ Ejercicio\n`Color = {rojo, verde, azul}`, `Bool = {V, F}`: `#(Color × Bool) = 6`, `#(Color + Bool) = 5`, `#(Bool → Color) = 3² = 9`, `#(Color → Bool) = 2³ = 8`.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "apunte",
+      "titulo": "04 Ámbito, declaraciones y expresiones",
+      "contenido": "> [!tip] Ampliación: [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 04 Nombres, enlaces, ambientes y alcance|alcance]], [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 05 Declaraciones y bloques|declaraciones]], [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 06 Expresiones|expresiones]] y [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 09 Orden de evaluación y efectos colaterales|efectos colaterales]] en Estructura 2-2025.\n\n## Ámbito estático y dinámico\n- **Estático (léxico):** el significado de un nombre depende del **texto** del programa; los errores (variable no declarada) se detectan **en compilación**.\n- **Dinámico:** depende de la **secuencia de llamadas** en ejecución; no se sabe en compilación qué declaración afectará al uso.\nLa nota asocia Smalltalk con tipado y ámbito dinámicos. ➕ Precisión: Smalltalk tiene **tipado dinámico** pero **alcance léxico** para sus variables; el alcance dinámico clásico aparece en Lisp antiguo, Bash o Emacs Lisp. Tipado y alcance son propiedades distintas.\n\n➕ Ejemplo:\n```\nx = 1\nf() { print(x) }\ng() { x = 2 local; f() }\ng()     -- estático imprime 1; dinámico imprime 2\n```\n\n## Declaraciones\nFrases del programa que **producen enlaces** (nombre → entidad). Tipos:\n- **Definición:** enlaza un nombre a un valor (constantes, funciones).\n- **De variables y tipos.**\n- **Colateral** (`D1 and D2`): independientes; ninguna usa enlaces de la otra. «Colateral» tiene varios significados en el curso.\n- **Secuencial** (`D1; D2`): lo enlazado en D1 se puede usar en D2.\n- **Recursiva:** usa los mismos enlaces que produce (funciones recursivas).\nNotación: **D** = declaración, **C** = comando, **E** = expresión.\n\n## Bloques\n- **Bloque comando** (`let D in C`): contiene declaración y comando; modifica el almacén. Ejemplo `{ int a; a++; }`.\n- **Bloque expresión** (`let D in E`): contiene declaración y expresión; produce un valor.\n\n## Expresiones\n**Frase de programa que se evalúa para producir un valor.** Importan el **orden de evaluación** y las reglas de **asociatividad y precedencia** (la nota escribe «presidencia», errata).\n➕ Ejemplos:\n- Precedencia: `2 + 3 * 4 = 14` (no 20).\n- Asociatividad izquierda: `10 − 4 − 3 = 3`; derecha: `2 ^ 3 ^ 2 = 2 ^ 9 = 512`.\n- Evaluación de derecha a izquierda (tema de las fotos de clase): en `f(a(), b())`, algunos compiladores de C evalúan `b()` antes que `a()`; el orden de los argumentos no está especificado en C.\n\n## Efectos colaterales y no determinismo\n- **Expresión comando (colateral):** además de producir un valor, **modifica** el almacén (`a++`, `x = y = 0`).\n- **Comando colateral:** comandos cuyo orden de ejecución no está fijado; con variables compartidas el resultado es **no determinista** («computación efectivamente no determinística»).\n- Con **efectos colaterales** «no sabemos qué puede pasar»: el resultado depende del orden.\n➕ Ejemplo: con `int i = 1; int v = i++ + i++;` el resultado en C es **comportamiento indefinido**.\n\n## Parámetros\nEl esquema de clase «parámetros de entrada → ¿cómo? → salida» introduce los **subprogramas** (ver [[Humano/Estudio/estructura/Apuntes/Estructura 2-2025 - 08 Subprogramas y paso de parámetros|paso de parámetros]]).",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "## Ideas clave\n- Un lenguaje de programación es una notación para describir **computaciones** que entienden tanto las personas como las máquinas. Se estudia en dos ejes: **estructura (sintaxis)** y **semántica**.\n- Fases de un compilador: análisis léxico → sintáctico → semántico → código intermedio → optimización → generación de código.\n- **Compilador**, **intérprete** e **implementación híbrida** son formas de implementar un lenguaje, no propiedades del lenguaje.\n- Paradigmas: imperativo, orientado a objetos, funcional, lógico. Estudiar conceptos ayuda a elegir lenguajes, aprender otros nuevos y usar mejor el propio.\n\n## Confusiones y errores frecuentes\n- Llamar «lenguaje compilado» a C como si no pudiera interpretarse.\n- Confundir errores **léxicos** (símbolo inválido), **sintácticos** (estructura mal formada) y **semánticos** (tipos incompatibles, variable no declarada).\n- Tomar la organización del curso (fechas, ponderaciones) como contenido: es histórica.\n\n## Lo que el original deja flojo\nLa nota de clase introduce traductores y paradigmas sin las fases del compilador; la práctica las añade porque son la base del resto del curso.\n\n## Conexiones\n- Tema 02: los criterios de evaluación comparan lenguajes de distintos paradigmas.\n- Estructura 2-2025, tema 01: la continuación de este tema.\n\n## Autoevaluación rápida\n1. ¿En qué fase se detecta `int x = \"hola\";`?\n2. ¿Qué hace el analizador léxico?\n3. ¿Qué paradigma usa hechos y reglas?",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "02 Criterios de evaluación de lenguajes",
+      "contenido": "## Ideas clave\n- **Legibilidad:** facilidad para leer y entender programas. Depende de la simplicidad, la ortogonalidad, los tipos de datos y el diseño de la sintaxis.\n- **Escribibilidad:** facilidad para escribir programas. Añade el soporte para la **abstracción** y la **expresividad**.\n- **Fiabilidad:** que el programa haga lo especificado. Añade la **verificación de tipos**, el **manejo de excepciones** y el control del **aliasing**.\n- **Costo:** formación, escritura, compilación, ejecución, mantenimiento y fallos.\n- **Ortogonalidad:** pocas construcciones primitivas que se combinan de todas las formas legales y siempre con el mismo significado.\n\n## Confusiones y errores frecuentes\n- Pensar que más características siempre mejoran el lenguaje: demasiadas reducen la legibilidad.\n- Confundir ortogonalidad con simplicidad: un lenguaje demasiado ortogonal puede ser difícil (ALGOL 68).\n- Olvidar que los criterios entran en conflicto (la verificación estricta mejora la fiabilidad y cuesta escribibilidad).\n\n## Lo que el original deja flojo\nLa clase explica legibilidad, escribibilidad y fiabilidad; el costo y la tabla resumen son añadidos del apunte.\n\n## Conexiones\n- Tema 01: los paradigmas priorizan distintos criterios.\n- Tema 04: los efectos colaterales afectan a la legibilidad y la fiabilidad.\n\n## Autoevaluación rápida\n1. ¿Qué características afectan a los tres criterios?\n2. ¿Qué es la ortogonalidad?\n3. ¿Por qué el aliasing reduce la fiabilidad?",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "03 Valores y tipos",
+      "contenido": "## Ideas clave\n- Un **valor** es cualquier entidad que puede evaluarse, almacenarse o pasarse como argumento. Un **tipo** es un conjunto de valores con operaciones uniformes.\n- **Valores de primera clase:** pueden pasarse como argumento, devolverse, guardarse en variables y en estructuras. En Haskell las funciones lo son; en C, solo a través de punteros.\n- Primitivos (enteros, reales, caracteres, booleanos) y compuestos: **producto** `×`, **unión disyunta** `+`, **mapeo** `→`.\n- **Politipo:** tipo con variables de tipo, como `α → α` para la identidad; una sola función sirve para muchos tipos.\n\n## Confusiones y errores frecuentes\n- Invertir las potencias en la cardinalidad del mapeo (`#(S → T) = #T^{#S}`).\n- Creer que en C las funciones son de primera clase porque existen punteros a funciones: no se pueden crear funciones nuevas en tiempo de ejecución.\n- Confundir politipo (una definición para muchos tipos) con sobrecarga (varias definiciones con el mismo nombre).\n\n## Lo que el original deja flojo\nEl ejercicio de cardinalidades lo añadió el apunte; la clase no tiene ejercicios de tipos compuestos con declaraciones reales.\n\n## Conexiones\n- Estructura 2-2025, temas 02–03: amplía con conjunto potencia y tipos recursivos.\n- Tema 04: los valores se ligan a nombres mediante declaraciones.\n\n## Autoevaluación rápida\n1. ¿Qué es un valor de primera clase?\n2. ¿Cuántos valores tiene `Bool → Bool`?\n3. ¿Qué tipo tiene `length` en Haskell?",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "observaciones",
+      "titulo": "04 Ámbito, declaraciones y expresiones",
+      "contenido": "## Ideas clave\n- **Ámbito estático:** los identificadores libres se resuelven según la estructura **textual** del programa. **Dinámico:** según la cadena de **llamadas** en ejecución.\n- Una **declaración** liga identificadores a entidades; puede ser simple, colateral, secuencial o recursiva.\n- Un **bloque** delimita el ámbito de sus declaraciones; una declaración interna oculta a la externa del mismo nombre.\n- Una **expresión** produce un valor; puede tener **efectos colaterales** si además cambia el estado.\n- Con efectos colaterales y orden de evaluación no especificado, el resultado puede ser **no determinista**.\n\n## Confusiones y errores frecuentes\n- Resolver el ámbito dinámico por la posición textual de la llamada.\n- Suponer que `f(x) + g(x)` se evalúa siempre de izquierda a derecha.\n- Confundir parámetro formal y actual.\n\n## Lo que el original deja flojo\nEl tema cierra con parámetros, que en Estructura 2-2025 se estudian en detalle (tema 08). Aquí basta distinguir formales de actuales y el paso por valor del paso por referencia.\n\n## Conexiones\n- Estructura 2-2025, temas 04–09.\n- Tema 02: los efectos colaterales reducen la legibilidad y la fiabilidad.\n\n## Autoevaluación rápida\n1. ¿Qué imprime una función que usa una variable global ocultada en quien la llama, con ámbito estático?\n2. ¿Qué es un efecto colateral?\n3. ¿Por qué el efecto colateral puede producir no determinismo?",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Fases del compilador\nOrdena y describe brevemente las fases de un compilador.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● ¿Qué fase detecta el error?\nIndica si el error es léxico, sintáctico o semántico: (a) `int 3x = 5;`; (b) `if (x > 0 { y = 1; }`; (c) `int x = \"hola\";`; (d) `y = z + 1;` con `z` sin declarar; (e) `float f = 2.5 @ 3;`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Paradigmas\nAsocia cada fragmento con su paradigma: (a) `for (i = 0; i < n; i++) s += v[i];`; (b) `suma = foldr (+) 0`; (c) `abuelo(X, Z) :- padre(X, Y), padre(Y, Z).`; (d) `cuenta.depositar(100);`.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Por qué estudiar lenguajes\nDa tres razones para estudiar conceptos de lenguajes, con un ejemplo concreto de cada una.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "02 Criterios de evaluación de lenguajes",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ● Tabla\nCompleta qué criterios (legibilidad, escribibilidad, fiabilidad) afecta cada característica: simplicidad, ortogonalidad, tipos de datos, diseño de sintaxis, abstracción, expresividad, verificación de tipos, excepciones, aliasing.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Casos reales\n¿Qué criterio se ve afectado y cómo? (a) en C, `if (x = 0)` compila; (b) Java no tiene aritmética de punteros; (c) en C hay cuatro formas de incrementar una variable; (d) Python usa indentación obligatoria.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Ortogonalidad\nDa un ejemplo de falta de ortogonalidad en C y explica por qué lo es.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Comparar lenguajes\nCompara Python y C según los cuatro criterios para un proyecto de análisis de datos de un semestre. ¿Cuál recomiendas y por qué?\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "03 Valores y tipos",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Cardinalidades\nCon `Talla = {S, M, L, XL}` y `Bool = {V, F}`: (a) `#(Talla × Bool)`; (b) `#(Talla + Bool)`; (c) `#(Bool → Talla)`; (d) `#(Talla → Bool)`.\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Representar declaraciones\nEscribe el tipo formal: (a) `struct Fecha { int d, m, a; };` (b) `int notas[30];` (c) una variante que es un número entero o un mensaje de error de texto.\n[Ver solución](#solucion-p2)\n\n### P3 · ●● Primera clase\n¿Las funciones son valores de primera clase en C, Python y Haskell? Justifica con lo que cada lenguaje permite hacer.\n[Ver solución](#solucion-p3)\n\n### P4 · ●●● Politipos\nDa el politipo de: (a) `id x = x`; (b) `fst (x, y) = x`; (c) `length`; (d) `map`. Explica por qué `(+)` no es un politipo sin restricciones.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "practica",
+      "titulo": "04 Ámbito, declaraciones y expresiones",
+      "contenido": "Resuelve sin mirar el apunte. Niveles: ● recordar · ●● aplicar · ●●● analizar.\n\n### P1 · ●● Ámbito\n```\nvar n = 10\nprocedure mostrar()  print(n)\nprocedure a()        var n = 20; mostrar()\nprocedure b()        var n = 30; a()\nmain: b(); mostrar()\n```\n¿Qué imprime con ámbito estático y con dinámico?\n[Ver solución](#solucion-p1)\n\n### P2 · ●● Declaraciones\nCon `x = 1` exterior, calcula el valor de `let x = 5 and y = x * 2 in x + y` y de la versión secuencial `let x = 5 ; y = x * 2 in x + y`.\n[Ver solución](#solucion-p2)\n\n### P3 · ●●● No determinismo\n```c\nint k = 1;\nint f() { k = k * 3; return k; }\nint main() { int r = k + f(); }\n```\n¿Qué valores puede tomar `r`? ¿Qué propiedad del lenguaje lo permite?\n[Ver solución](#solucion-p3)\n\n### P4 · ● Parámetros\nExplica la diferencia entre parámetro formal y actual, y entre paso por valor y por referencia, con un ejemplo de cada uno.\n[Ver solución](#solucion-p4)",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "simulacro",
+      "titulo": "Simulacro",
+      "contenido": "**Simulación del sistema.** 75 minutos, 100 puntos.\n\n**S1 (20).** Explica legibilidad, escribibilidad y fiabilidad y cómo se relacionan. [Ver solución](#solucion-s1)\n\n**S2 (15).** Da un ejemplo de multiplicidad de operaciones y uno de sobrecarga de operadores. [Ver solución](#solucion-s2)\n\n**S3 (25).** Modela en notación formal: (a) un registro estudiante con código entero, nombre cadena y promedio real; (b) un valor que puede ser entero o real; (c) un arreglo de 10 booleanos indexado por 0..9. Indica la cardinalidad de (c). [Ver solución](#solucion-s3)\n\n**S4 (20).** Define valor de primera clase y da un lenguaje donde las funciones lo sean. [Ver solución](#solucion-s4)\n\n**S5 (20).** Enumera cinco tipos de declaraciones y explica la diferencia entre colateral y secuencial. [Ver solución](#solucion-s5)",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "01 Lenguajes, traductores y paradigmas",
+      "contenido": "### Solución P1\n1. **Léxico:** agrupa caracteres en tokens (identificadores, números, operadores).\n2. **Sintáctico:** comprueba la estructura y construye el árbol.\n3. **Semántico:** tipos, declaraciones, alcance.\n4. **Código intermedio:** representación independiente de la máquina.\n5. **Optimización:** mejora el código intermedio.\n6. **Generación de código:** produce código de máquina o ensamblador.\n\n### Solución P2\na) léxico (identificador inválido; algunos compiladores lo reportan como sintáctico) · b) sintáctico (falta `)`) · c) semántico (tipos) · d) semántico (no declarada) · e) léxico (`@` no es un símbolo de C).\n\n### Solución P3\na) imperativo · b) funcional · c) lógico · d) orientado a objetos.\n\n### Solución P4\n- **Elegir mejor el lenguaje:** para un sistema embebido con poca memoria, C antes que Java.\n- **Aprender lenguajes nuevos más rápido:** quien entiende clausuras reconoce las lambdas de Java o C#.\n- **Usar mejor el lenguaje propio:** conocer el paso de parámetros evita errores al modificar argumentos en una función.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "02 Criterios de evaluación de lenguajes",
+      "contenido": "### Solución P1\n| Característica | Legibilidad | Escribibilidad | Fiabilidad |\n|---|---|---|---|\n| Simplicidad | ✔ | ✔ | ✔ |\n| Ortogonalidad | ✔ | ✔ | ✔ |\n| Tipos de datos | ✔ | ✔ | ✔ |\n| Diseño de sintaxis | ✔ | ✔ | ✔ |\n| Abstracción | | ✔ | ✔ |\n| Expresividad | | ✔ | ✔ |\n| Verificación de tipos | | | ✔ |\n| Excepciones | | | ✔ |\n| Aliasing | | | ✔ |\n\n### Solución P2\na) Fiabilidad (y legibilidad): una asignación en lugar de una comparación pasa desapercibida.\nb) Fiabilidad: se evitan accesos inválidos a memoria; a cambio se pierde algo de expresividad.\nc) Legibilidad (simplicidad): `x++`, `++x`, `x += 1`, `x = x + 1` obligan a conocer todas.\nd) Legibilidad: la estructura visible coincide con la estructura real del programa.\n\n### Solución P3\nUn arreglo no puede devolverse desde una función, pero un `struct` que contiene un arreglo sí. La regla «las funciones devuelven valores» no se aplica igual a todos los tipos.\n\n### Solución P4\nPython: más legible y escribible (bibliotecas como pandas), fiable en tipos en tiempo de ejecución, bajo costo de formación y escritura; más lento al ejecutar. C: más rápido, pero menos escribible y con riesgos de memoria. Para un semestre de análisis de datos se recomienda **Python**: el costo dominante es el tiempo de desarrollo, no el de ejecución.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "03 Valores y tipos",
+      "contenido": "### Solución P1\na) `4 · 2 = 8` · b) `4 + 2 = 6` · c) `4² = 16` · d) `2⁴ = 16`.\n\n### Solución P2\na) `Entero × Entero × Entero` · b) `{0, …, 29} → Entero` · c) `Entero + Cadena`.\n\n### Solución P3\n- **C:** no del todo; se pueden pasar y guardar **punteros** a funciones, pero no crear funciones nuevas en ejecución ni clausuras.\n- **Python:** sí; las funciones se pasan, devuelven, guardan en listas y se crean con `lambda` o anidadas.\n- **Haskell:** sí; es la base del lenguaje (currificación, orden superior).\n\n### Solución P4\na) `α → α` · b) `(α, β) → α` · c) `[α] → Int` · d) `(α → β) → [α] → [β]`.\n`(+)` solo tiene sentido para tipos numéricos: su tipo es `Num a ⇒ a → a → a` (polimorfismo **restringido** por una clase de tipos), no `∀α. α → α → α`.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "04 Ámbito, declaraciones y expresiones",
+      "contenido": "### Solución P1\n- **Estático:** `mostrar` siempre ve la `n` global → imprime `10 10`.\n- **Dinámico:** `b → a → mostrar`: la `n` más reciente es la de `a` → 20; luego `mostrar()` desde `main` → 10. Imprime `20 10`.\n\n### Solución P2\nColateral: `y = x * 2` usa la `x` exterior (1) → `y = 2`; resultado `5 + 2 = 7`. Secuencial: `y = 10`; resultado `15`.\n\n### Solución P3\nSi se evalúa primero `k`: `1 + 3 = 4`. Si primero `f()`: `k = 3` → `3 + 3 = 6`. El lenguaje no especifica el **orden de evaluación de los operandos**, y `f` tiene un efecto colateral sobre `k`.\n\n### Solución P4\n**Formal:** el nombre en la definición (`void f(int x)`); **actual:** la expresión en la llamada (`f(a + 1)`).\nPor **valor**, `f` recibe una copia y no cambia la variable de quien llama. Por **referencia** (en C++ `void g(int &x)`), `x` es un alias: `g(a)` puede modificar `a`.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md"
+      ]
+    },
+    {
+      "tipo": "soluciones",
+      "titulo": "Simulacro",
+      "contenido": "### Solución S1\nLegibilidad: leer y entender; escribibilidad: crear programas; fiabilidad: cumplir especificación. Las dos primeras influyen en la tercera: lo fácil de escribir y leer tiende a ser correcto.\n\n### Solución S2\nMultiplicidad: `count++`, `++count`, `count += 1`, `count = count + 1`. Sobrecarga: `+` para sumar números y concatenar cadenas.\n\n### Solución S3\n(a) `Entero × Cadena × Real`; (b) `Entero + Real`; (c) `{0..9} → Bool`, cardinalidad 2¹⁰ = 1024.\n\n### Solución S4\nValor que puede evaluarse, almacenarse, pasarse y devolverse (definición usual; contrastar con la nota de clase). Ej.: funciones en Haskell o JavaScript.\n\n### Solución S5\nDefiniciones, de variables y tipos, colaterales, secuenciales, recursivas. Colateral: las declaraciones son independientes; secuencial: una puede usar los enlaces de la anterior.\n\n**Rúbrica:** definición 40 %, ejemplo 40 %, precisión formal 20 %.",
+      "fuentes": [
+        "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+        "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+        "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+        "Humano/Materias/Estructura y Semantica/CAP3..md",
+        "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+        "Humano/Materias/Estructura y Semantica/Presentación.md"
+      ]
+    }
+  ]
+}

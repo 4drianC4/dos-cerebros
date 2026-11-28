@@ -1,0 +1,25 @@
+{
+  "fecha_utc": "2026-11-26T13:55:32.615996+00:00",
+  "resumen": "Observaciones, práctica y soluciones por tema; simulacro con soluciones propias; apuntes sin cambios de contenido.",
+  "archivos": [
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación.md",
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad.md",
+    "Humano/Estudio/taller-grado-2/Apuntes/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación - Observaciones.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad - Observaciones.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances - Observaciones.md",
+    "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación - Práctica.md",
+    "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad - Práctica.md",
+    "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances - Práctica.md",
+    "Humano/Estudio/taller-grado-2/Simulacros/Taller de Grado 2 - Simulacro.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - 01 Objetivos, productos y cronograma de titulación - Soluciones.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - 02 Matriz de trazabilidad y criterios de calidad - Soluciones.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - 03 Ruta tecnológica, documentación y avances - Soluciones.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - Simulacro - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/taller-grado-2/Observaciones/Taller de Grado 2 - Observaciones.md",
+    "Humano/Estudio/taller-grado-2/Practicas/Taller de Grado 2 - Práctica.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/Taller de Grado 2 - Soluciones.md"
+  ]
+}

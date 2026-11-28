@@ -1,0 +1,21 @@
+{
+  "fecha_utc": "2026-11-26T09:56:22.942942+00:00",
+  "resumen": "Apuntes por tema (4) que desarrollan y amplían la nota de teoría de PLN; productos de práctica reutilizados.",
+  "archivos": [
+    "Humano/Estudio/npl/Apuntes/PLN - 01 Representar texto con vectores.md",
+    "Humano/Estudio/npl/Apuntes/PLN - 02 Tokenización y normalización.md",
+    "Humano/Estudio/npl/Apuntes/PLN - 03 Bolsa de palabras, método de conteo y TF-IDF.md",
+    "Humano/Estudio/npl/Apuntes/PLN - 04 Embeddings y modelos de lenguaje.md",
+    "Humano/Estudio/npl/Observaciones/PLN - Observaciones.md",
+    "Humano/Estudio/npl/Practicas/PLN - Práctica.md",
+    "Humano/Estudio/npl/Simulacros/PLN - Simulacro.md",
+    "Humano/Estudio/npl/Soluciones/PLN - Soluciones.md"
+  ],
+  "retirados": [
+    "Humano/Estudio/npl/Apuntes/curso-integrado.md",
+    "Humano/Estudio/npl/Observaciones/curso-integrado.md",
+    "Humano/Estudio/npl/Practicas/curso-integrado.md",
+    "Humano/Estudio/npl/Simulacros/curso-integrado.md",
+    "Humano/Estudio/npl/Soluciones/curso-integrado.md"
+  ]
+}

@@ -1,0 +1,72 @@
+Instrucción ^nl32fYh5
+
+pasos ^C7FGP1sl
+
+Reglas Formales ^tBMQtb7g
+
+Interacción ^lA4rzKhU
+
+Funcionales ^YwTn51MT
+
+caracteristicas ^bgnV1o4s
+
+import, include ^r8IIQScT
+
+declaraciones ^amPpgQkw
+
+a la correctitud no le interesa ^gXKF4lx9
+
+mod{P} P = {a E Z+} ^dyftRxXJ
+
+leer/mostrar ^244sTWOQ
+
+system.in/out
+Scanf/printf ^l81l11nS
+
+asignación-Condicional-Repetición ^KHUxhYjJ
+
+simple
+
+multiple ^LUK0tbV8
+
+control ^6YJAsZOK
+
+repetición ^1B6bKDCY
+
+} ^a7dSXwB4
+
+condición
+cond. cabecera
+cond. pie
+
+conteo ^fyPLZrNt
+
+ejemplo division simple ^WeARH0Oo
+
+leer a,b
+validar a,b ^G7BHsPTO
+
+? ^X5FgxqiP
+
+si ^G2p8fpgg
+
+no ^XHK3AN5a
+
+donde ^hHAPLNdX
+
+S ^EZ21QzbP
+
+P: a y b son correctos ^6EXuPl1w
+
+Q: salida ^7upGYbl4
+
+Semántica Operacional ^BJ7kofkE
+
+no interesan para
+la tripla de Hoare ^nW5sOFo4
+
+{ ^EA7vICTz
+
+independiente del lenguaje de programación ^gwCITrjO
+
+la sintaxis si puede cambiar según el lenguaje de programación ^4o0EJX5P

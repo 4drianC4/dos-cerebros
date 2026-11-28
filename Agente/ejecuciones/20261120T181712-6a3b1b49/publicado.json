@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:20:19.707713+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo con tres notas de clase y el texto parcial del cronograma. Se omitieron datos de contacto. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/taller-grado-2/Apuntes/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Observaciones/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Practicas/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Simulacros/curso-integrado.md",
+    "Humano/Estudio/taller-grado-2/Soluciones/curso-integrado.md"
+  ]
+}

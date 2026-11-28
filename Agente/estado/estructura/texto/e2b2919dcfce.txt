@@ -1,0 +1,93 @@
+Apellido(s)_____________________________ Nombre(s)______________________________
+
+I. Encierra en un círculo el inciso correcto, cada respuesta correcta vale 3 puntos.
+
+¿Cuál de las siguientes tareas NO realiza un compilador?
+a) Análisis léxico y sintáctico del código fuente.
+b) Generar un código intermedio.
+c) Ejecución del programa línea por línea.
+d) Generación de mensajes de error si se detectan problemas en el código fuente.
+
+Dado el siguiente código en Scala:
+
+
+
+
+¿En qué orden se imprimirán los mensajes en la consola?
+a) "Evaluando funcionCostosa con x = 2", "Entrando en funcionEstricta", "Evaluando funcionCostosa con x = 3",
+"Saliendo de funcionEstricta"
+b) "Evaluando funcionCostosa con x = 2", "Evaluando funcionCostosa con x = 3", "Entrando en funcionEstricta",
+"Saliendo de funcionEstricta"
+c) "Entrando en funcionEstricta", "Evaluando funcionCostosa con x = 2", "Evaluando funcionCostosa con x = 3",
+"Saliendo de funcionEstricta"
+d) "Entrando en funcionEstricta", "Saliendo de funcionEstricta", "Evaluando funcionCostosa con x = 2", "Evaluando
+funcionCostosa con x = 3"
+
+¿Cuál de las siguientes afirmaciones sobre la propiedad de Church-Rosser es correcta en el contexto de la
+programación funcional?
+a) El orden de evaluación de las expresiones afecta el resultado final.
+b) Todas las funciones deben tener efectos secundarios para garantizar la confluencia.
+c) El orden de evaluación de las expresiones no afecta el resultado final.
+d) La propiedad de Church-Rosser solo se aplica a lenguajes imperativos.
+
+¿Cuál es la representación en términos formales del siguiente fragmento de código?
+
+
+
+
+a) {EMAIL, TELEFONO} X Tipo X (Cadena X Entero)
+b) Tipo X Tipo X (Cadena+Entero)
+c) {EMAIL, TELEFONO} X Tipo + (Cadena + Entero)
+d) {EMAIL, TELEFONO} X Tipo X (Cadena + Entero)
+
+¿Cuál es la ventaja principal de la tipificación dinámica?
+a) Mayor seguridad en tiempo de ejecución.
+b) Mayor flexibilidad y rapidez en el desarrollo.
+c) Mayor eficiencia en la ejecución del programa.
+d) Mayor facilidad para detectar errores en tiempo de compilación.
+Apellido(s)_____________________________ Nombre(s)______________________________
+
+¿Cuál es el orden de evaluación donde el argumento de la llamada (o parámetro actual) se evalúa cuando se
+necesita y cada vez que se necesita?
+    (a) voraz      (b) lazzy     (c) aplicado  (d) normal
+
+ ¿Cuál de las siguientes descripciones representa con mayor precisión el concepto de una variable en el contexto de
+la programación?
+a) Un valor inmutable que se utiliza para almacenar datos constantes durante la ejecución de un programa.
+b) Una ubicación de memoria con un identificador que puede contener diferentes tipos de datos y cuyo valor puede
+cambiar durante la ejecución del programa.
+c) Una función predefinida que se utiliza para realizar operaciones matemáticas y lógicas en un programa.
+d) Un tipo de dato abstracto que define un conjunto de operaciones que se pueden realizar sobre un conjunto de valores.
+
+¿Qué es el "alcance" de una variable?
+a) El tipo de dato de la variable.
+b) El valor inicial de la variable.
+c) Las partes del programa donde la variable es accesible.
+d) La cantidad de memoria que ocupa la variable.
+
+¿Qué problema principal presenta este código y cuál es el resultado probable de su ejecución?
+
+
+
+
+a) El código es completamente correcto y la salida será "10".
+b) El código presenta un error de compilación debido a la asignación incorrecta de memoria.
+c) El código presenta una referencia colgante, y el resultado de la ejecución es indefinido o puede causar un fallo en el
+programa.
+d) El código genera una fuga de memoria, pero la salida será "10".
+
+¿Cuál será la salida del programa y qué concepto de paso de parámetros ilustra?
+
+
+
+
+a) Salida: "Dentro de la función: x = 15" y "Fuera de la función: valor = 15". Ilustra el paso de parámetros por referencia.
+b) Salida: "Dentro de la función: x = 15" y "Fuera de la función: valor = 5". Ilustra el paso de parámetros por valor.
+c) Salida: "Dentro de la función: x = 5" y "Fuera de la función: valor = 15". Ilustra el paso de parámetros por valor.
+d) Salida: "Dentro de la función: x = 15" y "Fuera de la función: valor = 5". Ilustra el paso de parámetros por referencia.
+
+II. Nombra al menos 3 cuestiones de diseño de las expresiones aritméticas. (15 puntos)
+
+III. Explica, ¿qué son las cadenas en Python? Muestra con ejemplos de código de programa, las operaciones que se pueden hacer
+con las cadenas en este lenguaje. (20 puntos)
+

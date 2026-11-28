@@ -1,0 +1,133 @@
+{
+  "materia": "estructura-1-2025",
+  "fecha_utc": "2026-11-20T18:16:27.990627+00:00",
+  "fuentes": [
+    {
+      "id": "e1ca2125759f",
+      "ruta": "Humano/Materias/Estructura y Semantica/Apuntes de clases.md",
+      "sha256": "5b47dc476f89a45de630382385d7462fdb5d0b24520aae241e67cde22820754f",
+      "bytes": 1410,
+      "estado": "texto_markdown",
+      "caracteres": 1389,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/e1ca2125759f.txt"
+    },
+    {
+      "id": "7a956627ef54",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP1. Introducción.md",
+      "sha256": "de0bef00921d5a8a19b2dc2d92bae3fccddd051c371e315433fefb736273a5de",
+      "bytes": 9365,
+      "estado": "texto_markdown",
+      "caracteres": 9219,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/7a956627ef54.txt"
+    },
+    {
+      "id": "06e9ea98111b",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP2. TEORÍA DE VALORES Y TIPOS.md",
+      "sha256": "0a2d479d99eb96db5ff240ab234fa8cefead2a066f89844183fa719a70d8b831",
+      "bytes": 1258,
+      "estado": "texto_markdown",
+      "caracteres": 1255,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/06e9ea98111b.txt"
+    },
+    {
+      "id": "6bfce1d60df9",
+      "ruta": "Humano/Materias/Estructura y Semantica/CAP3..md",
+      "sha256": "fbede88f572bfd99352a1a10711a5f928dcd3fede87d0734ae3916c5ab8c5f35",
+      "bytes": 1144,
+      "estado": "texto_markdown",
+      "caracteres": 1135,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/6bfce1d60df9.txt"
+    },
+    {
+      "id": "9c14b19b9e2e",
+      "ruta": "Humano/Materias/Estructura y Semantica/Estructura y semantica 12025.md",
+      "sha256": "e46be81c47efb6f1f2bdcbec04e67aee0c6cbbcc53a546c6c0e75679b3ccdc82",
+      "bytes": 455,
+      "estado": "texto_markdown",
+      "caracteres": 446,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/9c14b19b9e2e.txt"
+    },
+    {
+      "id": "526b4f2083d6",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/IMG-20241001-WA0001.jpg",
+      "sha256": "3c538a4996b55c7da5f8105bcaf6ca111e3512b625d415b58721996f8c24d5cc",
+      "bytes": 53971,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/526b4f2083d6.txt"
+    },
+    {
+      "id": "c0f385916c01",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/IMG-20241001-WA0003 1 1 1 1.jpg",
+      "sha256": "007bff9927e8d678ab1a285ed1a4dc8129e1fbc2eaf6132b97864316f1117f3b",
+      "bytes": 45265,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/c0f385916c01.txt"
+    },
+    {
+      "id": "080aa8d1264c",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/IMG-20241001-WA0004.jpg",
+      "sha256": "9c8972732c4d8e3ab6776e8f841f502ac7023dd6e8932ee3bad8467659c3ccb1",
+      "bytes": 110384,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/080aa8d1264c.txt"
+    },
+    {
+      "id": "4b0353a1e21d",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/IMG-20241001-WA0008.jpg",
+      "sha256": "7b6f7037c8da3174011b81dfb5ac414235c4a62a2e87a11137c219d653f371ca",
+      "bytes": 95223,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/4b0353a1e21d.txt"
+    },
+    {
+      "id": "66b9cd823ef2",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/IMG_20241001_091844.jpg",
+      "sha256": "0eab76fdbe4bc1a8d75fddf50fdc07be12151fba38275bf36ed0ca71a7c7a436",
+      "bytes": 2225642,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/66b9cd823ef2.txt"
+    },
+    {
+      "id": "02aaf0327315",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/Screenshot_20240819_114629.jpg",
+      "sha256": "c999c867d6ac1de014538ed0b668df610baddec25a7fdf568a1b8d983de344d9",
+      "bytes": 253218,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/02aaf0327315.txt"
+    },
+    {
+      "id": "766dee3f66be",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/Screenshot_20240819_122633.jpg",
+      "sha256": "731324967b2b99e4f5738ca7a5ca1360b24fe5dbf941f156e21db293c6e480b7",
+      "bytes": 965756,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/766dee3f66be.txt"
+    },
+    {
+      "id": "b447e7323813",
+      "ruta": "Humano/Materias/Estructura y Semantica/Images/Screenshot_20240820_090019.jpg",
+      "sha256": "6f596837836cd996ab127f2bbee8b12c2b28f67ea17957da2ab41ab466efc2ca",
+      "bytes": 171246,
+      "estado": "pendiente_revision_visual",
+      "caracteres": 0,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/b447e7323813.txt"
+    },
+    {
+      "id": "ae7a1f8f2cd6",
+      "ruta": "Humano/Materias/Estructura y Semantica/Presentación.md",
+      "sha256": "63e1e28f8ab7ebf00c28378091e1523a70c7ad1afe39958bbacaffd0a81e4975",
+      "bytes": 211,
+      "estado": "texto_markdown",
+      "caracteres": 208,
+      "extraccion": "Agente/estado/estructura-1-2025/texto/ae7a1f8f2cd6.txt"
+    }
+  ],
+  "aviso": "Registro y extracción no equivalen a lectura visual ni validación conceptual."
+}

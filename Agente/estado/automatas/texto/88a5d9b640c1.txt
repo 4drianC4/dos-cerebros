@@ -1,0 +1,4 @@
+diferencias entre data y type
+en haskell con data se crean nuevas estructuras, mientras con type creamos un tipo basado en otros tipos primitivos
+
+se puede generalizar estas salidas, haciendo parciales las salidas, se generaliza y tiene que servir para cualquier data type, por ejemplo:

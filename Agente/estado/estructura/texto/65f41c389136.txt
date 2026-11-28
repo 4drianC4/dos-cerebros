@@ -1,0 +1,215 @@
+CAP. 2. TEORÍA DE
+VALORES Y TIPOS
+                     UMSS
+
+
+
+
+     UMSS - Ing. Informática - Patricia Elizabeth Romero   1
+Contenido del capítulo
+
+• Valor
+
+• Tipo
+
+• Clasificación de tipos
+  • Primitivos
+  • Compuestos
+
+• Cadenas
+
+• Verificación de tipos
+
+
+
+
+                           UMSS - Ing. Informática - Patricia Elizabeth Romero   2
+                                          Valor
+
+
+                                          Tipo
+
+
+
+
+UMSS - Ing. Sistemas - Dra. Patricia Elizabeth Romero R. Ph.D.   3
+  Tipos primitivos
+• Un tipos primitivo, es aquel cuyo valores no pueden ser descompuestos.
+
+
+
+
+ Java incluye cuatro tamaños enteros con signo: byte, short, int y long.
+ Las operaciones aritméticas enteras en Python que producen valores demasiado grandes para
+ ser representados con el tipo int los almacenan como valores de tipo entero largo.
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero   4
+  Tipos primitivos
+El programador puede crear un tipo primitivo. La definición de un tipo de enumeración típico se muestra en el
+siguiente ejemplo de C#:
+                           enum days {Mon, Tue, Wed, Thu, Fri, Sat, Sun};
+
+
+
+
+                                             UMSS - Ing. Informática - Patricia Elizabeth Romero          5
+  Tipos compuestos
+• Un tipo compuesto es aquel cuyos valores son compuestos o estructurados a partir de otros
+ valores simples.
+
+
+
+
+                                  UMSS - Ing. Informática - Patricia Elizabeth Romero         6
+Producto cartesiano ( X )
+
+
+
+
+                 UMSS - Ing. Informática - Patricia Elizabeth Romero   7
+Unión disyunta ( + )
+
+
+
+
+                  UMSS - Ing. Informática - Patricia Elizabeth Romero   8
+Mapeo
+
+
+
+
+        UMSS - Ing. Informática - Patricia Elizabeth Romero   9
+Conjunto potencia
+
+
+
+
+                    UMSS - Ing. Informática - Patricia Elizabeth Romero   10
+Tipos recursivos
+                                 T = …. T ….
+   En términos formales, podemos definir la lista de la siguiente manera:
+
+
+
+
+                              UMSS - Ing. Informática - Patricia Elizabeth Romero   11
+• Durante la última década, la creciente popularidad
+ de la programación funcional ha llevado a que se
+ agreguen listas a lenguajes principalmente
+ imperativos, como Python y C #.
+
+
+
+
+                   UMSS - Ing. Informática - Patricia Elizabeth Romero   12
+Cadenas
+
+
+
+
+          UMSS - Ing. Informática - Patricia Elizabeth Romero   13
+ Verificación de tipos
+• Para asegurarse que las operaciones no deseadas sean prevenidas, la
+ implementación del lenguaje debe hacer la verificación de tipos
+ sobre los operandos. Por ejemplo, antes que una multiplicación sea
+ realizada, ambos operandos deben verificarse que son números.
+
+
+                             A+ B
+
+
+
+
+                        UMSS - Ing. Informática - Patricia Elizabeth Romero   14
+  Verificación de tipos
+• Cuando se realiza la verificación de los tipos?
+
+
+
+                                 C=A + B
+
+• En la implementación de los lenguajes, existe un grado importante de libertad
+ en la verificación de tipos, esta verificación puede ser realizada en tiempo de
+ compilación o en tiempo de ejecución.
+
+
+
+
+                               UMSS - Ing. Informática - Patricia Elizabeth Romero   15
+  Verificación estática de tipos
+• Cada variable, parámetro, etc. tiene un tipo fijo que es elegido por el programador, así el tipo de
+ cada expresión y cada operación puede ser deducida con la verificación de tipos en tiempo de
+ compilación.
+
+
+
+
+                      bool par(int n) {
+                            return ((n mod 2) == 0);
+                      }
+
+
+                                    UMSS - Ing. Informática - Patricia Elizabeth Romero          16
+Verificación dinámica de tipos
+
+Las variables no tienen tipos designados y pueden tomar valores de diferentes tipos en
+tiempo de ejecución. Esto implica que la verificación de tipos de los operandos debe
+hacerse inmediatamente antes de realizar una operación en tiempo de ejecución.
+
+
+                      def par (n):
+                          return (n % 2 == 0)
+
+
+
+                               UMSS - Ing. Informática - Patricia Elizabeth Romero   17
+Tipificación estática frente a tipificación dinámica
+
+La verificación de tipos se la hace en verificación implícita de tipos en tiempo de
+tiempo de compilación.                 ejecución.
+
+                                         la tipificación dinámica conlleva una
+                                         ejecución más lenta de los programas.
+Seguridad que garantiza el compilador al Es necesario que cada valor deba ser
+detectar los errores de tipos.           etiquetado con su tipo, lo que supone el uso
+                                         de espacio de memoria adicional.
+                                          Flexibilidad, es decir, la re-utilización de
+                                          código.
+                                                                               18
+Tipificación estática frente a tipificación dinámica
+ La verificación de tipos se la hace en Verificación implícita de tipos en
+ tiempo de compilación.                 tiempo de ejecución.
+
+                                                    la tipificación dinámica conlleva una
+                                                    ejecución más lenta de los programas.
+ Seguridad que garantiza el compilador Es necesario que cada valor deba ser
+ al detectar los errores de tipos.     etiquetado con su tipo, lo que supone
+                                       el uso de espacio de memoria
+                                       adicional.
+                                       Flexibilidad, es decir, la re-utilización
+                                       de código.
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero      19
+Preguntas de repaso y ejercicios
+1.    Representar en términos formales los tipos del programa, en C:
+     struct elemento {
+         char nombre[2];
+         int numero_atomico;
+        double peso_atomico;
+        int es_metalico;
+     }
+2.   ¿Cómo son las uniones en C++? y ¿cuál es la diferencia entre uniones y
+     registros, en C++?
+
+
+                             UMSS - Ing. Informática - Patricia Elizabeth Romero   20
+     Preguntas de repaso y ejercicios
+3.    En términos formales, ¿cuál es el poli-tipo de Tree? y ¿cuál es su cardinalidad?
+
+
+     data Tree a =Leaft a | Branch (Tree a) (Tree a)
+
+
+
+
+                                      UMSS - Ing. Informática - Patricia Elizabeth Romero   21
+

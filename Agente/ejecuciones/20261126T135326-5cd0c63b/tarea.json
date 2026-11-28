@@ -1,0 +1,165 @@
+{
+  "id": "20261126T135326-5cd0c63b",
+  "materia": "robotica",
+  "fecha_utc": "2026-11-26T13:53:26.226916+00:00",
+  "primaria": "Humano/Materias/Robótica/Capítulo 1.md",
+  "modo": "curso",
+  "fuentes": [
+    {
+      "id": "7198f1748db2",
+      "ruta": "Humano/Materias/Robótica/Capítulo 1.md",
+      "sha256": "51faf88122fc51cf7781c960c3d6fab04c2ebc97712b5eae3ccc76e38d819916",
+      "bytes": 12278,
+      "estado": "texto_markdown",
+      "caracteres": 12047,
+      "extraccion": "Agente/estado/robotica/texto/7198f1748db2.txt"
+    },
+    {
+      "id": "f0ef0bb7d46a",
+      "ruta": "Humano/Materias/Robótica/Capítulo 2.md",
+      "sha256": "548745b9f775d4d40196da379bdedc94d7ce2309ebe3fb18df2fff5f6a3f06b9",
+      "bytes": 12222,
+      "estado": "texto_markdown",
+      "caracteres": 12028,
+      "extraccion": "Agente/estado/robotica/texto/f0ef0bb7d46a.txt"
+    },
+    {
+      "id": "dde08190f933",
+      "ruta": "Humano/Materias/Robótica/DRONES.md",
+      "sha256": "bbed60a1e5d798e9f5ecffdfd1fadd3eb8a00e125b40b9a5e2d5857344e54e93",
+      "bytes": 19866,
+      "estado": "texto_markdown",
+      "caracteres": 19532,
+      "extraccion": "Agente/estado/robotica/texto/dde08190f933.txt"
+    },
+    {
+      "id": "bfb55073c054",
+      "ruta": "Humano/Materias/Robótica/Exoesqueletos.md",
+      "sha256": "559ba8bccc13a1f95ebc5212d48eeb0b3f7dc4ae924d6b2fdf8cba9998f179f8",
+      "bytes": 31875,
+      "estado": "texto_markdown",
+      "caracteres": 31436,
+      "extraccion": "Agente/estado/robotica/texto/bfb55073c054.txt"
+    },
+    {
+      "id": "193e200ab748",
+      "ruta": "Humano/Materias/Robótica/Nanorobótica.md",
+      "sha256": "3e35c3b827400fcbdb626e83cdb651fb9d2230cc4742643e702047bc497eae98",
+      "bytes": 41420,
+      "estado": "texto_markdown",
+      "caracteres": 40502,
+      "extraccion": "Agente/estado/robotica/texto/193e200ab748.txt"
+    },
+    {
+      "id": "15b1dd31fbdb",
+      "ruta": "Humano/Materias/Robótica/Robots militares.md",
+      "sha256": "a0d530dbef8ab0b64c120982571e56d8e17cdacdf5d87e9bd35af548a08662e6",
+      "bytes": 32723,
+      "estado": "texto_markdown",
+      "caracteres": 32103,
+      "extraccion": "Agente/estado/robotica/texto/15b1dd31fbdb.txt"
+    }
+  ],
+  "destinos": [
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 01 Qué es un robot - definiciones, tipos y aplicaciones.md",
+      "sha256": "30e20938d3e59bf4171ffa841d18ac81081a02bc5b1703f73f059083a98e8645",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 02 Historia de la robótica.md",
+      "sha256": "3f10ade727abc64e4df3f383b9045278587c0e3dad1f115d11bfe8cc6affa885",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 03 El robot industrial - definiciones normativas y clasificación.md",
+      "sha256": "19a42f6020d1bf3b2e0542fb8923910016ea5eadf9870635a0932c067a8dd03c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 04 Morfología - estructura mecánica y grados de libertad.md",
+      "sha256": "2307212758e3bbe95632a0f892d3f45c7ee776c59422e40a5e9c909d593b51a9",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 05 Transmisiones, reductores y actuadores.md",
+      "sha256": "2c08f9c921f8126b48af9486ef14087c51c51a5cf2605ef26163183b911a97fe",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 06 Sensores.md",
+      "sha256": "268d9eba2dca41a2ef02aa78638b657325bf5ed833e9f9107948a3f8d1ae900c",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 07 Elementos terminales y control.md",
+      "sha256": "29a4f27cfc8319656ccb31b8d68ff526ca1b3a2d6e7b703dc2a3d9e6095281da",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 08 Drones.md",
+      "sha256": "1d06ecfd5473bfc7f1db398182b0ca38e67420e72c3dd9b407e06a98885f47f0",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 09 Exoesqueletos.md",
+      "sha256": "81494354165b3570a825c28fcca85e8539176d7eca49310b5ebab0909c4e43c9",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 10 Nanorobótica.md",
+      "sha256": "e86badb42dd3dd743331ccc9430d3c5910f94ed14cf0957a2c92c95b469714c1",
+      "retirar": true
+    },
+    {
+      "tipo": "apunte",
+      "ruta": "Humano/Estudio/robotica/Apuntes/Robótica - 11 Robots militares y ética.md",
+      "sha256": "889ad2d38d83f6d5a6e6f84f822781c3418948d396874468737d3a8ac26ff301",
+      "retirar": true
+    },
+    {
+      "tipo": "observaciones",
+      "ruta": "Humano/Estudio/robotica/Observaciones/Robótica - Observaciones.md",
+      "sha256": "d154b9abdc26a94610868f39aaba3946bf718fe69be19e871b685c2bf085141a",
+      "retirar": true
+    },
+    {
+      "tipo": "practica",
+      "ruta": "Humano/Estudio/robotica/Practicas/Robótica - Práctica.md",
+      "sha256": "abd2b7e9c07a4051821f26fe568d2d10aa62dc7167f8734d7d08ac113cca92fe",
+      "retirar": true
+    },
+    {
+      "tipo": "simulacro",
+      "ruta": "Humano/Estudio/robotica/Simulacros/Robótica - Simulacro.md",
+      "sha256": "01db4c34cd395c9be26eab2c04efdc14839c2e030f934892e3e8acbc6c6b99cc",
+      "retirar": true
+    },
+    {
+      "tipo": "soluciones",
+      "ruta": "Humano/Estudio/robotica/Soluciones/Robótica - Soluciones.md",
+      "sha256": "a70a64f28ffd280305cc6cf31fe2dbfe5de71bbeb803e9b314c7260a20bdd947",
+      "retirar": true
+    }
+  ],
+  "tipos": [
+    "apunte",
+    "observaciones",
+    "practica",
+    "simulacro",
+    "soluciones"
+  ],
+  "comentario": null,
+  "criterios_sha256": "0d0cfe5e5513ab8d0a54eff5429d65510e334f762fde2381033b188d1349687a",
+  "motor": "agente-interactivo"
+}

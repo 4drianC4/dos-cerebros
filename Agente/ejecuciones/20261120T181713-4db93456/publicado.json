@@ -1,0 +1,11 @@
+{
+  "fecha_utc": "2026-11-20T18:23:54.600918+00:00",
+  "resumen": "Cinco productos redactados por el agente interactivo con las siete notas; las fórmulas de 19 fotografías no fueron transcritas y se reconstruyen como propuesta de IA. Pendiente de revisión humana.",
+  "archivos": [
+    "Humano/Estudio/simulacion/Apuntes/curso-integrado.md",
+    "Humano/Estudio/simulacion/Observaciones/curso-integrado.md",
+    "Humano/Estudio/simulacion/Practicas/curso-integrado.md",
+    "Humano/Estudio/simulacion/Simulacros/curso-integrado.md",
+    "Humano/Estudio/simulacion/Soluciones/curso-integrado.md"
+  ]
+}

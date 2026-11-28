@@ -1,0 +1,8 @@
+## Normalización 
+Los datos de atributos se escalan para caer dentro de un rango especifico, como 0,0 a 1, 0 lo que facilita el análisis y la comparación entre diferentes atributos. 
+
+## Discretización de Datos 
+Transforma datos numéricos asignado valores a intervalos o conceptos, lo que permite mineria en múltiples niveles de granularidad. 
+
+## Generación de Jerarquía 
+Permite la minería en múltiples niveles de granularidad, al gemerar jerarquías de conceptos para los datos, lo que facilita la comprensión de los patrones en diferentes niveles. 
